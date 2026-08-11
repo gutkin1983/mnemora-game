@@ -1,0 +1,139 @@
+{
+  "version": "3.46.5",
+  "build": {
+    "typecheck": true,
+    "productionBuild": true
+  },
+  "n": 5,
+  "brand": {
+    "name": "MNEMORA",
+    "homeHit": "5/5",
+    "leak": 0,
+    "logoHit": "5/5",
+    "avgLogoPx": 56,
+    "taglineHit": "5/5",
+    "splashHit": "0/5"
+  },
+  "namingScores": {
+    "uniqueness": 8.5,
+    "pronounceability": 6.7,
+    "meaningFit": 8.4,
+    "premiumFeel": 8.1,
+    "genreFit": 7,
+    "rememberability": 7.9,
+    "overall": 7.8
+  },
+  "logoScores": {
+    "readability": 8.2,
+    "distinctiveness": 8,
+    "appIconFit": 8.4,
+    "splashMotion": 8.3,
+    "overall": 8.2
+  },
+  "gameplay": {
+    "canvasRate": "5/5",
+    "echoVisible": "5/5",
+    "dailyVisible": "5/5",
+    "fairCue": "5/5",
+    "avgSessionMs": 8705,
+    "funEstimate": 7.1
+  },
+  "personas": [
+    {
+      "id": "f18",
+      "ms": 8933,
+      "splash": false,
+      "title": "MNEMORA — Auto-Shoot Roguelite",
+      "mnemora": true,
+      "leak": false,
+      "tagline": true,
+      "play": true,
+      "daily": true,
+      "fair": true,
+      "logo": {
+        "w": 56,
+        "h": 56
+      },
+      "echo": true,
+      "hasCanvas": true,
+      "errs": []
+    },
+    {
+      "id": "m16",
+      "ms": 8720,
+      "splash": false,
+      "title": "MNEMORA — Auto-Shoot Roguelite",
+      "mnemora": true,
+      "leak": false,
+      "tagline": true,
+      "play": true,
+      "daily": true,
+      "fair": true,
+      "logo": {
+        "w": 56,
+        "h": 56
+      },
+      "echo": true,
+      "hasCanvas": true,
+      "errs": []
+    },
+    {
+      "id": "f28",
+      "ms": 8924,
+      "splash": false,
+      "title": "MNEMORA — Auto-Shoot Roguelite",
+      "mnemora": true,
+      "leak": false,
+      "tagline": true,
+      "play": true,
+      "daily": true,
+      "fair": true,
+      "logo": {
+        "w": 56,
+        "h": 56
+      },
+      "echo": true,
+      "hasCanvas": true,
+      "errs": []
+    },
+    {
+      "id": "m35",
+      "ms": 8526,
+      "splash": false,
+      "title": "MNEMORA — Auto-Shoot Roguelite",
+      "mnemora": true,
+      "leak": false,
+      "tagline": true,
+      "play": true,
+      "daily": true,
+      "fair": true,
+      "logo": {
+        "w": 56,
+        "h": 56
+      },
+      "echo": true,
+      "hasCanvas": true,
+      "errs": []
+    },
+    {
+      "id": "c22",
+      "ms": 8424,
+      "splash": false,
+      "title": "MNEMORA — Auto-Shoot Roguelite",
+      "mnemora": true,
+      "leak": false,
+      "tagline": true,
+      "play": true,
+      "daily": true,
+      "fair": true,
+      "logo": {
+        "w": 56,
+        "h": 56
+      },
+      "echo": true,
+      "hasCanvas": true,
+      "errs": []
+    }
+  ],
+  "combinedScore": 7.7
+}

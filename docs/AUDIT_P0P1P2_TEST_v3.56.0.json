@@ -1,0 +1,48 @@
+{
+  "passed": 4,
+  "results": [
+    {
+      "id": "T1_home_footer",
+      "pass": true,
+      "closed": {
+        "more": true,
+        "prestigeHidden": true,
+        "chooseFrontHidden": true,
+        "play": true
+      },
+      "open": {
+        "prestige": true
+      }
+    },
+    {
+      "id": "T2_combat_api",
+      "pass": true,
+      "r": {
+        "canvas": true,
+        "dial": true,
+        "elite": true,
+        "v": "3.56.0",
+        "vfx": true,
+        "beat": true,
+        "boss": true
+      }
+    },
+    {
+      "id": "T3_ops",
+      "pass": true,
+      "r": {
+        "runbook": true,
+        "copy": true,
+        "truth": true
+      }
+    },
+    {
+      "id": "T4_shop",
+      "pass": true,
+      "r": {
+        "featured": true
+      }
+    }
+  ],
+  "errs": []
+}

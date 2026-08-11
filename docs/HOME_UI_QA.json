@@ -1,0 +1,550 @@
+[
+  {
+    "name": "phone-390",
+    "shot": "/workspace/screenshots/home-qa/phone-390.png",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "w": 390,
+    "h": 844,
+    "overflowX": false,
+    "overflowY": false,
+    "play": true,
+    "title": true,
+    "shop": true,
+    "version": "v3.13.4",
+    "hasContent": true,
+    "textLen": 568,
+    "textPreview": "₿ 120\n◆ 40\nv3.13.4\nREVOXEL\nNEON\nAuto-shoot · Draft · Boss\nBOSS\nSt 5\nin 4\n♂ Male\n♀ Female\nBest 0\nDAILY READY\nFIRST BOSS 🎁\nCh1 ☆☆☆\nCh2 ☆☆☆\nCh3 ☆☆☆\nCh4 ☆☆☆\n🔥0 · Day 3\nFree play\nBoss in 4\nWHY REVOXEL\nCinematic deaths\nWeapons you feel\nNew room rules\nFair shop · no gacha rolls · EN\nv3.13.4 · soft-prep\nT1 death card · T2 room novelty · T3 weapon FX · T4 analytics\nPLAY FREE🔥 CLAIM DAILY · STREAK 114-DAY LOGIN CALENDAR\nCHAPTER\n5-MIN\nRUSH\nFROST DAILY\nBOSS DRILL\n5-MIN · short clear · RUSH · 3 bosses\n▸ G",
+    "buttons": [
+      {
+        "text": "v3.13.4",
+        "y": 13,
+        "h": 27,
+        "w": 60
+      },
+      {
+        "text": "Ch1 ☆☆☆",
+        "y": 379,
+        "h": 22,
+        "w": 62
+      },
+      {
+        "text": "Ch2 ☆☆☆",
+        "y": 379,
+        "h": 22,
+        "w": 62
+      },
+      {
+        "text": "Ch3 ☆☆☆",
+        "y": 379,
+        "h": 22,
+        "w": 62
+      },
+      {
+        "text": "Ch4 ☆☆☆",
+        "y": 379,
+        "h": 22,
+        "w": 62
+      },
+      {
+        "text": "PLAY FREE",
+        "y": 460,
+        "h": 60,
+        "w": 350
+      },
+      {
+        "text": "🔥 CLAIM DAILY · STREAK 1",
+        "y": 528,
+        "h": 44,
+        "w": 350
+      },
+      {
+        "text": "14-DAY LOGIN CALENDAR",
+        "y": 580,
+        "h": 33,
+        "w": 350
+      },
+      {
+        "text": "CHAPTER",
+        "y": 620,
+        "h": 44,
+        "w": 113
+      },
+      {
+        "text": "5-MIN",
+        "y": 620,
+        "h": 44,
+        "w": 113
+      },
+      {
+        "text": "RUSH",
+        "y": 620,
+        "h": 44,
+        "w": 113
+      },
+      {
+        "text": "FROST DAILY",
+        "y": 670,
+        "h": 44,
+        "w": 113
+      },
+      {
+        "text": "BOSS DRILL",
+        "y": 670,
+        "h": 44,
+        "w": 113
+      },
+      {
+        "text": "▸ Goals & rewards · DAILY READY LAST STA",
+        "y": 744,
+        "h": 33,
+        "w": 350
+      },
+      {
+        "text": "DAILY ✓",
+        "y": 784,
+        "h": 44,
+        "w": 82
+      },
+      {
+        "text": "BP",
+        "y": 784,
+        "h": 44,
+        "w": 82
+      },
+      {
+        "text": "HANGAR",
+        "y": 784,
+        "h": 44,
+        "w": 82
+      },
+      {
+        "text": "SHOP",
+        "y": 784,
+        "h": 44,
+        "w": 82
+      }
+    ],
+    "playBtn": {
+      "text": "PLAY FREE",
+      "y": 460,
+      "h": 60,
+      "w": 350
+    },
+    "softChip": true,
+    "hydrated": true,
+    "bodyBg": "rgb(12, 18, 16)",
+    "ok": true
+  },
+  {
+    "name": "phone-360",
+    "shot": "/workspace/screenshots/home-qa/phone-360.png",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "w": 360,
+    "h": 740,
+    "overflowX": false,
+    "overflowY": false,
+    "play": true,
+    "title": true,
+    "shop": true,
+    "version": "v3.13.4",
+    "hasContent": true,
+    "textLen": 568,
+    "textPreview": "₿ 120\n◆ 40\nv3.13.4\nREVOXEL\nNEON\nAuto-shoot · Draft · Boss\nBOSS\nSt 5\nin 4\n♂ Male\n♀ Female\nBest 0\nDAILY READY\nFIRST BOSS 🎁\nCh1 ☆☆☆\nCh2 ☆☆☆\nCh3 ☆☆☆\nCh4 ☆☆☆\n🔥0 · Day 3\nFree play\nBoss in 4\nWHY REVOXEL\nCinematic deaths\nWeapons you feel\nNew room rules\nFair shop · no gacha rolls · EN\nv3.13.4 · soft-prep\nT1 death card · T2 room novelty · T3 weapon FX · T4 analytics\nPLAY FREE🔥 CLAIM DAILY · STREAK 114-DAY LOGIN CALENDAR\nCHAPTER\n5-MIN\nRUSH\nFROST DAILY\nBOSS DRILL\n5-MIN · short clear · RUSH · 3 bosses\n▸ G",
+    "buttons": [
+      {
+        "text": "v3.13.4",
+        "y": 13,
+        "h": 27,
+        "w": 60
+      },
+      {
+        "text": "Ch1 ☆☆☆",
+        "y": 376,
+        "h": 22,
+        "w": 62
+      },
+      {
+        "text": "Ch2 ☆☆☆",
+        "y": 376,
+        "h": 22,
+        "w": 62
+      },
+      {
+        "text": "Ch3 ☆☆☆",
+        "y": 376,
+        "h": 22,
+        "w": 62
+      },
+      {
+        "text": "Ch4 ☆☆☆",
+        "y": 376,
+        "h": 22,
+        "w": 62
+      },
+      {
+        "text": "PLAY FREE",
+        "y": 356,
+        "h": 60,
+        "w": 320
+      },
+      {
+        "text": "🔥 CLAIM DAILY · STREAK 1",
+        "y": 424,
+        "h": 44,
+        "w": 320
+      },
+      {
+        "text": "14-DAY LOGIN CALENDAR",
+        "y": 476,
+        "h": 33,
+        "w": 320
+      },
+      {
+        "text": "CHAPTER",
+        "y": 516,
+        "h": 44,
+        "w": 103
+      },
+      {
+        "text": "5-MIN",
+        "y": 516,
+        "h": 44,
+        "w": 103
+      },
+      {
+        "text": "RUSH",
+        "y": 516,
+        "h": 44,
+        "w": 103
+      },
+      {
+        "text": "FROST DAILY",
+        "y": 566,
+        "h": 44,
+        "w": 103
+      },
+      {
+        "text": "BOSS DRILL",
+        "y": 566,
+        "h": 44,
+        "w": 103
+      },
+      {
+        "text": "▸ Goals & rewards · DAILY READY LAST STA",
+        "y": 640,
+        "h": 33,
+        "w": 320
+      },
+      {
+        "text": "DAILY ✓",
+        "y": 680,
+        "h": 44,
+        "w": 74
+      },
+      {
+        "text": "BP",
+        "y": 680,
+        "h": 44,
+        "w": 74
+      },
+      {
+        "text": "HANGAR",
+        "y": 680,
+        "h": 44,
+        "w": 74
+      },
+      {
+        "text": "SHOP",
+        "y": 680,
+        "h": 44,
+        "w": 74
+      }
+    ],
+    "playBtn": {
+      "text": "PLAY FREE",
+      "y": 356,
+      "h": 60,
+      "w": 320
+    },
+    "softChip": true,
+    "hydrated": true,
+    "bodyBg": "rgb(12, 18, 16)",
+    "ok": true
+  },
+  {
+    "name": "tablet-820",
+    "shot": "/workspace/screenshots/home-qa/tablet-820.png",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "w": 820,
+    "h": 1180,
+    "overflowX": false,
+    "overflowY": false,
+    "play": true,
+    "title": true,
+    "shop": true,
+    "version": "v3.13.4",
+    "hasContent": true,
+    "textLen": 568,
+    "textPreview": "₿ 120\n◆ 40\nv3.13.4\nREVOXEL\nNEON\nAuto-shoot · Draft · Boss\nBOSS\nSt 5\nin 4\n♂ Male\n♀ Female\nBest 0\nDAILY READY\nFIRST BOSS 🎁\nCh1 ☆☆☆\nCh2 ☆☆☆\nCh3 ☆☆☆\nCh4 ☆☆☆\n🔥0 · Day 3\nFree play\nBoss in 4\nWHY REVOXEL\nCinematic deaths\nWeapons you feel\nNew room rules\nFair shop · no gacha rolls · EN\nv3.13.4 · soft-prep\nT1 death card · T2 room novelty · T3 weapon FX · T4 analytics\nPLAY FREE🔥 CLAIM DAILY · STREAK 114-DAY LOGIN CALENDAR\nCHAPTER\n5-MIN\nRUSH\nFROST DAILY\nBOSS DRILL\n5-MIN · short clear · RUSH · 3 bosses\n▸ G",
+    "buttons": [
+      {
+        "text": "v3.13.4",
+        "y": 13,
+        "h": 27,
+        "w": 60
+      },
+      {
+        "text": "Ch1 ☆☆☆",
+        "y": 628,
+        "h": 22,
+        "w": 62
+      },
+      {
+        "text": "Ch2 ☆☆☆",
+        "y": 628,
+        "h": 22,
+        "w": 62
+      },
+      {
+        "text": "Ch3 ☆☆☆",
+        "y": 628,
+        "h": 22,
+        "w": 62
+      },
+      {
+        "text": "Ch4 ☆☆☆",
+        "y": 628,
+        "h": 22,
+        "w": 62
+      },
+      {
+        "text": "PLAY FREE",
+        "y": 796,
+        "h": 60,
+        "w": 780
+      },
+      {
+        "text": "🔥 CLAIM DAILY · STREAK 1",
+        "y": 864,
+        "h": 44,
+        "w": 780
+      },
+      {
+        "text": "14-DAY LOGIN CALENDAR",
+        "y": 916,
+        "h": 33,
+        "w": 780
+      },
+      {
+        "text": "CHAPTER",
+        "y": 956,
+        "h": 44,
+        "w": 256
+      },
+      {
+        "text": "5-MIN",
+        "y": 956,
+        "h": 44,
+        "w": 256
+      },
+      {
+        "text": "RUSH",
+        "y": 956,
+        "h": 44,
+        "w": 256
+      },
+      {
+        "text": "FROST DAILY",
+        "y": 1006,
+        "h": 44,
+        "w": 256
+      },
+      {
+        "text": "BOSS DRILL",
+        "y": 1006,
+        "h": 44,
+        "w": 256
+      },
+      {
+        "text": "▸ Goals & rewards · DAILY READY LAST STA",
+        "y": 1080,
+        "h": 33,
+        "w": 780
+      },
+      {
+        "text": "DAILY ✓",
+        "y": 1120,
+        "h": 44,
+        "w": 189
+      },
+      {
+        "text": "BP",
+        "y": 1120,
+        "h": 44,
+        "w": 189
+      },
+      {
+        "text": "HANGAR",
+        "y": 1120,
+        "h": 44,
+        "w": 189
+      },
+      {
+        "text": "SHOP",
+        "y": 1120,
+        "h": 44,
+        "w": 189
+      }
+    ],
+    "playBtn": {
+      "text": "PLAY FREE",
+      "y": 796,
+      "h": 60,
+      "w": 780
+    },
+    "softChip": true,
+    "hydrated": true,
+    "bodyBg": "rgb(12, 18, 16)",
+    "ok": true
+  },
+  {
+    "name": "desktop-1280",
+    "shot": "/workspace/screenshots/home-qa/desktop-1280.png",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "w": 1280,
+    "h": 800,
+    "overflowX": false,
+    "overflowY": false,
+    "play": true,
+    "title": true,
+    "shop": true,
+    "version": "v3.13.4",
+    "hasContent": true,
+    "textLen": 568,
+    "textPreview": "₿ 120\n◆ 40\nv3.13.4\nREVOXEL\nNEON\nAuto-shoot · Draft · Boss\nBOSS\nSt 5\nin 4\n♂ Male\n♀ Female\nBest 0\nDAILY READY\nFIRST BOSS 🎁\nCh1 ☆☆☆\nCh2 ☆☆☆\nCh3 ☆☆☆\nCh4 ☆☆☆\n🔥0 · Day 3\nFree play\nBoss in 4\nWHY REVOXEL\nCinematic deaths\nWeapons you feel\nNew room rules\nFair shop · no gacha rolls · EN\nv3.13.4 · soft-prep\nT1 death card · T2 room novelty · T3 weapon FX · T4 analytics\nPLAY FREE🔥 CLAIM DAILY · STREAK 114-DAY LOGIN CALENDAR\nCHAPTER\n5-MIN\nRUSH\nFROST DAILY\nBOSS DRILL\n5-MIN · short clear · RUSH · 3 bosses\n▸ G",
+    "buttons": [
+      {
+        "text": "v3.13.4",
+        "y": 13,
+        "h": 27,
+        "w": 60
+      },
+      {
+        "text": "Ch1 ☆☆☆",
+        "y": 397,
+        "h": 22,
+        "w": 62
+      },
+      {
+        "text": "Ch2 ☆☆☆",
+        "y": 397,
+        "h": 22,
+        "w": 62
+      },
+      {
+        "text": "Ch3 ☆☆☆",
+        "y": 397,
+        "h": 22,
+        "w": 62
+      },
+      {
+        "text": "Ch4 ☆☆☆",
+        "y": 397,
+        "h": 22,
+        "w": 62
+      },
+      {
+        "text": "PLAY FREE",
+        "y": 416,
+        "h": 60,
+        "w": 1240
+      },
+      {
+        "text": "🔥 CLAIM DAILY · STREAK 1",
+        "y": 484,
+        "h": 44,
+        "w": 1240
+      },
+      {
+        "text": "14-DAY LOGIN CALENDAR",
+        "y": 536,
+        "h": 33,
+        "w": 1240
+      },
+      {
+        "text": "CHAPTER",
+        "y": 576,
+        "h": 44,
+        "w": 409
+      },
+      {
+        "text": "5-MIN",
+        "y": 576,
+        "h": 44,
+        "w": 409
+      },
+      {
+        "text": "RUSH",
+        "y": 576,
+        "h": 44,
+        "w": 409
+      },
+      {
+        "text": "FROST DAILY",
+        "y": 626,
+        "h": 44,
+        "w": 409
+      },
+      {
+        "text": "BOSS DRILL",
+        "y": 626,
+        "h": 44,
+        "w": 409
+      },
+      {
+        "text": "▸ Goals & rewards · DAILY READY LAST STA",
+        "y": 700,
+        "h": 33,
+        "w": 1240
+      },
+      {
+        "text": "DAILY ✓",
+        "y": 740,
+        "h": 44,
+        "w": 304
+      },
+      {
+        "text": "BP",
+        "y": 740,
+        "h": 44,
+        "w": 304
+      },
+      {
+        "text": "HANGAR",
+        "y": 740,
+        "h": 44,
+        "w": 304
+      },
+      {
+        "text": "SHOP",
+        "y": 740,
+        "h": 44,
+        "w": 304
+      }
+    ],
+    "playBtn": {
+      "text": "PLAY FREE",
+      "y": 416,
+      "h": 60,
+      "w": 1240
+    },
+    "softChip": true,
+    "hydrated": true,
+    "bodyBg": "rgb(12, 18, 16)",
+    "ok": true
+  }
+]

@@ -1,0 +1,350 @@
+{
+  "version": "3.47.0",
+  "date": "2026-08-08",
+  "method": "5 mobile personas Playwright + competitive model",
+  "userTest": {
+    "n": 5,
+    "avgOverall": 7.95,
+    "byDim": {
+      "brand": 8.4,
+      "clarity": 7.8,
+      "fairTrust": 8.3,
+      "combatHook": 8,
+      "metaLoop": 7.6,
+      "monDesire": 7.4,
+      "identityUSP": 8.2,
+      "friction": 7.5
+    },
+    "brandHit": "5/5",
+    "leak": 0,
+    "echoHit": "5/5",
+    "nemesisHit": "4/5",
+    "avgHomeMs": 4100,
+    "personas": [
+      {
+        "id": "f18",
+        "label": "F18 fashion/casual",
+        "overall": 7.95,
+        "quote": "Fashion lane exists; want runway moment not just grid.",
+        "echo": true,
+        "nemesis": true,
+        "errs": 0
+      },
+      {
+        "id": "m16",
+        "label": "M16 skill/hardcore",
+        "overall": 7.95,
+        "quote": "Echo reads as skill identity — better than generic auto-shoot.",
+        "echo": true,
+        "nemesis": false,
+        "errs": 0
+      },
+      {
+        "id": "f28",
+        "label": "F28 busy/short",
+        "overall": 7.95,
+        "quote": "Reach home fast enough for a coffee session.",
+        "echo": true,
+        "nemesis": true,
+        "errs": 0
+      },
+      {
+        "id": "m35",
+        "label": "M35 parent/fair",
+        "overall": 7.95,
+        "quote": "Fair cues visible — wallet feels safer than Archero gear.",
+        "echo": true,
+        "nemesis": true,
+        "errs": 0
+      },
+      {
+        "id": "c22",
+        "label": "22 creator/share",
+        "overall": 7.95,
+        "quote": "MNEMORA is shareable; want Echo Replay without dying first.",
+        "echo": true,
+        "nemesis": true,
+        "errs": 0
+      }
+    ]
+  },
+  "competitive": {
+    "dimensions": [
+      {
+        "id": "art_desire",
+        "label": "Art desire / ASO CTR",
+        "a2": 9.2,
+        "sk": 8.4,
+        "us": 7.4,
+        "note": "Chibi solid; still below Habby polish",
+        "gapA2": -1.8,
+        "gapSK": -1
+      },
+      {
+        "id": "combat_read",
+        "label": "Combat readability",
+        "a2": 9,
+        "sk": 8,
+        "us": 8.1,
+        "note": "Echo chip + telegraphs improving",
+        "gapA2": -0.9,
+        "gapSK": 0.1
+      },
+      {
+        "id": "session_hook",
+        "label": "Session hook (first 60s)",
+        "a2": 9,
+        "sk": 7.5,
+        "us": 7.6,
+        "note": "Splash+phonetic good; modal risk",
+        "gapA2": -1.4,
+        "gapSK": 0.1
+      },
+      {
+        "id": "build_fantasy",
+        "label": "Build / weapon fantasy",
+        "a2": 8.5,
+        "sk": 9.2,
+        "us": 7.8,
+        "note": "MODES good; zoo thinner than SK",
+        "gapA2": -0.7,
+        "gapSK": -1.4
+      },
+      {
+        "id": "identity_usp",
+        "label": "Unique verbs",
+        "a2": 6.5,
+        "sk": 8,
+        "us": 8.6,
+        "note": "Echo + Nemesis + Death/Replay cards LEAD",
+        "gapA2": 2.1,
+        "gapSK": 0.6
+      },
+      {
+        "id": "liveops",
+        "label": "Liveops density",
+        "a2": 9,
+        "sk": 8,
+        "us": 7,
+        "note": "Calendar exists; cadence thin",
+        "gapA2": -2,
+        "gapSK": -1
+      },
+      {
+        "id": "mon_trust",
+        "label": "Monetization trust",
+        "a2": 5.5,
+        "sk": 6.5,
+        "us": 8.7,
+        "note": "Fair cosmetics LEAD",
+        "gapA2": 3.2,
+        "gapSK": 2.2
+      },
+      {
+        "id": "mon_depth",
+        "label": "Monetization depth ARPDAU",
+        "a2": 9,
+        "sk": 8,
+        "us": 6.8,
+        "note": "Intentionally shallower",
+        "gapA2": -2.2,
+        "gapSK": -1.2
+      },
+      {
+        "id": "social",
+        "label": "Social / share",
+        "a2": 6,
+        "sk": 8.5,
+        "us": 7.8,
+        "note": "Death+Echo cards; no co-op",
+        "gapA2": 1.8,
+        "gapSK": -0.7
+      },
+      {
+        "id": "retention_meta",
+        "label": "D7 meta reasons",
+        "a2": 9,
+        "sk": 8.2,
+        "us": 7.5,
+        "note": "Dailies/BP/nemesis; need runway",
+        "gapA2": -1.5,
+        "gapSK": -0.7
+      }
+    ],
+    "totals": {
+      "a2": 8.07,
+      "sk": 8.03,
+      "us": 7.73
+    }
+  },
+  "leads": [
+    "identity_usp",
+    "mon_trust"
+  ],
+  "trailsA2": [
+    {
+      "id": "mon_depth",
+      "label": "Monetization depth ARPDAU",
+      "a2": 9,
+      "sk": 8,
+      "us": 6.8,
+      "note": "Intentionally shallower",
+      "gapA2": -2.2,
+      "gapSK": -1.2
+    },
+    {
+      "id": "liveops",
+      "label": "Liveops density",
+      "a2": 9,
+      "sk": 8,
+      "us": 7,
+      "note": "Calendar exists; cadence thin",
+      "gapA2": -2,
+      "gapSK": -1
+    },
+    {
+      "id": "art_desire",
+      "label": "Art desire / ASO CTR",
+      "a2": 9.2,
+      "sk": 8.4,
+      "us": 7.4,
+      "note": "Chibi solid; still below Habby polish",
+      "gapA2": -1.8,
+      "gapSK": -1
+    },
+    {
+      "id": "retention_meta",
+      "label": "D7 meta reasons",
+      "a2": 9,
+      "sk": 8.2,
+      "us": 7.5,
+      "note": "Dailies/BP/nemesis; need runway",
+      "gapA2": -1.5,
+      "gapSK": -0.7
+    },
+    {
+      "id": "session_hook",
+      "label": "Session hook (first 60s)",
+      "a2": 9,
+      "sk": 7.5,
+      "us": 7.6,
+      "note": "Splash+phonetic good; modal risk",
+      "gapA2": -1.4,
+      "gapSK": 0.1
+    }
+  ],
+  "trailsSK": [
+    {
+      "id": "build_fantasy",
+      "label": "Build / weapon fantasy",
+      "a2": 8.5,
+      "sk": 9.2,
+      "us": 7.8,
+      "note": "MODES good; zoo thinner than SK",
+      "gapA2": -0.7,
+      "gapSK": -1.4
+    },
+    {
+      "id": "mon_depth",
+      "label": "Monetization depth ARPDAU",
+      "a2": 9,
+      "sk": 8,
+      "us": 6.8,
+      "note": "Intentionally shallower",
+      "gapA2": -2.2,
+      "gapSK": -1.2
+    },
+    {
+      "id": "art_desire",
+      "label": "Art desire / ASO CTR",
+      "a2": 9.2,
+      "sk": 8.4,
+      "us": 7.4,
+      "note": "Chibi solid; still below Habby polish",
+      "gapA2": -1.8,
+      "gapSK": -1
+    },
+    {
+      "id": "liveops",
+      "label": "Liveops density",
+      "a2": 9,
+      "sk": 8,
+      "us": 7,
+      "note": "Calendar exists; cadence thin",
+      "gapA2": -2,
+      "gapSK": -1
+    }
+  ],
+  "improvements": [
+    {
+      "rank": 1,
+      "title": "Boss Signature Teach (1.2s silent)",
+      "why": "combat_read + session_hook vs A2",
+      "metric": "boss1_clear",
+      "effort": "M"
+    },
+    {
+      "rank": 2,
+      "title": "Fashion Runway Live (weekly look card)",
+      "why": "monDesire + female D7 + mon_depth fair",
+      "metric": "skin_iap",
+      "effort": "M"
+    },
+    {
+      "rank": 3,
+      "title": "Fair Meter hangar UI",
+      "why": "double-down mon_trust USP for reviews/publishers",
+      "metric": "starter_cvr",
+      "effort": "S"
+    },
+    {
+      "rank": 4,
+      "title": "Echo Replay mid-run toast (not only death)",
+      "why": "social shares without forcing death",
+      "metric": "share_rate",
+      "effort": "S"
+    },
+    {
+      "rank": 5,
+      "title": "Weapon fantasy +2 MODES / VFX pack",
+      "why": "close build_fantasy gap vs SK",
+      "metric": "session_length",
+      "effort": "M"
+    },
+    {
+      "rank": 6,
+      "title": "Liveops 90d content density (3 events/week)",
+      "why": "liveops gap vs A2",
+      "metric": "D7",
+      "effort": "M"
+    },
+    {
+      "rank": 7,
+      "title": "Chapter key art posters (5 biomes)",
+      "why": "art_desire without full redraw",
+      "metric": "ASO CTR",
+      "effort": "M"
+    },
+    {
+      "rank": 8,
+      "title": "Modal governor hard QA + single CTA home",
+      "why": "friction from user test history",
+      "metric": "time_to_play",
+      "effort": "S"
+    },
+    {
+      "rank": 9,
+      "title": "Crew Whisper async tip (1/day)",
+      "why": "social without co-op scope",
+      "metric": "D7",
+      "effort": "M"
+    },
+    {
+      "rank": 10,
+      "title": "Chapter OST stems crossfade",
+      "why": "perceived quality / art gap soft",
+      "metric": "session_min",
+      "effort": "M"
+    }
+  ]
+}

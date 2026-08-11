@@ -1,0 +1,62 @@
+/** Canonical analytics events — web Firebase + native + MMP bridge. */
+
+export type AnalyticsParams = Record<string, string | number | boolean | null | undefined>;
+
+export const AnalyticsEvents = {
+  APP_OPEN: "app_open",
+  SCREEN_VIEW: "screen_view",
+  LANG_CHANGE: "lang_change",
+  SESSION_START: "session_start",
+  DAY1_RETURN: "day1_return",
+  DAY7_RETURN: "day7_return",
+  STREAK_MILESTONE: "streak_milestone",
+  KPI_SNAPSHOT: "kpi_snapshot",
+  RETURN_DAY: "return_day",
+
+  RUN_START: "run_start",
+  ABILITY_PICK: "ability_pick",
+  STAGE_ENTER: "stage_enter",
+  STAGE_CLEAR: "stage_clear",
+  BOSS_INTRO: "boss_intro",
+  BOSS_KILL: "boss_kill",
+  LEVEL_UP: "level_up",
+  TREASURE_OPEN: "treasure_open",
+  PLAYER_DEATH: "player_death",
+  REVIVE: "revive",
+  RUN_END: "run_end",
+  TUTORIAL_COMPLETE: "tutorial_complete",
+
+  HANGAR_UPGRADE: "hangar_upgrade",
+  SKIN_UNLOCK: "skin_unlock",
+  DAILY_CLAIM: "daily_claim",
+  AD_READY: "ad_ready",
+  AD_IMPRESSION: "ad_impression",
+  AD_REWARD: "ad_reward",
+  AD_SKIP: "ad_skip",
+  AD_ERROR: "ad_error",
+  IAP_CLICK: "iap_click",
+  IAP_PURCHASE: "iap_purchase",
+  IAP_ERROR: "iap_error",
+  APP_ERROR: "app_error",
+  BREADCRUMB: "breadcrumb",
+  FIRST_PURCHASE: "first_purchase",
+  LIVEOPS_IMPRESSION: "liveops_impression",
+  DEATH_SHARE: "death_share",
+  SCENARIO_ENTER: "scenario_enter",
+  WEAPON_SWAP: "weapon_swap",
+  SOFT_KPI: "soft_kpi",
+  ECHO_USE: "echo_use",
+  MODE_SWAP: "mode_swap",
+  RETURN_HOOK_CLAIM: "return_hook_claim",
+  LIVEOPS_CLAIM: "liveops_claim",
+  IAP_VIEW: "iap_view",
+  SHOP_OPEN: "shop_open",
+  FIRST_PLAY: "first_play",
+  FTUE_COMPLETE: "ftue_complete",
+  SOFT_GREEN_LIGHT: "soft_green_light",
+  FEATURED_FRONT: "featured_front",
+  CRISIS_OPTIN: "crisis_optin",
+} as const;
+
+export type AnalyticsEventName =
+  (typeof AnalyticsEvents)[keyof typeof AnalyticsEvents];

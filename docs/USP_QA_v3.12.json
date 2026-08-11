@@ -1,0 +1,27 @@
+{
+  "hasUsp": true,
+  "intro": {
+    "scenarioIntroT": 0,
+    "title": "STREET SWEEP",
+    "weaponName": "Pulse Rail",
+    "traits": [
+      "Reliable",
+      "Trail bolts"
+    ]
+  },
+  "swap": {
+    "weapon": "twin_blaster",
+    "name": "Twin Blaster",
+    "msg": "⚔ Twin Blaster · ×2 muzzle · +ROF",
+    "anim": 0.44444444444444425
+  },
+  "death": {
+    "phase": "death_cam",
+    "killer": "QA",
+    "tip": "Clutch: Last Stand once · then Free / Ad / Gem revive",
+    "grade": "D",
+    "share": "REVOXEL · D-rank wipe · Stage 1 · 0 kills · by QA"
+  },
+  "errs": [],
+  "ok": true
+}

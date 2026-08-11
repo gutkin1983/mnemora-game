@@ -1,0 +1,47 @@
+{
+  "passed": 4,
+  "results": [
+    {
+      "id": "T1_quiet_gov",
+      "pass": true,
+      "r": {
+        "play": true,
+        "softOpsHidden": true,
+        "quiet": true,
+        "cards": true,
+        "noLiveops": true,
+        "v": "3.61.0",
+        "freeze": true,
+        "keywords": "roguelike,action,one thumb,echo,fair cosmetics,offline,boss rush,survivor,arcade shooter,short session"
+      }
+    },
+    {
+      "id": "T2_hangar_ftue",
+      "pass": true,
+      "r": {
+        "ftue": true
+      }
+    },
+    {
+      "id": "T3_combat_mech",
+      "pass": true,
+      "r": {
+        "canvas": true,
+        "dial": true,
+        "mech": true,
+        "teach": true,
+        "chrome": true
+      }
+    },
+    {
+      "id": "T4_starter",
+      "pass": true,
+      "r": {
+        "low": false,
+        "ok": true,
+        "bought": false
+      }
+    }
+  ],
+  "errs": []
+}

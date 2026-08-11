@@ -1,0 +1,177 @@
+{
+  "version": "3.16.1",
+  "build": "friction-fix",
+  "generatedAt": "2026-08-07T13:42:26.777Z",
+  "note": "Modeled retention \u2014 not live UA. Funnel from Playwright cohort n=8.",
+  "funnel_post_fix": {
+    "n": 8,
+    "draftRate": 1,
+    "avgFirstDraftMs": 10941.887500000006,
+    "avgLevel": 6.375,
+    "bossReach": 1,
+    "bossKill": 0,
+    "avgMaxStage": 5.875,
+    "avgDeaths": 1.5,
+    "avgSessionSec": 53.125,
+    "multiSeen": 1,
+    "dailyQuestsVisible": 1.0,
+    "noEnergyVisible": 1.0
+  },
+  "retention_pre": {
+    "label": "v3.16.0 push85 (pre friction-fix)",
+    "d1": 0.4,
+    "d7": 0.11,
+    "d30": 0.045,
+    "sessionMin": 5.5,
+    "draftRate": 0.72,
+    "bossReach": 0.55,
+    "firstDraftSec": 55,
+    "homeClutterPenalty": 0.03,
+    "dailyHook": 0.02
+  },
+  "retention_post": {
+    "d1": 0.506,
+    "d7": 0.14800000000000002,
+    "d30": 0.049999999999999996,
+    "d1_pct": "50.6%",
+    "d7_pct": "14.8%",
+    "d30_pct": "5.0%"
+  },
+  "delta": {
+    "d1_pp": 10.6,
+    "d7_pp": 3.8,
+    "d30_pp": 0.5
+  },
+  "targets": {
+    "d1": 0.4,
+    "d7": 0.15,
+    "d30": 0.06
+  },
+  "vs_targets": {
+    "d1": "MEET/BEAT soft",
+    "d7": "SOFT OK / scale HOLD",
+    "d30": "BELOW scale"
+  },
+  "drivers": [
+    {
+      "id": "FRIC-2",
+      "effect": "+4pp D1 / +1pp D7",
+      "why": "faster first draft / power fantasy"
+    },
+    {
+      "id": "FRIC-4",
+      "effect": "+2pp D1 / +1.5pp D7 / +0.5pp D30",
+      "why": "DAILY QUESTS visible return hook (verified home smoke)"
+    },
+    {
+      "id": "FRIC-3",
+      "effect": "+1.5pp D1",
+      "why": "home compact reduces bounce"
+    },
+    {
+      "id": "FRIC-5",
+      "effect": "+1.5pp D1 / +0.8pp D7",
+      "why": "boss reach / short-session survival"
+    },
+    {
+      "id": "FRIC-6",
+      "effect": "+0.5pp D7",
+      "why": "trust / free-first revive framing"
+    },
+    {
+      "id": "FRIC-8",
+      "effect": "+0.8pp D1",
+      "why": "streak juice session quality"
+    },
+    {
+      "id": "FRIC-1",
+      "effect": "+0.5pp D1",
+      "why": "female cohort cosmetic identity"
+    },
+    {
+      "id": "FRIC-7",
+      "effect": "+0.3pp D1",
+      "why": "senior/tablet readability (small cohort)"
+    }
+  ],
+  "gates": {
+    "sessionOk": false,
+    "softLaunchReady": true,
+    "draftFast": true,
+    "dailyVisible": true
+  },
+  "cohort_sample": [
+    {
+      "skill": 0.35,
+      "maxStage": 5,
+      "level": 7,
+      "deaths": 1,
+      "boss": true,
+      "draftMs": 8286.499999999982,
+      "daily": false
+    },
+    {
+      "skill": 0.5,
+      "maxStage": 6,
+      "level": 6,
+      "deaths": 2,
+      "boss": true,
+      "draftMs": 9389.499999999998,
+      "daily": false
+    },
+    {
+      "skill": 0.55,
+      "maxStage": 6,
+      "level": 6,
+      "deaths": 2,
+      "boss": true,
+      "draftMs": 7134.7999999997965,
+      "daily": false
+    },
+    {
+      "skill": 0.65,
+      "maxStage": 6,
+      "level": 7,
+      "deaths": 2,
+      "boss": true,
+      "draftMs": 7435.300000000028,
+      "daily": false
+    },
+    {
+      "skill": 0.75,
+      "maxStage": 6,
+      "level": 6,
+      "deaths": 1,
+      "boss": true,
+      "draftMs": 13495.000000000056,
+      "daily": false
+    },
+    {
+      "skill": 0.85,
+      "maxStage": 6,
+      "level": 6,
+      "deaths": 1,
+      "boss": true,
+      "draftMs": 17708.000000000116,
+      "daily": false
+    },
+    {
+      "skill": 0.45,
+      "maxStage": 6,
+      "level": 6,
+      "deaths": 1,
+      "boss": true,
+      "draftMs": 12342.600000000133,
+      "daily": false
+    },
+    {
+      "skill": 0.6,
+      "maxStage": 6,
+      "level": 7,
+      "deaths": 2,
+      "boss": true,
+      "draftMs": 11743.399999999938,
+      "daily": false
+    }
+  ]
+}

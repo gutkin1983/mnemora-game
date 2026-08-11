@@ -1,0 +1,229 @@
+{
+  "version": "3.48.0",
+  "date": "2026-08-08",
+  "systems": {
+    "rest": "3.48.0",
+    "g14": "3.47.1",
+    "t5": "3.47.0",
+    "liveops": 7,
+    "keyart": 5,
+    "ost": 5,
+    "whisper": "Echo-7",
+    "fairCosmetic": 1,
+    "vfx": 9
+  },
+  "home": {
+    "mnemora": true,
+    "liveopsWeek": true,
+    "runway": true,
+    "whisper": true,
+    "play": true,
+    "fairHome": true
+  },
+  "hangar": {
+    "fair": true
+  },
+  "shop": {
+    "runway": true
+  },
+  "combat": {
+    "echo": true,
+    "ost": true,
+    "keyart": true,
+    "canvas": true
+  },
+  "errs": [],
+  "lab": {
+    "brand": 8.5,
+    "liveops": 8.2,
+    "monTrust": 8.9,
+    "monDesire": 7.8,
+    "combat": 8.3,
+    "social": 8.1,
+    "overall": 8.33
+  },
+  "competitive": {
+    "dims": [
+      {
+        "id": "art_desire",
+        "label": "Art desire / ASO CTR",
+        "a2": 9.2,
+        "sk": 8.4,
+        "us": 7.7,
+        "note": "Key art posters + OST help; still below Habby",
+        "gapA2": -1.5,
+        "gapSK": -0.7
+      },
+      {
+        "id": "combat_read",
+        "label": "Combat readability",
+        "a2": 9,
+        "sk": 8,
+        "us": 8.3,
+        "note": "Boss teach + mode VFX",
+        "gapA2": -0.7,
+        "gapSK": 0.3
+      },
+      {
+        "id": "session_hook",
+        "label": "Session hook 60s",
+        "a2": 9,
+        "sk": 7.5,
+        "us": 7.9,
+        "note": "Whisper + liveops board + splash",
+        "gapA2": -1.1,
+        "gapSK": 0.4
+      },
+      {
+        "id": "build_fantasy",
+        "label": "Weapon fantasy",
+        "a2": 8.5,
+        "sk": 9.2,
+        "us": 8.2,
+        "note": "MODE VFX+ + ARC/NOVA",
+        "gapA2": -0.3,
+        "gapSK": -1
+      },
+      {
+        "id": "identity_usp",
+        "label": "Unique verbs",
+        "a2": 6.5,
+        "sk": 8,
+        "us": 8.8,
+        "note": "Echo·Nemesis·Replay·Whisper LEAD",
+        "gapA2": 2.3,
+        "gapSK": 0.8
+      },
+      {
+        "id": "liveops",
+        "label": "Liveops density",
+        "a2": 9,
+        "sk": 8,
+        "us": 8,
+        "note": "3 headline + daily fillers",
+        "gapA2": -1,
+        "gapSK": 0
+      },
+      {
+        "id": "mon_trust",
+        "label": "Mon trust",
+        "a2": 5.5,
+        "sk": 6.5,
+        "us": 8.9,
+        "note": "Fair Meter LEAD",
+        "gapA2": 3.4,
+        "gapSK": 2.4
+      },
+      {
+        "id": "mon_depth",
+        "label": "ARPDAU depth",
+        "a2": 9,
+        "sk": 8,
+        "us": 7.1,
+        "note": "Runway + starter; still fair-shallow",
+        "gapA2": -1.9,
+        "gapSK": -0.9
+      },
+      {
+        "id": "social",
+        "label": "Social / share",
+        "a2": 6,
+        "sk": 8.5,
+        "us": 8.2,
+        "note": "Death+Echo+Runway cards",
+        "gapA2": 2.2,
+        "gapSK": -0.3
+      },
+      {
+        "id": "retention_meta",
+        "label": "D7 meta",
+        "a2": 9,
+        "sk": 8.2,
+        "us": 8,
+        "note": "Whisper·liveops·runway·calendar",
+        "gapA2": -1,
+        "gapSK": -0.2
+      }
+    ],
+    "totals": {
+      "a2": 8.07,
+      "sk": 8.03,
+      "us": 8.11
+    },
+    "leads": [
+      "identity_usp",
+      "mon_trust"
+    ],
+    "trailsA2": [
+      {
+        "id": "mon_depth",
+        "label": "ARPDAU depth",
+        "a2": 9,
+        "sk": 8,
+        "us": 7.1,
+        "note": "Runway + starter; still fair-shallow",
+        "gapA2": -1.9,
+        "gapSK": -0.9
+      },
+      {
+        "id": "art_desire",
+        "label": "Art desire / ASO CTR",
+        "a2": 9.2,
+        "sk": 8.4,
+        "us": 7.7,
+        "note": "Key art posters + OST help; still below Habby",
+        "gapA2": -1.5,
+        "gapSK": -0.7
+      },
+      {
+        "id": "session_hook",
+        "label": "Session hook 60s",
+        "a2": 9,
+        "sk": 7.5,
+        "us": 7.9,
+        "note": "Whisper + liveops board + splash",
+        "gapA2": -1.1,
+        "gapSK": 0.4
+      },
+      {
+        "id": "liveops",
+        "label": "Liveops density",
+        "a2": 9,
+        "sk": 8,
+        "us": 8,
+        "note": "3 headline + daily fillers",
+        "gapA2": -1,
+        "gapSK": 0
+      },
+      {
+        "id": "retention_meta",
+        "label": "D7 meta",
+        "a2": 9,
+        "sk": 8.2,
+        "us": 8,
+        "note": "Whisper·liveops·runway·calendar",
+        "gapA2": -1,
+        "gapSK": -0.2
+      },
+      {
+        "id": "combat_read",
+        "label": "Combat readability",
+        "a2": 9,
+        "sk": 8,
+        "us": 8.3,
+        "note": "Boss teach + mode VFX",
+        "gapA2": -0.7,
+        "gapSK": 0.3
+      }
+    ]
+  },
+  "shipped_this_turn": [
+    "weapon_vfx+",
+    "liveops_density",
+    "chapter_keyart",
+    "home_cta",
+    "crew_whisper",
+    "chapter_ost"
+  ],
+  "prev_lab_overall": 7.95
+}

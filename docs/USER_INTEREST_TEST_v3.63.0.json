@@ -1,0 +1,322 @@
+{
+  "date": "2026-08-09T15:25:40.780Z",
+  "version": "3.63.0",
+  "method": "6 personas × home/shop/combat/hangar · interest & mood model",
+  "averages": {
+    "interest": 7.71,
+    "curiosity": 6.6,
+    "clarity": 6.76,
+    "novelty": 7.48,
+    "funFirstMin": 8.57,
+    "combat": 8.71,
+    "fashion": 7.02,
+    "fair": 8.79,
+    "monInterest": 7.94
+  },
+  "moods": {
+    "interested": 5,
+    "hooked": 1
+  },
+  "personas": [
+    {
+      "persona": "ph_f_18",
+      "name": "PH F 18 — fashion / skins",
+      "market": "PH",
+      "age": 18,
+      "scores": {
+        "curiosity": 6.6,
+        "clarity": 6.5,
+        "novelty": 7.67,
+        "signals": {
+          "hasPlay": true,
+          "hasEcho": true,
+          "hasFair": true,
+          "clutter": 8,
+          "playCount": 2
+        },
+        "fashion": 8.29,
+        "fair": 8.76,
+        "monInterest": 8.62,
+        "combat": 7.99,
+        "funFirstMin": 8.19,
+        "hangarOk": true
+      },
+      "mood": "interested",
+      "interest": 7.58,
+      "returnIntent": "medium-high",
+      "quote": "Cute pilots — show me more skins in first run though",
+      "frictions": [
+        {
+          "id": "home_clutter",
+          "sev": "P0",
+          "note": "Home feels busy — kills first curiosity"
+        }
+      ]
+    },
+    {
+      "persona": "ph_m_22",
+      "name": "PH M 22 — skill / boss",
+      "market": "PH",
+      "age": 22,
+      "scores": {
+        "curiosity": 6.6,
+        "clarity": 6.3,
+        "novelty": 7.48,
+        "signals": {
+          "hasPlay": true,
+          "hasEcho": true,
+          "hasFair": true,
+          "clutter": 8,
+          "playCount": 2
+        },
+        "fashion": 6.45,
+        "fair": 8.24,
+        "monInterest": 7.43,
+        "combat": 9.52,
+        "funFirstMin": 9.29,
+        "hangarOk": true
+      },
+      "mood": "interested",
+      "interest": 7.86,
+      "returnIntent": "medium-high",
+      "quote": "Controls fine, give me nastier elites and weapon identity",
+      "frictions": [
+        {
+          "id": "home_clutter",
+          "sev": "P0",
+          "note": "Home feels busy — kills first curiosity"
+        }
+      ]
+    },
+    {
+      "persona": "id_f_28",
+      "name": "ID F 28 — short sessions",
+      "market": "ID",
+      "age": 28,
+      "scores": {
+        "curiosity": 6.6,
+        "clarity": 7.28,
+        "novelty": 7.12,
+        "signals": {
+          "hasPlay": true,
+          "hasEcho": true,
+          "hasFair": true,
+          "clutter": 8,
+          "playCount": 2
+        },
+        "fashion": 7.5,
+        "fair": 9.26,
+        "monInterest": 8.37,
+        "combat": 8.24,
+        "funFirstMin": 8.21,
+        "hangarOk": true
+      },
+      "mood": "interested",
+      "interest": 7.66,
+      "returnIntent": "medium-high",
+      "quote": "I can play quick — keep home quiet",
+      "frictions": [
+        {
+          "id": "home_clutter",
+          "sev": "P0",
+          "note": "Home feels busy — kills first curiosity"
+        }
+      ]
+    },
+    {
+      "persona": "us_m_35",
+      "name": "US M 35 — Archero refugee",
+      "market": "US",
+      "age": 35,
+      "scores": {
+        "curiosity": 6.6,
+        "clarity": 6.7,
+        "novelty": 7.85,
+        "signals": {
+          "hasPlay": true,
+          "hasEcho": true,
+          "hasFair": true,
+          "clutter": 8,
+          "playCount": 2
+        },
+        "fashion": 6.19,
+        "fair": 9.77,
+        "monInterest": 7.82,
+        "combat": 9.01,
+        "funFirstMin": 8.56,
+        "hangarOk": true
+      },
+      "mood": "interested",
+      "interest": 7.78,
+      "returnIntent": "medium-high",
+      "quote": "Fair mon is the pitch — prove it every screen",
+      "frictions": [
+        {
+          "id": "home_clutter",
+          "sev": "P0",
+          "note": "Home feels busy — kills first curiosity"
+        }
+      ]
+    },
+    {
+      "persona": "de_f_42",
+      "name": "DE F 42 — mom / casual",
+      "market": "DE",
+      "age": 42,
+      "scores": {
+        "curiosity": 6.6,
+        "clarity": 7.67,
+        "novelty": 6.75,
+        "signals": {
+          "hasPlay": true,
+          "hasEcho": true,
+          "hasFair": true,
+          "clutter": 8,
+          "playCount": 2
+        },
+        "fashion": 6.71,
+        "fair": 9.01,
+        "monInterest": 7.85,
+        "combat": 7.73,
+        "funFirstMin": 7.47,
+        "hangarOk": true
+      },
+      "mood": "interested",
+      "interest": 7.34,
+      "returnIntent": "medium-high",
+      "quote": "I just want one big Play button and simple goals",
+      "frictions": [
+        {
+          "id": "home_clutter",
+          "sev": "P0",
+          "note": "Home feels busy — kills first curiosity"
+        }
+      ]
+    },
+    {
+      "persona": "br_m_16",
+      "name": "BR M 16 — dopamine / content",
+      "market": "BR",
+      "age": 16,
+      "scores": {
+        "curiosity": 6.6,
+        "clarity": 6.11,
+        "novelty": 8.03,
+        "signals": {
+          "hasPlay": true,
+          "hasEcho": true,
+          "hasFair": true,
+          "clutter": 8,
+          "playCount": 2
+        },
+        "fashion": 6.97,
+        "fair": 7.73,
+        "monInterest": 7.54,
+        "combat": 9.77,
+        "funFirstMin": 9.71,
+        "hangarOk": true
+      },
+      "mood": "hooked",
+      "interest": 8.03,
+      "returnIntent": "high",
+      "quote": "When does the big boss hit? Need more chaos juice",
+      "frictions": [
+        {
+          "id": "home_clutter",
+          "sev": "P0",
+          "note": "Home feels busy — kills first curiosity"
+        }
+      ]
+    }
+  ],
+  "frictions": [
+    {
+      "id": "home_clutter",
+      "sev": "P0",
+      "note": "Home feels busy — kills first curiosity",
+      "n": 6,
+      "personas": [
+        "ph_f_18",
+        "ph_m_22",
+        "id_f_28",
+        "us_m_35",
+        "de_f_42",
+        "br_m_16"
+      ]
+    }
+  ],
+  "topTasks": [
+    {
+      "rank": 1,
+      "id": "INTEREST-HOOK-5S",
+      "sev": "P0",
+      "why": "Curiosity 6.6 — USP/Echo must land in first 5s on home",
+      "impact": "D1 / store CVR"
+    },
+    {
+      "rank": 2,
+      "id": "FIRST-MINUTE-JUICE",
+      "sev": "P0",
+      "why": "funFirstMin 8.57 — combat starts clean but not addictive",
+      "impact": "session length, D1"
+    },
+    {
+      "rank": 3,
+      "id": "DESIRE-SHOP-SLICE",
+      "sev": "P0",
+      "why": "fashion 7.02 / monInterest 7.94 — skins must feel must-have",
+      "impact": "IAP intent"
+    },
+    {
+      "rank": 4,
+      "id": "HOME-PATH-CASUAL",
+      "sev": "P0",
+      "why": "clarity 6.76 — moms/ID short-session still risk overwhelm",
+      "impact": "play rate"
+    },
+    {
+      "rank": 5,
+      "id": "ECHO-SHOWCASE-RUN",
+      "sev": "P1",
+      "why": "novelty 7.48 — skill/US need 'not Archero' proof in run 1",
+      "impact": "differentiation"
+    },
+    {
+      "rank": 6,
+      "id": "EARLY-BOSS-TEASE",
+      "sev": "P1",
+      "why": "BR/teen + skill personas want earlier spectacle",
+      "impact": "hype, shares"
+    },
+    {
+      "rank": 7,
+      "id": "WEAPON-IDENTITY-FX",
+      "sev": "P1",
+      "why": "combat identity still soft vs Soul Knight fantasy",
+      "impact": "skill retention"
+    },
+    {
+      "rank": 8,
+      "id": "FAIR-MON-EVERYWHERE",
+      "sev": "P1",
+      "why": "fair 8.79 strong — reinforce on every mon surface",
+      "impact": "trust, reviews"
+    },
+    {
+      "rank": 9,
+      "id": "SHARE-CLIP-MOMENT",
+      "sev": "P2",
+      "why": "young personas need TikTok moment (clutch/echo/boss)",
+      "impact": "UA organic"
+    },
+    {
+      "rank": 10,
+      "id": "SESSION-GOAL-CHIP",
+      "sev": "P2",
+      "why": "short-session users need one clear today goal",
+      "impact": "D1-D3 return"
+    }
+  ],
+  "errs": [],
+  "verdict": "INTERESTED — solid base, polish hooks"
+}

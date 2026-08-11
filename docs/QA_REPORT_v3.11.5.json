@@ -1,0 +1,76 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "name": "home_play_cta",
+      "ok": true,
+      "detail": "PLAY FREE visible"
+    },
+    {
+      "name": "hydrated",
+      "ok": true,
+      "detail": "data-hydrated=1"
+    },
+    {
+      "name": "shop_open",
+      "ok": true,
+      "detail": "shop content"
+    },
+    {
+      "name": "pick_start_phase",
+      "ok": true,
+      "detail": "{\"phase\":\"pick_start\",\"room\":{\"w\":600,\"h\":1000,\"theme\":\"japan\"},\"cam\":{\"x\":300,\"y\":500},\"choices\":3,\"enemies\":0}"
+    },
+    {
+      "name": "room_size",
+      "ok": true,
+      "detail": "600x1000"
+    },
+    {
+      "name": "start_choices",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "letterbox_green",
+      "ok": true,
+      "detail": "109,164,86"
+    },
+    {
+      "name": "playing",
+      "ok": true,
+      "detail": "levelup"
+    },
+    {
+      "name": "static_camera",
+      "ok": true,
+      "detail": "{\"x\":300,\"y\":500}"
+    },
+    {
+      "name": "enemies_spawned",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "player_alive",
+      "ok": true,
+      "detail": "132"
+    },
+    {
+      "name": "death_pipeline_loose",
+      "ok": true,
+      "detail": "{\"phase\":\"levelup\",\"skipped\":false}"
+    },
+    {
+      "name": "no_console_errors",
+      "ok": true,
+      "detail": "clean"
+    },
+    {
+      "name": "no_h_overflow",
+      "ok": true,
+      "detail": "ok"
+    }
+  ],
+  "fails": []
+}

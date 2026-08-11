@@ -1,0 +1,256 @@
+{
+  "meta": {
+    "version": "3.6.0",
+    "build": "slowmo-feel",
+    "date": "2026-08-07",
+    "typecheck": true,
+    "prodBuild": true
+  },
+  "featureChecks": {
+    "home": {
+      "play": true,
+      "dual": true,
+      "modes": true,
+      "crisis": true,
+      "calendar": true,
+      "version": true
+    },
+    "storeGates": true,
+    "shop": {
+      "lust": true,
+      "weapons": true,
+      "iap": true
+    },
+    "hangar": {
+      "turntable": true,
+      "mastery": true,
+      "relic": true,
+      "loadout": true
+    },
+    "combat": {
+      "draft": true,
+      "ult": false,
+      "dash": false,
+      "wpn": false,
+      "kit": true,
+      "ftue": true
+    },
+    "mobile": {
+      "overflow": false,
+      "sw": 390,
+      "cw": 390
+    }
+  },
+  "tech": {
+    "hydrationErrors": 0,
+    "pageErrors": [],
+    "consoleErrors": []
+  },
+  "personas": [
+    {
+      "id": "new",
+      "label": "New FTUE",
+      "scores": {
+        "home": 8.5,
+        "ftue": 8.2,
+        "combat": 6.2,
+        "stability": 9.2
+      },
+      "avg": 8,
+      "notes": [
+        "chrome weak"
+      ],
+      "errs": [],
+      "hydration": false
+    },
+    {
+      "id": "midcore",
+      "label": "Midcore Rush",
+      "scores": {
+        "home": 8.5,
+        "rush": 8.3,
+        "stability": 9.2
+      },
+      "avg": 8.7,
+      "notes": [
+        "entered rush"
+      ],
+      "errs": [],
+      "hydration": false
+    },
+    {
+      "id": "parent",
+      "label": "Parent 5-min",
+      "scores": {
+        "home": 8.5,
+        "session": 7.8,
+        "stability": 9.2
+      },
+      "avg": 8.5,
+      "notes": [],
+      "errs": [],
+      "hydration": false
+    },
+    {
+      "id": "whale",
+      "label": "Whale shop",
+      "scores": {
+        "home": 8.5,
+        "shop": 8,
+        "stability": 9.2
+      },
+      "avg": 8.6,
+      "notes": [],
+      "errs": [],
+      "hydration": false
+    },
+    {
+      "id": "combat",
+      "label": "Combat chrome",
+      "scores": {
+        "home": 8.5,
+        "ftue": 8.2,
+        "combat": 6.2,
+        "stability": 9.2
+      },
+      "avg": 8,
+      "notes": [
+        "chrome weak"
+      ],
+      "errs": [],
+      "hydration": false
+    },
+    {
+      "id": "returner",
+      "label": "Return calendar",
+      "scores": {
+        "home": 8.5,
+        "return": 8.2,
+        "stability": 9.2
+      },
+      "avg": 8.6,
+      "notes": [],
+      "errs": [],
+      "hydration": false
+    }
+  ],
+  "personaOverall": 8.4,
+  "scorecard": {
+    "genreReadability": 7,
+    "firstSession": 8.3,
+    "combatFeel": 8,
+    "combatClarity": 6.2,
+    "meta": 8.2,
+    "shopDesire": 7.8,
+    "liveops": 8.1,
+    "audioFeel": 7.6,
+    "deathSystem": 8.4,
+    "retentionHooks": 8,
+    "stability": 9.1,
+    "mobile": 9,
+    "storeReadiness": 6,
+    "buildProd": 9.5,
+    "codeScale": 7.5
+  },
+  "overall": 7.9,
+  "blockers": [
+    {
+      "sev": "P0",
+      "id": "device_mon",
+      "title": "Device AdMob/IAP still red",
+      "why": "storeReadiness gate device_mon_pending=false"
+    },
+    {
+      "sev": "P0",
+      "id": "real_ua",
+      "title": "No soft-country cohort proof",
+      "why": "cannot claim chart without live metrics"
+    },
+    {
+      "sev": "P1",
+      "id": "engine_monolith",
+      "title": "engine.ts ~3650 LOC",
+      "why": "risk of regressions, hard to test units"
+    },
+    {
+      "sev": "P1",
+      "id": "combat_clarity",
+      "title": "Combat chrome still mid",
+      "why": "persona combat ~6.2"
+    },
+    {
+      "sev": "P1",
+      "id": "shop_art",
+      "title": "Shop lust not production art",
+      "why": "procedural/pixel vs competitor polish"
+    },
+    {
+      "sev": "P2",
+      "id": "sample_bgm",
+      "title": "Synth BGM only",
+      "why": "audio feel cap ~7.6"
+    },
+    {
+      "sev": "P2",
+      "id": "death_e2e",
+      "title": "Death path not auto-e2e in this audit",
+      "why": "needs forced damage harness"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "M0-1",
+      "title": "Device mon green path + Crashlytics device smoke",
+      "effort": "M",
+      "impact": "ship"
+    },
+    {
+      "id": "M0-2",
+      "title": "Forced-death e2e harness (last stand → cam → gem/ad)",
+      "effort": "S",
+      "impact": "quality"
+    },
+    {
+      "id": "M1-1",
+      "title": "Split engine.ts into combat/meta/run modules",
+      "effort": "L",
+      "impact": "maintain"
+    },
+    {
+      "id": "M1-2",
+      "title": "Combat HUD simplification pass (1 primary + 2 secondary)",
+      "effort": "S",
+      "impact": "D1"
+    },
+    {
+      "id": "M1-3",
+      "title": "Production skin pack 4 (lust art pipeline)",
+      "effort": "L",
+      "impact": "IAP"
+    },
+    {
+      "id": "M1-4",
+      "title": "Boss share card + death recap share",
+      "effort": "M",
+      "impact": "virality"
+    },
+    {
+      "id": "M2-1",
+      "title": "Sample BGM beds (3 loops)",
+      "effort": "M",
+      "impact": "feel"
+    },
+    {
+      "id": "M2-2",
+      "title": "Boss Rush global ghost PB (local→cloud later)",
+      "effort": "M",
+      "impact": "D7"
+    },
+    {
+      "id": "M2-3",
+      "title": "A/B FTUE: numbered coach vs minimal",
+      "effort": "S",
+      "impact": "D1"
+    }
+  ]
+}

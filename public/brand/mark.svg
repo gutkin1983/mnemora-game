@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="MNEMORA mark">
+  <rect width="128" height="128" rx="28" fill="#0c1210"/>
+  <!-- Memory M: cyan left trail + magenta right trail -->
+  <path d="M28 96 L28 36 L52 72 L64 52 L76 72 L100 36 L100 96"
+        stroke="#3dd9d4" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+  <path d="M32 92 L32 40 L52 68 L64 50 L76 68 L96 40 L96 92"
+        stroke="#3dd9d4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M76 68 L96 40 L96 92" stroke="#e85d8c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+  <circle cx="64" cy="88" r="3" fill="#ffd166"/>
+</svg>

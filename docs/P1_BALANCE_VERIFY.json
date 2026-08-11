@@ -1,0 +1,125 @@
+{
+  "ranked": [
+    {
+      "id": "thunder_rod",
+      "eDPS": 536,
+      "dmg": 38,
+      "rof": 3.06,
+      "per": 5,
+      "multi": 0
+    },
+    {
+      "id": "vortex_blade",
+      "eDPS": 462,
+      "dmg": 41,
+      "rof": 2.89,
+      "per": 4,
+      "multi": 0
+    },
+    {
+      "id": "flame_jet",
+      "eDPS": 415,
+      "dmg": 24,
+      "rof": 3.81,
+      "per": 5,
+      "multi": 0
+    },
+    {
+      "id": "vulcan_smg",
+      "eDPS": 398,
+      "dmg": 27,
+      "rof": 5.1,
+      "per": 3,
+      "multi": 0
+    },
+    {
+      "id": "nova_scatter",
+      "eDPS": 389,
+      "dmg": 29,
+      "rof": 2.99,
+      "per": 5,
+      "multi": 0
+    },
+    {
+      "id": "shard_shotgun",
+      "eDPS": 324,
+      "dmg": 27,
+      "rof": 1.87,
+      "per": 7,
+      "multi": 0
+    },
+    {
+      "id": "rail_cannon",
+      "eDPS": 321,
+      "dmg": 41,
+      "rof": 2.72,
+      "per": 3,
+      "multi": 0
+    },
+    {
+      "id": "twin_blaster",
+      "eDPS": 318,
+      "dmg": 24,
+      "rof": 3.54,
+      "per": 4,
+      "multi": 0
+    },
+    {
+      "id": "cryo_lance",
+      "eDPS": 317,
+      "dmg": 34,
+      "rof": 3.23,
+      "per": 3,
+      "multi": 0
+    },
+    {
+      "id": "plasma_orb",
+      "eDPS": 289,
+      "dmg": 41,
+      "rof": 2.45,
+      "per": 3,
+      "multi": 0
+    },
+    {
+      "id": "acid_sprayer",
+      "eDPS": 284,
+      "dmg": 19,
+      "rof": 3.23,
+      "per": 5,
+      "multi": 0
+    },
+    {
+      "id": "pulse_rail",
+      "eDPS": 269,
+      "dmg": 28,
+      "rof": 3.4,
+      "per": 3,
+      "multi": 0
+    }
+  ],
+  "vsPulse": {
+    "pulse_rail": 1,
+    "twin_blaster": 1.18,
+    "vulcan_smg": 1.48,
+    "cryo_lance": 1.18,
+    "shard_shotgun": 1.2,
+    "rail_cannon": 1.19,
+    "acid_sprayer": 1.06,
+    "nova_scatter": 1.45,
+    "plasma_orb": 1.07,
+    "flame_jet": 1.54,
+    "thunder_rod": 1.99,
+    "vortex_blade": 1.72
+  },
+  "scenarios": [
+    "STREET SWEEP",
+    "SWARM SIGNAL",
+    "TREASURE VAULT",
+    "MERCHANT BAZAAR",
+    "OVERLORD",
+    "ELEMENTAL STORM",
+    "ELITE GAUNTLET",
+    "GLASS WAR"
+  ],
+  "twinMulti": 0
+}

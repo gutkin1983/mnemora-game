@@ -1,0 +1,55 @@
+{
+  "passed": 5,
+  "results": [
+    {
+      "id": "T1_home",
+      "pass": true,
+      "r": {
+        "ritual": true,
+        "ftue": true,
+        "fair": true,
+        "liveopsWeek": false,
+        "play": true,
+        "softTruth": true
+      }
+    },
+    {
+      "id": "T2_shop",
+      "pass": true,
+      "r": {
+        "featured": true
+      }
+    },
+    {
+      "id": "T3_combat",
+      "pass": true,
+      "r": {
+        "canvas": true,
+        "dial": true
+      }
+    },
+    {
+      "id": "T4_api",
+      "pass": true,
+      "r": {
+        "v": "3.55.0",
+        "cards": true,
+        "noLiveopsDefault": true,
+        "dial": true,
+        "truth": true,
+        "ritual": true,
+        "frame": true,
+        "hideWeek": true
+      }
+    },
+    {
+      "id": "T5_ops",
+      "pass": true,
+      "r": {
+        "truth": true,
+        "frames": true
+      }
+    }
+  ],
+  "errs": []
+}

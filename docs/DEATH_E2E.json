@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "phase": "revive",
+  "deathKiller": "QA HARNESS",
+  "deathTip": "Clutch: Last Stand once · then Free / Ad / Gem revive",
+  "lastStandUsed": true,
+  "hasGem": true,
+  "hasDowned": true,
+  "errs": [],
+  "log": [
+    "mon_qa_clicked",
+    {
+      "hasQa": true
+    },
+    {
+      "after1": {
+        "phase": "playing",
+        "hp": 1,
+        "lastStandUsed": true,
+        "message": "LAST STAND!"
+      }
+    },
+    {
+      "after2": {
+        "phase": "death_cam",
+        "deathKiller": "QA HARNESS",
+        "deathCam": true
+      }
+    },
+    {
+      "final": {
+        "phase": "revive",
+        "killer": "QA HARNESS",
+        "tip": "Clutch: Last Stand once · then Free / Ad / Gem revive"
+      }
+    }
+  ]
+}

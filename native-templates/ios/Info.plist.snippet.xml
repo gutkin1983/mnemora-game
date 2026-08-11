@@ -1,0 +1,50 @@
+<!--
+  Merge into: ios/App/App/Info.plist
+  After: npx cap add ios && npx cap sync
+-->
+<!-- AdMob App ID (replace XXXX) -->
+<key>GADApplicationIdentifier</key>
+<string>ca-app-pub-XXXXXXXXXXXXXXXX~YYYYYYYYYY</string>
+
+<!-- ATT — required for personalized ads (iOS 14.5+) -->
+<key>NSUserTrackingUsageDescription</key>
+<string>This identifier is used to deliver personalized ads and improve REVOXEL NEON.</string>
+
+<!-- Portrait game -->
+<key>UISupportedInterfaceOrientations</key>
+<array>
+  <string>UIInterfaceOrientationPortrait</string>
+</array>
+<key>UISupportedInterfaceOrientations~ipad</key>
+<array>
+  <string>UIInterfaceOrientationPortrait</string>
+  <string>UIInterfaceOrientationPortraitUpsideDown</string>
+</array>
+
+<!-- Full screen game feel -->
+<key>UIStatusBarHidden</key>
+<false/>
+<key>UIViewControllerBasedStatusBarAppearance</key>
+<true/>
+
+<!-- IAP -->
+<key>SKIncludeConsumableInAppPurchaseHistory</key>
+<true/>
+
+<!-- Optional: allow local network only in debug live-reload — remove for App Store -->
+<!--
+<key>NSAppTransportSecurity</key>
+<dict>
+  <key>NSAllowsLocalNetworking</key>
+  <true/>
+</dict>
+-->
+
+<!-- Google SKAdNetwork (minimal starter — expand from AdMob docs) -->
+<key>SKAdNetworkItems</key>
+<array>
+  <dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>cstr6suwn9.skadnetwork</string>
+  </dict>
+</array>

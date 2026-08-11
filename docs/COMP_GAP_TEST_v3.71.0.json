@@ -1,0 +1,55 @@
+{
+  "passed": 5,
+  "total": 5,
+  "results": [
+    {
+      "id": "T1_api",
+      "pass": "starter_echo_299"
+    },
+    {
+      "id": "T2_soft",
+      "pass": true
+    },
+    {
+      "id": "T3_home",
+      "pass": true
+    },
+    {
+      "id": "T4_echo",
+      "pass": true
+    },
+    {
+      "id": "T5_combat",
+      "pass": true
+    }
+  ],
+  "api": {
+    "v": "3.71.0",
+    "packs": 7,
+    "softReady": 7,
+    "softTotal": 10,
+    "canSoft": true,
+    "rooms": [
+      "Memory Meadow",
+      "Ash Corridor",
+      "Frost Latch",
+      "Ember Court",
+      "Throne Echo"
+    ],
+    "beats": 5,
+    "week": "BOSS FRAME",
+    "fair": true,
+    "offer": "starter_echo_299",
+    "juice": true
+  },
+  "home": {
+    "wedge": true,
+    "convert": true,
+    "play": true
+  },
+  "combat": {
+    "canvas": true,
+    "room": true
+  },
+  "errs": []
+}

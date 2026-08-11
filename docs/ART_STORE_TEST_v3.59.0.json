@@ -1,0 +1,53 @@
+{
+  "passed": 4,
+  "results": [
+    {
+      "id": "T1_fashion",
+      "pass": true,
+      "r": {
+        "fashion": true,
+        "frame": true,
+        "cast": true,
+        "loaded": 4,
+        "imgs": 4
+      }
+    },
+    {
+      "id": "T2_store_assets",
+      "pass": true,
+      "r": {
+        "v": "3.59.0",
+        "a": true,
+        "b": true,
+        "c": true,
+        "loop": true,
+        "checklist": true
+      }
+    },
+    {
+      "id": "T3_combat_more",
+      "pass": true,
+      "combat": {
+        "canvas": true
+      },
+      "more": {
+        "store": true
+      }
+    },
+    {
+      "id": "T4_art_probe",
+      "pass": true,
+      "artAvg": 8.08,
+      "artScores": [
+        8.2,
+        7.95,
+        8.2,
+        7.95,
+        8.2,
+        7.95
+      ]
+    }
+  ],
+  "errs": [],
+  "artAvg": 8.08
+}

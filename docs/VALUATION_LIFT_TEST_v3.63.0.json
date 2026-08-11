@@ -1,0 +1,47 @@
+{
+  "passed": 4,
+  "results": [
+    {
+      "id": "T1_prod_art",
+      "pass": true,
+      "r": {
+        "ok": true,
+        "val": true,
+        "api": "3.63.0"
+      }
+    },
+    {
+      "id": "T2_soft_ph",
+      "pass": true,
+      "r": {
+        "panel": true,
+        "paste": true,
+        "video": true,
+        "red": true,
+        "green": true,
+        "score": 100,
+        "checklist": true
+      }
+    },
+    {
+      "id": "T3_video_combat",
+      "pass": true,
+      "vid": {
+        "mp4": true,
+        "poster": true,
+        "board": true
+      },
+      "combat": {
+        "canvas": true
+      }
+    },
+    {
+      "id": "T4_no_meta_bloat",
+      "pass": true,
+      "r": {
+        "freeze": true
+      }
+    }
+  ],
+  "errs": []
+}

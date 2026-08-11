@@ -1,0 +1,58 @@
+{
+  "passed": 5,
+  "results": [
+    {
+      "id": "T1_echo_onboard",
+      "pass": true,
+      "onboard": {
+        "modal": true,
+        "steps": true,
+        "v": "3.65.0",
+        "n": 10
+      }
+    },
+    {
+      "id": "T2_home_future",
+      "pass": true,
+      "home": {
+        "season": true,
+        "race": true,
+        "evoLine": true,
+        "evoApi": true,
+        "seasonApi": true,
+        "raceApi": true,
+        "mut": true,
+        "elite": true,
+        "ghost": true,
+        "art": true
+      }
+    },
+    {
+      "id": "T3_art_assets",
+      "pass": true,
+      "assets": {
+        "grunt": true,
+        "ranger": true,
+        "brute": true,
+        "boss": true
+      }
+    },
+    {
+      "id": "T4_combat",
+      "pass": true,
+      "combat": {
+        "canvas": true,
+        "mutator": true
+      }
+    },
+    {
+      "id": "T5_daily_race",
+      "pass": true,
+      "race": {
+        "ok": true,
+        "lb": true
+      }
+    }
+  ],
+  "errs": []
+}

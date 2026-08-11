@@ -1,0 +1,22 @@
+id,task_id,task,owner,window,priority,status,metric,notes,start,due
+1,store_icon,Upload app icon 1024,ops,Day 0,P0,todo,,,2026-08-08,2026-08-22
+2,feature_graphic,Upload feature graphic,ops,Day 0,P0,todo,,,2026-08-08,2026-08-22
+3,screenshots_5,Upload ≥5 screenshots,ops,Day 0,P0,todo,,,2026-08-08,2026-08-22
+4,listing_copy,Paste EN listing + keywords,ops,Day 0,P0,todo,,,2026-08-08,2026-08-22
+5,firebase_ga4,Verify Firebase + GA4 mon events,dev,Day 0,P0,todo,,,2026-08-08,2026-08-22
+6,iap_sandbox,Starter IAP sandbox purchase OK,dev,Day 0–1,P0,todo,,,2026-08-08,2026-08-22
+7,ads_rewarded,Rewarded unit live on device,dev,Day 0–1,P0,todo,,,2026-08-08,2026-08-22
+8,starter_modal,Boss1 → Starter modal verified,dev,Day 0–1,P0,todo,,,2026-08-08,2026-08-22
+9,crash_free,Crash-free ≥99% (500 sessions),ops,Day 1–3,P0,todo,,,2026-08-08,2026-08-22
+10,d1_watch,D1 ≥ 32% soft / 40% target,ua,Day 3+,Gate,todo,,,2026-08-08,2026-08-22
+11,boss_reach,Boss1 reach ≥ 35–45%,ua,Day 2–7,Gate,todo,,,2026-08-08,2026-08-22
+12,iap_view,iap_view rate ≥ 8%,ua,Day 2–7,Gate,todo,,,2026-08-08,2026-08-22
+13,payer_3,Payer conversion ≥ 3%,ua,Day 7–14,Gate,todo,,,2026-08-08,2026-08-22
+14,arpdau,ARPDAU track toward $0.08,ua,Day 7–14,Gate,todo,,,2026-08-08,2026-08-22
+15,green_light,soft_green_light before scale UA,ua,Day 14,Gate,todo,,,2026-08-08,2026-08-22
+16,liveops_week1,Liveops week calendar live,liveops,Day 0–7,P1,todo,,,2026-08-08,2026-08-22
+17,fashion_banner,Fashion / crisis banner rotation,liveops,Day 0–7,P1,todo,,,2026-08-08,2026-08-22
+18,creative_echo,UA creative: Echo Dash angle,ua,Day 3–14,P1,todo,,,2026-08-08,2026-08-22
+19,creative_death,UA creative: Death card angle,ua,Day 3–14,P1,todo,,,2026-08-08,2026-08-22
+20,art_b_verify,4-frame walk verified on device,dev,Day 0–2,P1,todo,,,2026-08-08,2026-08-22
+21,no_scale,NO paid scale until green_light,ua,Day 0–14,Rule,todo,,,2026-08-08,2026-08-22

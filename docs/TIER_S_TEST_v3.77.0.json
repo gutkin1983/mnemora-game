@@ -1,0 +1,84 @@
+{
+  "version": "3.77.0",
+  "goal": "$500k+/MONTH run-rate",
+  "passed": 9,
+  "total": 9,
+  "results": [
+    {
+      "id": "api_target_500k_mo",
+      "pass": true
+    },
+    {
+      "id": "beats",
+      "pass": true
+    },
+    {
+      "id": "force_dash_perfect",
+      "pass": true
+    },
+    {
+      "id": "share_hook",
+      "pass": true
+    },
+    {
+      "id": "runrate_0",
+      "pass": true
+    },
+    {
+      "id": "runrate_math_500k",
+      "pass": true
+    },
+    {
+      "id": "trail_home",
+      "pass": true
+    },
+    {
+      "id": "combat",
+      "pass": true
+    },
+    {
+      "id": "errs",
+      "pass": true
+    }
+  ],
+  "api": {
+    "v": "3.77.0",
+    "target": 500000,
+    "beats": [
+      "MOVE · one thumb",
+      "AUTO-FIRE · you aim with motion",
+      "DASH · leave your ECHO ghost",
+      "GHOST KEEPS SHOOTING"
+    ],
+    "forceDash": true,
+    "forcePerf": true,
+    "share": true,
+    "rate0": {
+      "monthly": 0,
+      "pctOf500k": 0,
+      "pctOf1m": 0,
+      "gapDau": 60000,
+      "gapArpdau": 0.28,
+      "verdict": "$0/mo · need ~60000 DAU × $0.28 for $500k/mo run-rate"
+    },
+    "rateHit": {
+      "monthly": 504000,
+      "pctOf500k": 100,
+      "pctOf1m": 50.4,
+      "gapDau": 0,
+      "gapArpdau": 0,
+      "verdict": "$504,000/mo · 100.0% of $500k/mo target"
+    },
+    "trail": true
+  },
+  "home": {
+    "play": true,
+    "trails": true
+  },
+  "combat": {
+    "canvas": true,
+    "ftue": true
+  },
+  "errs": [],
+  "verdict": "Tier S product levers live. Live monthly still $0 — path needs store+UA+scale to hit $500k/mo."
+}

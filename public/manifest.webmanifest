@@ -1,0 +1,23 @@
+{
+  "name": "MNEMORA",
+  "short_name": "MNEMORA",
+  "description": "Dash leaves an Echo that keeps shooting. One-thumb action roguelite.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a1620",
+  "theme_color": "#0a1620",
+  "lang": "en",
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/sprites/hero.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

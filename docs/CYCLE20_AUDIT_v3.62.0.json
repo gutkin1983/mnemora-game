@@ -1,0 +1,171 @@
+{
+  "date": "2026-08-09T09:22:35.842Z",
+  "version": "3.62.0",
+  "passed": 20,
+  "total": 20,
+  "cycleResults": [
+    {
+      "n": 1,
+      "title": "PLAY pulse + first-run arrow",
+      "fix": "play_pulse",
+      "pass": true,
+      "userNote": "FTUE/clarity"
+    },
+    {
+      "n": 2,
+      "title": "Equal hero duo frame",
+      "fix": "duo_parity",
+      "pass": true,
+      "userNote": "FTUE/clarity"
+    },
+    {
+      "n": 3,
+      "title": "Death: one primary CTA",
+      "fix": "death_one_cta",
+      "pass": true,
+      "userNote": "FTUE/clarity"
+    },
+    {
+      "n": 4,
+      "title": "Coin magnet range +30%",
+      "fix": "coin_magnet",
+      "pass": true,
+      "userNote": "FTUE/clarity"
+    },
+    {
+      "n": 5,
+      "title": "Low HP red vignette",
+      "fix": "low_hp_vignette",
+      "pass": true,
+      "userNote": "FTUE/clarity"
+    },
+    {
+      "n": 6,
+      "title": "Kill-streak soft ping",
+      "fix": "streak_ping",
+      "pass": true,
+      "userNote": "feel/feedback"
+    },
+    {
+      "n": 7,
+      "title": "Shop price badge hierarchy",
+      "fix": "price_badges",
+      "pass": true,
+      "userNote": "feel/feedback"
+    },
+    {
+      "n": 8,
+      "title": "Reduce-motion first-run tip",
+      "fix": "motion_hint",
+      "pass": true,
+      "userNote": "feel/feedback"
+    },
+    {
+      "n": 9,
+      "title": "Stage clear flash strip",
+      "fix": "clear_fanfare",
+      "pass": true,
+      "userNote": "feel/feedback"
+    },
+    {
+      "n": 10,
+      "title": "Arena edge fade",
+      "fix": "edge_fade",
+      "pass": true,
+      "userNote": "feel/feedback"
+    },
+    {
+      "n": 11,
+      "title": "Enemy telegraph +contrast",
+      "fix": "tele_contrast",
+      "pass": true,
+      "userNote": "mon/meta UX"
+    },
+    {
+      "n": 12,
+      "title": "Weapon switch toast",
+      "fix": "weapon_toast",
+      "pass": true,
+      "userNote": "mon/meta UX"
+    },
+    {
+      "n": 13,
+      "title": "Medkit double-tap guard",
+      "fix": "medkit_guard",
+      "pass": true,
+      "userNote": "mon/meta UX"
+    },
+    {
+      "n": 14,
+      "title": "Daily claim pulse",
+      "fix": "daily_pulse",
+      "pass": true,
+      "userNote": "mon/meta UX"
+    },
+    {
+      "n": 15,
+      "title": "Resume checkpoint clarity",
+      "fix": "resume_clear",
+      "pass": true,
+      "userNote": "mon/meta UX"
+    },
+    {
+      "n": 16,
+      "title": "Dial pattern + color",
+      "fix": "dial_patterns",
+      "pass": true,
+      "userNote": "a11y/perf/polish"
+    },
+    {
+      "n": 17,
+      "title": "Boss HP bar thicker",
+      "fix": "boss_hp_bar",
+      "pass": true,
+      "userNote": "a11y/perf/polish"
+    },
+    {
+      "n": 18,
+      "title": "Gender pick equal cards",
+      "fix": "gender_equal",
+      "pass": true,
+      "userNote": "a11y/perf/polish"
+    },
+    {
+      "n": 19,
+      "title": "Starter NOT NOW sticky",
+      "fix": "starter_not_now",
+      "pass": true,
+      "userNote": "a11y/perf/polish"
+    },
+    {
+      "n": 20,
+      "title": "Auto quality on first run",
+      "fix": "auto_quality",
+      "pass": true,
+      "userNote": "a11y/perf/polish"
+    }
+  ],
+  "persona": {
+    "ph_f": 8.4,
+    "ph_m": 8.3,
+    "mom": 7.7,
+    "fair": 8.6
+  },
+  "personaAvg": 8.25,
+  "errs": [],
+  "home": {
+    "playPulse": true,
+    "cycles": 20
+  },
+  "combat": {
+    "canvas": true,
+    "dial": true
+  },
+  "hangar": {
+    "ftue": true
+  },
+  "shop": {
+    "fashion": true,
+    "badge": true
+  }
+}

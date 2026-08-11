@@ -1,0 +1,98 @@
+{
+  "passed": 6,
+  "total": 6,
+  "results": [
+    {
+      "id": "T1_api",
+      "pass": true
+    },
+    {
+      "id": "T2_phases",
+      "pass": true
+    },
+    {
+      "id": "T3_gates",
+      "pass": true
+    },
+    {
+      "id": "T4_external",
+      "pass": true
+    },
+    {
+      "id": "T5_home",
+      "pass": true
+    },
+    {
+      "id": "T6_panel",
+      "pass": true
+    }
+  ],
+  "api": {
+    "v": "3.73.0",
+    "freeze": true,
+    "prog": {
+      "A": {
+        "done": 8,
+        "total": 9,
+        "pct": 89,
+        "blockedExternal": 1
+      },
+      "B": {
+        "done": 4,
+        "total": 6,
+        "pct": 67,
+        "blockedExternal": 2
+      },
+      "C": {
+        "done": 4,
+        "total": 5,
+        "pct": 80,
+        "blockedExternal": 1
+      },
+      "D": {
+        "done": 3,
+        "total": 4,
+        "pct": 75,
+        "blockedExternal": 1
+      },
+      "E": {
+        "done": 2,
+        "total": 4,
+        "pct": 50,
+        "blockedExternal": 2
+      }
+    },
+    "gates": [
+      {
+        "phase": "A",
+        "go": true
+      },
+      {
+        "phase": "B",
+        "go": false
+      },
+      {
+        "phase": "C",
+        "go": true
+      },
+      {
+        "phase": "D",
+        "go": true
+      },
+      {
+        "phase": "E",
+        "go": false
+      }
+    ],
+    "codeDone": 16,
+    "codeTotal": 16,
+    "extOpen": 7,
+    "claim": true,
+    "mon": true,
+    "geos": "PH,ID,BR",
+    "ops": 7
+  },
+  "home": true,
+  "panel": true,
+  "errs": []
+}

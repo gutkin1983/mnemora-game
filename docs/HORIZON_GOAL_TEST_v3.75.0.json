@@ -1,0 +1,68 @@
+{
+  "version": "3.75.0",
+  "passed": 4,
+  "total": 4,
+  "results": [
+    {
+      "id": "T1_levers",
+      "pass": true
+    },
+    {
+      "id": "T2_horizon_honest",
+      "pass": true
+    },
+    {
+      "id": "T3_goal",
+      "pass": true
+    },
+    {
+      "id": "T4_path",
+      "pass": true
+    }
+  ],
+  "modeled": {
+    "d1Model": 0.4,
+    "d7Model": 0.115,
+    "stage5Model": 0.49,
+    "echoAdoptModel": 0.56,
+    "deathRetryModel": 0.65,
+    "arpdauModel": 0.065,
+    "softGo": true,
+    "score0to100": 78,
+    "grade": "B",
+    "levers": [
+      "clean home H0",
+      "S1–S3 pressure ease",
+      "echo coach 8s",
+      "death one-tap + suppress early offers",
+      "early magnet assist"
+    ],
+    "blockersToLive": [
+      "0 store installs",
+      "0 UA CPI proof",
+      "0 live D1",
+      "ARPDAU needs ads+IAP live",
+      "art CVR vs A2 still weak"
+    ]
+  },
+  "distance": {
+    "liveMonthly": 0,
+    "pctOf500k": 0,
+    "pctOf1m": 0,
+    "dauNeeded500": 59524,
+    "dauNeeded1m": 95239,
+    "productHorizonScore": 78,
+    "pathToMoneyScore": 43,
+    "canClaim500k": false,
+    "canClaim1m": false,
+    "verdict": "Product horizon 78/100 (B) · revenue path 43/100 · $0 live · FAR from $500k",
+    "next": [
+      "Signed AAB/IPA → soft PH",
+      "UA $ learn · Echo creatives only",
+      "Paste live D1 into phases panel",
+      "If D1≥38% scale carefully",
+      "Never claim $500k until live math holds"
+    ]
+  },
+  "mainGoalVerdict": "Product horizon 78/100 (B) · revenue path 43/100 · $0 live · FAR from $500k"
+}

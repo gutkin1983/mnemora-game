@@ -1,0 +1,161 @@
+{
+  "version": "3.8.0",
+  "build": "audit-loop-x5",
+  "method": "implement M0 + death e2e + HUD → 5× re-audit smoke",
+  "cycles": [
+    {
+      "cycle": 1,
+      "overall": 7.6,
+      "scorecard": {
+        "combatClarity": 8.8,
+        "deathSystem": 9,
+        "monGate": 8.5,
+        "stability": 9.3,
+        "labels": 9,
+        "share": true
+      },
+      "combat": {
+        "dash": 1,
+        "ult": 1,
+        "kit": 1,
+        "wpn": 1,
+        "cluster": 1
+      },
+      "deathOk": true,
+      "mon": true,
+      "errs": []
+    },
+    {
+      "cycle": 2,
+      "overall": 7.6,
+      "scorecard": {
+        "combatClarity": 8.8,
+        "deathSystem": 9,
+        "monGate": 8.5,
+        "stability": 9.3,
+        "labels": 9,
+        "share": true
+      },
+      "combat": {
+        "dash": 1,
+        "ult": 1,
+        "kit": 1,
+        "wpn": 1,
+        "cluster": 1
+      },
+      "deathOk": true,
+      "mon": true,
+      "errs": []
+    },
+    {
+      "cycle": 3,
+      "overall": 7.6,
+      "scorecard": {
+        "combatClarity": 8.8,
+        "deathSystem": 9,
+        "monGate": 8.5,
+        "stability": 9.3,
+        "labels": 9,
+        "share": true
+      },
+      "combat": {
+        "dash": 1,
+        "ult": 1,
+        "kit": 1,
+        "wpn": 1,
+        "cluster": 1
+      },
+      "deathOk": true,
+      "mon": true,
+      "errs": []
+    },
+    {
+      "cycle": 4,
+      "overall": 7.6,
+      "scorecard": {
+        "combatClarity": 8.8,
+        "deathSystem": 9,
+        "monGate": 8.5,
+        "stability": 9.3,
+        "labels": 9,
+        "share": true
+      },
+      "combat": {
+        "dash": 1,
+        "ult": 1,
+        "kit": 1,
+        "wpn": 1,
+        "cluster": 1
+      },
+      "deathOk": true,
+      "mon": true,
+      "errs": []
+    },
+    {
+      "cycle": 5,
+      "overall": 7.6,
+      "scorecard": {
+        "combatClarity": 8.8,
+        "deathSystem": 9,
+        "monGate": 8.5,
+        "stability": 9.3,
+        "labels": 9,
+        "share": true
+      },
+      "combat": {
+        "dash": 1,
+        "ult": 1,
+        "kit": 1,
+        "wpn": 1,
+        "cluster": 1
+      },
+      "deathOk": true,
+      "mon": true,
+      "errs": []
+    }
+  ],
+  "final": {
+    "cycle": 5,
+    "overall": 7.6,
+    "scorecard": {
+      "combatClarity": 8.8,
+      "deathSystem": 9,
+      "monGate": 8.5,
+      "stability": 9.3,
+      "labels": 9,
+      "share": true
+    },
+    "combat": {
+      "dash": 1,
+      "ult": 1,
+      "kit": 1,
+      "wpn": 1,
+      "cluster": 1
+    },
+    "deathOk": true,
+    "mon": true,
+    "errs": []
+  },
+  "trend": [
+    7.6,
+    7.6,
+    7.6,
+    7.6,
+    7.6
+  ],
+  "implemented": [
+    "C1: Mon QA smoke + store gate proof",
+    "C1: Death e2e harness (__REVOXEL_QA__) last stand→cam→revive",
+    "C1: Combat HUD primary DASH+ULT + testids",
+    "C2: Death share card",
+    "C2: death e2e gate in storeReadiness",
+    "C3-5: deathTips refined by stage/killer",
+    "C5: v3.8.0 audit-loop-x5"
+  ],
+  "remaining": [
+    "Real device AdMob/IAP (not web-smoke)",
+    "Live UA cohort metrics",
+    "Production art pack",
+    "engine.ts split"
+  ]
+}

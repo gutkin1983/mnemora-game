@@ -1,0 +1,67 @@
+{
+  "passed": 6,
+  "total": 6,
+  "results": [
+    {
+      "id": "T1_api",
+      "pass": true
+    },
+    {
+      "id": "T2_debt_duel",
+      "pass": true
+    },
+    {
+      "id": "T3_home",
+      "pass": true
+    },
+    {
+      "id": "T4_cinema_ui",
+      "pass": true
+    },
+    {
+      "id": "T5_duel_ui",
+      "pass": true
+    },
+    {
+      "id": "T6_combat",
+      "pass": true
+    }
+  ],
+  "api": {
+    "v": "3.72.0",
+    "packs": 5,
+    "anti": true,
+    "perfectWorks": true,
+    "cinemaGrade": "B",
+    "cinemaCard": true,
+    "debtShow": true,
+    "duelHasLine": true,
+    "sigTitle": "Throne Whisper",
+    "sigCard": true,
+    "share": true
+  },
+  "home": {
+    "demand": true,
+    "debt": true,
+    "unique": true
+  },
+  "cinemaUi": true,
+  "duelUi": true,
+  "combat": {
+    "canvas": true,
+    "perfect": true
+  },
+  "errs": [],
+  "analysis": {
+    "uniqueness": "Echo Cinema + Perfect Dash + Memory Debt + Ghost Duel + Signature — not A2 gear loop",
+    "talkTriggers": [
+      "cinema share",
+      "perfect dash clip",
+      "debt room",
+      "weekly ghost duel",
+      "signature identity"
+    ],
+    "claim500k": false,
+    "demandLift": "organic + creative surface; still needs live UA"
+  }
+}

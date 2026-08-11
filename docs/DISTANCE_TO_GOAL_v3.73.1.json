@@ -1,0 +1,204 @@
+{
+  "at": "2026-08-09T18:58:41.871Z",
+  "goal": {
+    "floor": 500000,
+    "stretch": 1000000
+  },
+  "shipChecks": {
+    "typecheck": true,
+    "productionBuild": true,
+    "nativeWww": true,
+    "androidSynced": true,
+    "iosSynced": true,
+    "softPhListing": true,
+    "softPhVideo": true,
+    "softPhImages": true,
+    "androidSdk": false,
+    "iosXcode": false
+  },
+  "shipSummary": {
+    "productionBuild": true,
+    "capSyncAndroid": true,
+    "capSyncIos": true,
+    "softPhPack": true,
+    "apkBuiltHere": false,
+    "testflightHere": false,
+    "storeSubmitted": false
+  },
+  "phases": {
+    "version": "3.73.0",
+    "freeze": true,
+    "prog": {
+      "A": {
+        "done": 8,
+        "total": 9,
+        "pct": 89,
+        "blockedExternal": 1
+      },
+      "B": {
+        "done": 4,
+        "total": 6,
+        "pct": 67,
+        "blockedExternal": 2
+      },
+      "C": {
+        "done": 4,
+        "total": 5,
+        "pct": 80,
+        "blockedExternal": 1
+      },
+      "D": {
+        "done": 3,
+        "total": 4,
+        "pct": 75,
+        "blockedExternal": 1
+      },
+      "E": {
+        "done": 2,
+        "total": 4,
+        "pct": 50,
+        "blockedExternal": 2
+      }
+    },
+    "gates": [
+      {
+        "phase": "A",
+        "go": true,
+        "reason": "Ship code ready — submit TestFlight/Play still external"
+      },
+      {
+        "phase": "B",
+        "go": false,
+        "reason": "No live D1 yet — cannot GO B"
+      },
+      {
+        "phase": "C",
+        "go": true,
+        "reason": "Fair mon code ready; live ARPDAU proves convert"
+      },
+      {
+        "phase": "D",
+        "go": true,
+        "reason": "Ops tools ready; human cadence still required"
+      },
+      {
+        "phase": "E",
+        "go": false,
+        "reason": "Need live B+C gates before scale spend"
+      }
+    ],
+    "optimisticGates": [
+      {
+        "phase": "A",
+        "go": true
+      },
+      {
+        "phase": "B",
+        "go": true
+      },
+      {
+        "phase": "C",
+        "go": true
+      },
+      {
+        "phase": "D",
+        "go": true
+      },
+      {
+        "phase": "E",
+        "go": true
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "FLOOR · $500k",
+        "monthly": 500000,
+        "dau": 59524,
+        "arpdau": 0.28,
+        "d1": 0.42,
+        "d7": 0.16,
+        "payerRate": 0.025,
+        "arppu": 12,
+        "adShare": 0.45,
+        "notes": "Hybrid: ads + cosmetics IAP · fair mon"
+      },
+      {
+        "name": "TARGET · $750k",
+        "monthly": 750000,
+        "dau": 78125,
+        "arpdau": 0.32,
+        "d1": 0.44,
+        "d7": 0.17,
+        "payerRate": 0.03,
+        "arppu": 14,
+        "adShare": 0.4,
+        "notes": "Need US/KR mix + BP season"
+      },
+      {
+        "name": "STRETCH · $1M",
+        "monthly": 1000000,
+        "dau": 95239,
+        "arpdau": 0.35,
+        "d1": 0.45,
+        "d7": 0.18,
+        "payerRate": 0.035,
+        "arppu": 16,
+        "adShare": 0.38,
+        "notes": "Scale UA + liveops + desire art"
+      }
+    ],
+    "honest": {
+      "score": 60,
+      "grade": "C",
+      "can500": false,
+      "can1m": false,
+      "whyNot": [
+        "No live D1/D7",
+        "No live IAP convert",
+        "No UA/ROAS proof",
+        "Art below T1 CVR bar",
+        "Content volume thin vs A2/SK",
+        "Liveops not operated",
+        "Device QA incomplete"
+      ]
+    },
+    "extOpen": [
+      "A9 Native store submit",
+      "B5 Live D1 from installs",
+      "B6 Creative IPM test $",
+      "C4 Live IAP receipts",
+      "D4 Human weekly drop executed",
+      "E3 Live scale spend",
+      "E4 $500k DAU×ARPDAU track"
+    ],
+    "monPower": false
+  },
+  "distance": {
+    "liveMonthlyUsd": 0,
+    "liveDau": 0,
+    "pctOf500kRevenue": 0,
+    "pctOf1mRevenue": 0,
+    "dauNeededFor500k_at_0_28": 59524,
+    "dauNeededFor1m_at_0_35": 95239,
+    "productShipReadiness_0_100": 96,
+    "pathToMoneyReadiness_0_100": 53,
+    "label": "MID product — need soft launch live",
+    "blockersTo500k": [
+      "0 live installs / DAU",
+      "0 live D1/D7",
+      "0 UA spend / CPI proof",
+      "APK/IPA not built in CI (no SDK/Xcode here)",
+      "Store not submitted",
+      "0 ARPDAU"
+    ],
+    "nextActions": [
+      "Build signed APK/AAB on machine with Android SDK",
+      "Archive IPA on macOS → TestFlight",
+      "Submit soft PH with store/soft-ph listing",
+      "UA $5–10k · 3 Echo creatives",
+      "Read D1 at 5k installs → re-run this distance test with live KPI paste"
+    ]
+  },
+  "errs": [],
+  "verdict": "Native projects synced + soft PH pack ready. Revenue distance: 0% of $500k. Product ship prep ~96/100. Path-to-money ~53/100."
+}

@@ -1,0 +1,131 @@
+{
+  "at": "2026-08-09T19:28:36.938Z",
+  "version": "3.76.0",
+  "tasks0to5": {
+    "task": "0-5",
+    "done": 6,
+    "total": 6,
+    "pct": 100,
+    "checks": {
+      "T0_freeze": true,
+      "T1_kpi": true,
+      "T2_aab": true,
+      "T3_tf": true,
+      "T4_analytics": true,
+      "T5_privacy": true
+    }
+  },
+  "api": {
+    "v": "3.76.0",
+    "tasks": [
+      {
+        "id": "T0",
+        "done": true,
+        "title": "Feature freeze ON"
+      },
+      {
+        "id": "T1",
+        "done": true,
+        "title": "KPI sheet single source"
+      },
+      {
+        "id": "T2",
+        "done": true,
+        "title": "Android AAB release path"
+      },
+      {
+        "id": "T3",
+        "done": true,
+        "title": "iOS TestFlight path"
+      },
+      {
+        "id": "T4",
+        "done": true,
+        "title": "Analytics prod wiring"
+      },
+      {
+        "id": "T5",
+        "done": true,
+        "title": "Privacy + support URLs"
+      }
+    ],
+    "prog": {
+      "done": 6,
+      "total": 6,
+      "pct": 100,
+      "externalLeft": [
+        "T2 Android AAB release path: docs/ANDROID_AAB.md + gradle scripts (signed AAB needs local SDK/keystore)",
+        "T3 iOS TestFlight path: docs/IOS_TESTFLIGHT.md (Archive needs macOS/Xcode)",
+        "T4 Analytics prod wiring: Firebase code ready · set VITE_FIREBASE_* for prod"
+      ]
+    },
+    "freeze": true,
+    "dist": {
+      "pct500": 0,
+      "path": 43,
+      "product": 78,
+      "claim": false,
+      "verdict": "Product horizon 78/100 (B) · revenue path 43/100 · $0 live · FAR from $500k"
+    }
+  },
+  "privOk": true,
+  "supOk": true,
+  "home": {
+    "play": true,
+    "clean": true
+  },
+  "ops": true,
+  "passed": 10,
+  "total": 10,
+  "results": [
+    {
+      "id": "T0_freeze",
+      "pass": true
+    },
+    {
+      "id": "T1_kpi",
+      "pass": true
+    },
+    {
+      "id": "T2_aab_path",
+      "pass": true
+    },
+    {
+      "id": "T3_tf_path",
+      "pass": true
+    },
+    {
+      "id": "T4_analytics",
+      "pass": true
+    },
+    {
+      "id": "T5_privacy_support",
+      "pass": true
+    },
+    {
+      "id": "home_clean",
+      "pass": true
+    },
+    {
+      "id": "ops_panel",
+      "pass": true
+    },
+    {
+      "id": "goal_honest",
+      "pass": true
+    },
+    {
+      "id": "errs",
+      "pass": true
+    }
+  ],
+  "errs": [],
+  "note": "Signed AAB/TestFlight binary upload still requires local SDK/Xcode — paths ready",
+  "mainGoal": {
+    "pct500": 0,
+    "path": 43,
+    "product": 78,
+    "claim": false,
+    "verdict": "Product horizon 78/100 (B) · revenue path 43/100 · $0 live · FAR from $500k"
+  }
+}

@@ -1,0 +1,333 @@
+{
+  "date": "2026-08-09T08:56:31.277Z",
+  "version": "3.60.0",
+  "overall": 7.69,
+  "scores": {
+    "first60": 6.1,
+    "combat": 7.6,
+    "mon": 9.1,
+    "art": 7.3,
+    "meta": 7.2,
+    "ops": 8.6,
+    "a11y": 8,
+    "retention": 7.8,
+    "tech": 6.8,
+    "competitive": 7.5,
+    "identity": 8.9,
+    "publisher_ready": 7.4
+  },
+  "personaScores": [
+    {
+      "id": "ph_f",
+      "score": 8.2
+    },
+    {
+      "id": "ph_m",
+      "score": 8
+    },
+    {
+      "id": "mom",
+      "score": 6.2
+    },
+    {
+      "id": "whale_skeptic",
+      "score": 8.5
+    }
+  ],
+  "code": {
+    "gameAppLines": 7082,
+    "engineLines": 5685,
+    "systemsCount": 72
+  },
+  "findings": [
+    {
+      "lens": "first60",
+      "severity": "P0",
+      "title": "Home cognitive overload",
+      "evidence": "40 meta tokens visible",
+      "fix": "Quiet default: max 2 meta cards + PLAY"
+    },
+    {
+      "lens": "first60",
+      "severity": "P1",
+      "title": "Home vertical essay",
+      "evidence": "119 text lines",
+      "fix": "Collapse Week1/soft into single strip"
+    },
+    {
+      "lens": "first60",
+      "severity": "P2",
+      "title": "Many sub-40px targets",
+      "evidence": "16 small buttons",
+      "fix": "Min 44px touch"
+    },
+    {
+      "lens": "first60",
+      "severity": "OK",
+      "title": "Core path present",
+      "evidence": "brand+play, no overflow",
+      "fix": "Keep"
+    },
+    {
+      "lens": "combat",
+      "severity": "OK",
+      "title": "Canvas runs",
+      "evidence": "ok",
+      "fix": "Keep one-thumb"
+    },
+    {
+      "lens": "combat",
+      "severity": "P2",
+      "title": "Memory dial not always visible",
+      "evidence": "no dial text",
+      "fix": "Ensure dial after draft"
+    },
+    {
+      "lens": "mon_ethics",
+      "severity": "OK",
+      "title": "No obvious power P2W copy",
+      "evidence": "fair present: true",
+      "fix": "Keep fair meter"
+    },
+    {
+      "lens": "meta",
+      "severity": "OK",
+      "title": "Fair meter visible",
+      "evidence": "ok",
+      "fix": "Keep"
+    },
+    {
+      "lens": "ops",
+      "severity": "OK",
+      "title": "Soft ops present",
+      "evidence": "ok",
+      "fix": "Use for PH UA"
+    },
+    {
+      "lens": "systems_bloat",
+      "severity": "P1",
+      "title": "Feature pack sprawl",
+      "evidence": "10 packs loaded in audit sample",
+      "fix": "Freeze new packs; consolidate HUD governors"
+    },
+    {
+      "lens": "a11y",
+      "severity": "OK",
+      "title": "UI Atelier a11y present",
+      "evidence": "ok",
+      "fix": "Default quiet for 30+"
+    },
+    {
+      "lens": "inversion",
+      "severity": "P0",
+      "title": "What kills D1: confused home",
+      "evidence": "Many simultaneous systems (soft, week1, ritual, ops, cards)",
+      "fix": "Default Quiet Home ON for new users"
+    },
+    {
+      "lens": "inversion",
+      "severity": "P0",
+      "title": "What kills conversion: art still < Habby",
+      "evidence": "art_desire ~7.3 vs A2 ~8.8",
+      "fix": "1 production hero+boss pass post soft signal"
+    },
+    {
+      "lens": "inversion",
+      "severity": "P1",
+      "title": "What kills D7: predictable rooms",
+      "evidence": "Chapter beats exist but content volume thin",
+      "fix": "1 unique elite mechanic per chapter only"
+    },
+    {
+      "lens": "inversion",
+      "severity": "P1",
+      "title": "What kills trust: future power creep mon",
+      "evidence": "Soft packs ok now",
+      "fix": "Hard lock: no damage IAP forever + Fair Meter audit"
+    },
+    {
+      "lens": "red_team",
+      "severity": "P1",
+      "title": "Publisher DD: single-dev codebase risk",
+      "evidence": "GameApp 7k+ LOC · engine 5k+ · 70+ systems",
+      "fix": "Module map + kill unused packs"
+    },
+    {
+      "lens": "red_team",
+      "severity": "P2",
+      "title": "IP: 'archero-like' ASO keyword risk",
+      "evidence": "listing keywords may include archero like",
+      "fix": "Use 'one-thumb roguelite' not competitor trademarks in store"
+    },
+    {
+      "lens": "red_team",
+      "severity": "P2",
+      "title": "Analytics honesty",
+      "evidence": "local KPI ≠ live MMP",
+      "fix": "Soft ops already warns; require UA paste before green"
+    },
+    {
+      "lens": "funnel",
+      "severity": "P0",
+      "title": "Install → Play friction",
+      "evidence": "Modals/cards before PLAY",
+      "fix": "Governor: only ritual OR week1 tip, never both stack"
+    },
+    {
+      "lens": "funnel",
+      "severity": "P1",
+      "title": "Play → Boss S1 teach",
+      "evidence": "Boss set-piece exists; teach may skip",
+      "fix": "Force 1-line telegraph first boss always"
+    },
+    {
+      "lens": "funnel",
+      "severity": "P1",
+      "title": "Day0 → Day1 return",
+      "evidence": "Ritual+ember good",
+      "fix": "Push copy only for nemesis/ember, not spam"
+    },
+    {
+      "lens": "funnel",
+      "severity": "P2",
+      "title": "Payer path",
+      "evidence": "Starter local framing",
+      "fix": "Show starter once after stage 3 clear only"
+    },
+    {
+      "lens": "tech_debt",
+      "severity": "P1",
+      "title": "GameApp monolith",
+      "evidence": "7082 lines",
+      "fix": "Split screens: Home, Shop, Hangar, RunHud"
+    },
+    {
+      "lens": "tech_debt",
+      "severity": "P2",
+      "title": "Systems folder explosion",
+      "evidence": "72 files",
+      "fix": "Archive experimental packs behind flags"
+    },
+    {
+      "lens": "tech_debt",
+      "severity": "P2",
+      "title": "Engine size",
+      "evidence": "5685 lines",
+      "fix": "Extract AI/boss/stage modules"
+    }
+  ],
+  "plan": [
+    {
+      "pri": "P0",
+      "id": "HOME-QUIET-DEFAULT",
+      "title": "New users: Quiet Home ON + single meta strip",
+      "why": "Inversion + first60 overload kills D1",
+      "effort": "S",
+      "impact": "D1"
+    },
+    {
+      "pri": "P0",
+      "id": "CTA-STICKY",
+      "title": "Sticky PLAY / Return Ritual CTA above fold always",
+      "why": "Funnel install→play",
+      "effort": "S",
+      "impact": "FTUE"
+    },
+    {
+      "pri": "P0",
+      "id": "CARD-GOVERNOR-V2",
+      "title": "Hard max 2 home cards (ritual XOR week1 tip)",
+      "why": "Cognitive load",
+      "effort": "S",
+      "impact": "Clarity"
+    },
+    {
+      "pri": "P1",
+      "id": "COMBAT-CHROME-MIN",
+      "title": "Dial + HP + stage only mid-fight",
+      "why": "Combat noise",
+      "effort": "S",
+      "impact": "Feel"
+    },
+    {
+      "pri": "P1",
+      "id": "BOSS-TEACH-FORCE",
+      "title": "First boss always set-piece + 1 telegraph line",
+      "why": "Boss S1 reach",
+      "effort": "M",
+      "impact": "D1 depth"
+    },
+    {
+      "pri": "P1",
+      "id": "ART-PROD-SLICE",
+      "title": "Production hero m/f 4 frames OR one boss anim (post soft signal)",
+      "why": "Art gap vs A2",
+      "effort": "L",
+      "impact": "CVR"
+    },
+    {
+      "pri": "P1",
+      "id": "CHAPTER-ONE-MECH",
+      "title": "One unique elite rule per chapter (not more systems)",
+      "why": "D7 variety",
+      "effort": "M",
+      "impact": "D7"
+    },
+    {
+      "pri": "P1",
+      "id": "HANGAR-FTUE",
+      "title": "First hangar visit: only 1 upgrade path highlighted",
+      "why": "Meta density",
+      "effort": "S",
+      "impact": "Comprehension"
+    },
+    {
+      "pri": "P1",
+      "id": "LISTING-IP-SAFE",
+      "title": "ASO keywords without competitor trademarks",
+      "why": "Red team IP",
+      "effort": "S",
+      "impact": "Legal"
+    },
+    {
+      "pri": "P2",
+      "id": "SPLIT-GAMEAPP",
+      "title": "Split GameApp screens (tech debt)",
+      "why": "Publisher DD / velocity",
+      "effort": "L",
+      "impact": "Dev speed"
+    },
+    {
+      "pri": "P2",
+      "id": "PACK-FREEZE",
+      "title": "Freeze new feature packs; flag archive omega/deep10 UI",
+      "why": "Systems bloat",
+      "effort": "M",
+      "impact": "Stability"
+    },
+    {
+      "pri": "P2",
+      "id": "STARTER-TIMING",
+      "title": "Starter offer only after stage 3 clear",
+      "why": "Mon ethics + conversion",
+      "effort": "S",
+      "impact": "IAP"
+    }
+  ],
+  "consoleErrors": 0,
+  "errs": [],
+  "method": [
+    "first60",
+    "combat",
+    "mon_ethics",
+    "meta",
+    "ops",
+    "systems_api",
+    "a11y",
+    "inversion",
+    "red_team",
+    "retention_funnel",
+    "persona_spot",
+    "tech_debt"
+  ]
+}

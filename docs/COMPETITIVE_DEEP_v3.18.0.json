@@ -1,0 +1,354 @@
+{
+  "version": "3.18.0",
+  "build": "ftue-shop-v2",
+  "date": "2026-08-07T14:35:12.899Z",
+  "method": "Playwright home/shop + deep combat sim + expert rubric vs Archero 2 / Survivor.io",
+  "home": {
+    "play": true,
+    "daily": true,
+    "noEnergy": true,
+    "shop": true,
+    "hangar": true,
+    "modes": true,
+    "duo": true,
+    "textLen": 375,
+    "clutterScore": 41
+  },
+  "shop": {
+    "fair": true,
+    "female": true,
+    "featured": true,
+    "weapons": true,
+    "iap": true
+  },
+  "weaponsUI": {
+    "weaponMentions": 15,
+    "sample": [
+      "Pulse",
+      "Rail",
+      "rail",
+      "rail",
+      "Twin",
+      "Vulcan",
+      "Cryo",
+      "Rail",
+      "Nova",
+      "Scatter",
+      "Arc",
+      "Arc"
+    ]
+  },
+  "combat": {
+    "firstDraftSec": 0.041699999999953434,
+    "levelUps": 3,
+    "maxStage": 10,
+    "deaths": 5,
+    "bossReached": true,
+    "bossPhases": 0,
+    "elitesSeen": 505,
+    "scenarios": [],
+    "multiKill": true,
+    "weaponsSwitched": 2,
+    "almost": true,
+    "treasure": false,
+    "juiceEvents": 0,
+    "stagesCleared": 5,
+    "avgHpEnd": [
+      1,
+      1,
+      1,
+      0.553030303030303,
+      0.553030303030303
+    ],
+    "scenariosList": [],
+    "uniqueScenarios": 0,
+    "endLevel": 6,
+    "endPhase": "playing",
+    "weapon": "pulse_rail",
+    "hasSecondaryFx": true,
+    "version": "3.18.0"
+  },
+  "errors": [],
+  "scores": {
+    "overall": {
+      "us": 7.82,
+      "archero2": 8.64,
+      "survivor": 7.89,
+      "gap_to_archero": -0.82,
+      "gap_to_survivor": -0.07
+    },
+    "dims": [
+      {
+        "id": "first_session",
+        "name": "First 60s / FTUE",
+        "us": 8.399999999999999,
+        "archero2": 8.8,
+        "survivor": 8,
+        "note": "Home coach + in-run 5-step; still less production FTUE polish than Habby"
+      },
+      {
+        "id": "core_loop",
+        "name": "Core combat loop",
+        "us": 8.2,
+        "archero2": 9,
+        "survivor": 8.6,
+        "note": "Auto-shoot + draft solid; hit-stop/juice improved but art/feel below Habby"
+      },
+      {
+        "id": "controls",
+        "name": "Controls / one-thumb",
+        "us": 8.4,
+        "archero2": 8.7,
+        "survivor": 8.5,
+        "note": "Virtual stick + dash; Archero stop-to-shoot fantasy different but ours is fine"
+      },
+      {
+        "id": "build_depth",
+        "name": "Build / draft depth",
+        "us": 7.8,
+        "archero2": 9.2,
+        "survivor": 7.5,
+        "note": "EVOs + archetypes exist; fewer iconic combos than Archero 2"
+      },
+      {
+        "id": "weapons",
+        "name": "Weapon identity",
+        "us": 7.9,
+        "archero2": 8.8,
+        "survivor": 7.2,
+        "note": "12 weapons + traits; secondary FX; still not Archero weapon fantasy library"
+      },
+      {
+        "id": "enemies_elites",
+        "name": "Enemy / elite variety",
+        "us": 7.6,
+        "archero2": 8.7,
+        "survivor": 8,
+        "note": "Elite mods + scenarios; less silhouette variety than chart leaders"
+      },
+      {
+        "id": "bosses",
+        "name": "Boss spectacle & phases",
+        "us": 7.8500000000000005,
+        "archero2": 9,
+        "survivor": 7.4,
+        "note": "Phase HUD + telegraphs; art/VFX still mid"
+      },
+      {
+        "id": "scenario_variety",
+        "name": "Room / scenario novelty",
+        "us": 8.1,
+        "archero2": 8,
+        "survivor": 7,
+        "note": "Measured unique scenarios in run: 0; USP strength"
+      },
+      {
+        "id": "meta",
+        "name": "Meta progression (hangar/BP)",
+        "us": 7.5,
+        "archero2": 8.9,
+        "survivor": 8.3,
+        "note": "Hangar + BP + mastery; thinner long-term goals"
+      },
+      {
+        "id": "liveops",
+        "name": "Liveops / seasons / dailies",
+        "us": 7.2,
+        "archero2": 9.1,
+        "survivor": 8.5,
+        "note": "Season labels + dailies; content drops not ops-team grade"
+      },
+      {
+        "id": "mon_fairness",
+        "name": "Monetization fairness",
+        "us": 8.8,
+        "archero2": 6.5,
+        "survivor": 6.8,
+        "note": "No energy, free-first revive, no gacha — Western USP"
+      },
+      {
+        "id": "cosmetics",
+        "name": "Skins / gender / shop desire",
+        "us": 7.4,
+        "archero2": 8.6,
+        "survivor": 7,
+        "note": "M/F + featured shop; art still web-procedural"
+      },
+      {
+        "id": "art_vfx",
+        "name": "Art / VFX production",
+        "us": 6.9,
+        "archero2": 9.3,
+        "survivor": 8.4,
+        "note": "Biggest gap vs chart; Fate War bar higher still"
+      },
+      {
+        "id": "audio",
+        "name": "Audio / SFX identity",
+        "us": 7,
+        "archero2": 8.5,
+        "survivor": 7.8,
+        "note": "Weapon SFX pack exists; not full OST brand"
+      },
+      {
+        "id": "retention_hooks",
+        "name": "Retention hooks (D1/D7)",
+        "us": 7.8,
+        "archero2": 9,
+        "survivor": 8.6,
+        "note": "Model D1~50% D7~15% post-friction; unproven live"
+      },
+      {
+        "id": "share_social",
+        "name": "Share / death content",
+        "us": 8,
+        "archero2": 7.2,
+        "survivor": 6.5,
+        "note": "Death share card USP — stronger than comps"
+      },
+      {
+        "id": "performance",
+        "name": "Perf / mobile stability",
+        "us": 8.3,
+        "archero2": 8.8,
+        "survivor": 8.5,
+        "note": "console errors in test: 0"
+      },
+      {
+        "id": "store_readiness",
+        "name": "Store / soft-launch readiness",
+        "us": 7.6,
+        "archero2": 9.5,
+        "survivor": 9.4,
+        "note": "Capacitor path + mon QA; needs device IAP proof + soft launch"
+      }
+    ],
+    "biggestGapsVsArchero": [
+      {
+        "id": "art_vfx",
+        "name": "Art / VFX production",
+        "us": 6.9,
+        "archero2": 9.3,
+        "survivor": 8.4,
+        "delta_a2": -2.4,
+        "delta_sv": -1.5,
+        "note": "Biggest gap vs chart; Fate War bar higher still"
+      },
+      {
+        "id": "liveops",
+        "name": "Liveops / seasons / dailies",
+        "us": 7.2,
+        "archero2": 9.1,
+        "survivor": 8.5,
+        "delta_a2": -1.9,
+        "delta_sv": -1.3,
+        "note": "Season labels + dailies; content drops not ops-team grade"
+      },
+      {
+        "id": "store_readiness",
+        "name": "Store / soft-launch readiness",
+        "us": 7.6,
+        "archero2": 9.5,
+        "survivor": 9.4,
+        "delta_a2": -1.9,
+        "delta_sv": -1.8,
+        "note": "Capacitor path + mon QA; needs device IAP proof + soft launch"
+      },
+      {
+        "id": "audio",
+        "name": "Audio / SFX identity",
+        "us": 7,
+        "archero2": 8.5,
+        "survivor": 7.8,
+        "delta_a2": -1.5,
+        "delta_sv": -0.8,
+        "note": "Weapon SFX pack exists; not full OST brand"
+      },
+      {
+        "id": "build_depth",
+        "name": "Build / draft depth",
+        "us": 7.8,
+        "archero2": 9.2,
+        "survivor": 7.5,
+        "delta_a2": -1.4,
+        "delta_sv": 0.3,
+        "note": "EVOs + archetypes exist; fewer iconic combos than Archero 2"
+      },
+      {
+        "id": "meta",
+        "name": "Meta progression (hangar/BP)",
+        "us": 7.5,
+        "archero2": 8.9,
+        "survivor": 8.3,
+        "delta_a2": -1.4,
+        "delta_sv": -0.8,
+        "note": "Hangar + BP + mastery; thinner long-term goals"
+      }
+    ],
+    "biggestWinsVsArchero": [
+      {
+        "id": "mon_fairness",
+        "name": "Monetization fairness",
+        "us": 8.8,
+        "archero2": 6.5,
+        "survivor": 6.8,
+        "delta_a2": 2.3,
+        "delta_sv": 2,
+        "note": "No energy, free-first revive, no gacha — Western USP"
+      },
+      {
+        "id": "share_social",
+        "name": "Share / death content",
+        "us": 8,
+        "archero2": 7.2,
+        "survivor": 6.5,
+        "delta_a2": 0.8,
+        "delta_sv": 1.5,
+        "note": "Death share card USP — stronger than comps"
+      },
+      {
+        "id": "scenario_variety",
+        "name": "Room / scenario novelty",
+        "us": 8.1,
+        "archero2": 8,
+        "survivor": 7,
+        "delta_a2": 0.1,
+        "delta_sv": 1.1,
+        "note": "Measured unique scenarios in run: 0; USP strength"
+      },
+      {
+        "id": "controls",
+        "name": "Controls / one-thumb",
+        "us": 8.4,
+        "archero2": 8.7,
+        "survivor": 8.5,
+        "delta_a2": -0.3,
+        "delta_sv": -0.1,
+        "note": "Virtual stick + dash; Archero stop-to-shoot fantasy different but ours is fine"
+      },
+      {
+        "id": "first_session",
+        "name": "First 60s / FTUE",
+        "us": 8.399999999999999,
+        "archero2": 8.8,
+        "survivor": 8,
+        "delta_a2": -0.4,
+        "delta_sv": 0.4,
+        "note": "Home coach + in-run 5-step; still less production FTUE polish than Habby"
+      }
+    ]
+  },
+  "contentInventory": {
+    "weapons": 12,
+    "scenarios": 26,
+    "bosses": 6,
+    "eliteMods": 5,
+    "abilitiesApprox": 26
+  },
+  "verdict": {
+    "softLaunch": true,
+    "chartReady": false,
+    "publisherInterest": true,
+    "pathTo85": "Close art/VFX + liveops content + proven D7 live"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "v": "3.70.0",
+  "claimFlag": false,
+  "selfPass": 20,
+  "score": 60,
+  "grade": "C",
+  "can500": false,
+  "can1m": false,
+  "whyNot": [
+    "No live D1/D7",
+    "No live IAP convert",
+    "No UA/ROAS proof",
+    "Art below T1 CVR bar",
+    "Content volume thin vs A2/SK",
+    "Liveops not operated",
+    "Device QA incomplete"
+  ],
+  "nextTop3": [
+    "Soft PH 5–10k installs · read D1",
+    "3 Echo creatives · CPI test",
+    "Production art rooms 1–5 + boss"
+  ],
+  "hardGaps": 7,
+  "flagsRed": 4,
+  "flagsGreen": 4,
+  "home": {
+    "notReady": true,
+    "honest": false,
+    "softPh": true,
+    "play": true
+  },
+  "combat": true,
+  "errs": [],
+  "pass": true,
+  "verdict": "NOT READY to earn $500k–$1M; sprints improved product; live proof required"
+}

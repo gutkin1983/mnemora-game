@@ -1,0 +1,148 @@
+{
+  "version": "3.78.0",
+  "passed": 11,
+  "total": 11,
+  "results": [
+    {
+      "id": "version",
+      "pass": true
+    },
+    {
+      "id": "G0_code",
+      "pass": true
+    },
+    {
+      "id": "G5_now_false",
+      "pass": true
+    },
+    {
+      "id": "G5_sim_true",
+      "pass": true
+    },
+    {
+      "id": "creatives_3",
+      "pass": true
+    },
+    {
+      "id": "trails_3",
+      "pass": true
+    },
+    {
+      "id": "offer",
+      "pass": true
+    },
+    {
+      "id": "home_play",
+      "pass": true
+    },
+    {
+      "id": "ops_gates",
+      "pass": true
+    },
+    {
+      "id": "proximity_0",
+      "pass": true
+    },
+    {
+      "id": "errs",
+      "pass": true
+    }
+  ],
+  "api": {
+    "v": "3.78.0",
+    "gates": [
+      {
+        "id": "G0",
+        "pass": true
+      },
+      {
+        "id": "G1",
+        "pass": false
+      },
+      {
+        "id": "G2",
+        "pass": false
+      },
+      {
+        "id": "G3",
+        "pass": false
+      },
+      {
+        "id": "G4",
+        "pass": false
+      },
+      {
+        "id": "G5",
+        "pass": false
+      }
+    ],
+    "liveSim": [
+      {
+        "id": "G0",
+        "pass": true
+      },
+      {
+        "id": "G1",
+        "pass": true
+      },
+      {
+        "id": "G2",
+        "pass": true
+      },
+      {
+        "id": "G3",
+        "pass": true
+      },
+      {
+        "id": "G4",
+        "pass": false
+      },
+      {
+        "id": "G5",
+        "pass": true
+      }
+    ],
+    "prog": {
+      "passed": 1,
+      "total": 6,
+      "pct": 17,
+      "proximity": 0,
+      "monthly": 0,
+      "nextGate": {
+        "id": "G1",
+        "title": "Soft live",
+        "pass": false,
+        "kind": "live",
+        "evidence": "Store not live in this env",
+        "next": "Soft PH submit + UA learn $8–15k"
+      },
+      "firebase": false
+    },
+    "offer": "starter_pack",
+    "creatives": 3,
+    "trails": 3
+  },
+  "home": {
+    "play": true,
+    "starter": true
+  },
+  "ops": true,
+  "errs": [],
+  "advanced": [
+    "Production build + cap sync",
+    "Gate tracker G0–G5 in ops",
+    "3 UA creatives brief",
+    "Trail IAP catalog (cyan/rose/gold)",
+    "Approach fair offers",
+    "Soft-ph SKUs updated"
+  ],
+  "stillExternal": [
+    "Signed AAB upload",
+    "TestFlight",
+    "Store soft PH",
+    "UA spend",
+    "Live D1"
+  ],
+  "proximity": 0,
+  "verdict": "Next approach steps shipped in product/ship artifacts. Live $500k/mo still 0% until G1–G5 live."
+}

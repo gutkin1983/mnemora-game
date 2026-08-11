@@ -1,0 +1,36 @@
+{
+  "version": "3.74.0",
+  "passed": 5,
+  "total": 5,
+  "results": [
+    {
+      "id": "play",
+      "pass": true
+    },
+    {
+      "id": "clean_default",
+      "pass": true
+    },
+    {
+      "id": "fantasy",
+      "pass": true
+    },
+    {
+      "id": "ops_unlock",
+      "pass": true
+    },
+    {
+      "id": "errs",
+      "pass": true
+    }
+  ],
+  "r": {
+    "play": true,
+    "fantasy": true,
+    "noPhasesDefault": true,
+    "hasPlayGoal": true,
+    "opsHidden": true
+  },
+  "ops": true,
+  "errs": []
+}

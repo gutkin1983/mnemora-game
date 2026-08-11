@@ -1,0 +1,48 @@
+{
+  "passed": 4,
+  "results": [
+    {
+      "id": "T1_api",
+      "pass": true,
+      "api": {
+        "v": "3.67.0",
+        "packs": 6,
+        "hp1": true,
+        "in1": true,
+        "sp1": true,
+        "teach5": true,
+        "raceShow": true,
+        "goal": true,
+        "death": true,
+        "art": true,
+        "heal": true
+      }
+    },
+    {
+      "id": "T2_home_ui",
+      "pass": true,
+      "home": {
+        "next2": true,
+        "race": true,
+        "play": true
+      }
+    },
+    {
+      "id": "T3_combat",
+      "pass": true,
+      "combat": {
+        "canvas": true
+      }
+    },
+    {
+      "id": "T4_death",
+      "pass": true,
+      "death": {
+        "primary": "ONE TAP · FINISH THE BOSS",
+        "sub": "Pattern is in your hands",
+        "skipCam": true
+      }
+    }
+  ],
+  "errs": []
+}

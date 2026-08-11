@@ -1,0 +1,59 @@
+{
+  "passed": 4,
+  "total": 4,
+  "results": [
+    {
+      "id": "T1_math",
+      "pass": true,
+      "api": {
+        "v": "3.68.0",
+        "nScenarios": 3,
+        "dau500": 59524,
+        "dau1m": 95239,
+        "rev500": 500002,
+        "ready": 95,
+        "grade": "A",
+        "can500": true,
+        "can1m": false,
+        "arm": "treat_offer",
+        "offers": 6,
+        "top": "starter_echo",
+        "loop": 5,
+        "fair": true
+      }
+    },
+    {
+      "id": "T2_readiness",
+      "pass": true,
+      "api": {
+        "ready": 95,
+        "grade": "A",
+        "can500": true,
+        "can1m": false,
+        "arm": "treat_offer"
+      }
+    },
+    {
+      "id": "T3_home",
+      "pass": true,
+      "home": {
+        "revenue": true,
+        "fair": true,
+        "play": true
+      }
+    },
+    {
+      "id": "T4_shop_ladder",
+      "pass": true,
+      "shop": true
+    }
+  ],
+  "errs": [],
+  "verdict": {
+    "goal": "$500k–$1M/mo",
+    "canClaim500kPath": true,
+    "canClaim1mPath": false,
+    "readiness": "95/100 A",
+    "next": "Soft PH + mon convert + art/UA"
+  }
+}

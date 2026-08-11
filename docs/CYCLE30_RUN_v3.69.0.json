@@ -1,0 +1,80 @@
+{
+  "v": "3.69.0",
+  "selfPass": 30,
+  "selfTotal": 30,
+  "gate": {
+    "score": 95,
+    "grade": "A",
+    "can500k": true,
+    "can1m": false,
+    "gaps": [],
+    "scenarios": [
+      {
+        "name": "FLOOR · $500k",
+        "monthly": 500000,
+        "dau": 59524,
+        "arpdau": 0.28,
+        "d1": 0.42,
+        "d7": 0.16,
+        "payerRate": 0.025,
+        "arppu": 12,
+        "adShare": 0.45,
+        "notes": "Hybrid: ads + cosmetics IAP · fair mon"
+      },
+      {
+        "name": "TARGET · $750k",
+        "monthly": 750000,
+        "dau": 78125,
+        "arpdau": 0.32,
+        "d1": 0.44,
+        "d7": 0.17,
+        "payerRate": 0.03,
+        "arppu": 14,
+        "adShare": 0.4,
+        "notes": "Need US/KR mix + BP season"
+      },
+      {
+        "name": "STRETCH · $1M",
+        "monthly": 1000000,
+        "dau": 95239,
+        "arpdau": 0.35,
+        "d1": 0.45,
+        "d7": 0.18,
+        "payerRate": 0.035,
+        "arppu": 16,
+        "adShare": 0.38,
+        "notes": "Scale UA + liveops + desire art"
+      }
+    ],
+    "cyclesDone": 30
+  },
+  "priP0": 8,
+  "home": {
+    "c30": true,
+    "d1": true,
+    "d7": true,
+    "fair": true,
+    "rev": true,
+    "play": true
+  },
+  "scenarios": [
+    {
+      "name": "FLOOR · $500k",
+      "dau": 59524,
+      "monthly": 500000
+    },
+    {
+      "name": "TARGET · $750k",
+      "dau": 78125,
+      "monthly": 750000
+    },
+    {
+      "name": "STRETCH · $1M",
+      "dau": 95239,
+      "monthly": 1000000
+    }
+  ],
+  "combat": true,
+  "errs": [],
+  "browserPass": true
+}

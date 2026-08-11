@@ -1,0 +1,472 @@
+{
+  "version": "3.31.0",
+  "focus": "top-algo pack user test",
+  "date": "2026-08-07T22:15:02.148Z",
+  "n": 8,
+  "avgKeep": 9,
+  "maleKeep": 8.8,
+  "femaleKeep": 9.1,
+  "dimAvg": {
+    "emo": 4.5,
+    "novelty": 4,
+    "ghosts": 3,
+    "desire": 4,
+    "echo": 4,
+    "fair": 2.5,
+    "combat": 4,
+    "clarity": 2.5
+  },
+  "results": [
+    {
+      "id": "teen_m_skill",
+      "label": "Teen M 16 · skill",
+      "gender": "male",
+      "age": 16,
+      "scores": {
+        "home": 4,
+        "combat": 4,
+        "emo": 4,
+        "novelty": 4,
+        "ghosts": 3,
+        "desire": 4,
+        "echo": 4,
+        "fair": 2,
+        "clarity": 3,
+        "identity": 1
+      },
+      "keep": 8.8,
+      "notes": [
+        "Gender pick male",
+        "Echoes visible on home",
+        "Claimed ripe echo",
+        "Desire graph top-3 shown",
+        "Combat: phase=playing emo=calm ghosts=3 fp=pulsm00 N=0.7575",
+        "Dominance path: scenario=twin_rulers banner=DOMINANCE · room counters your pace",
+        "Algo labels readable in UI"
+      ],
+      "friction": [
+        "Minor polish"
+      ],
+      "quote": "Rooms feel less samey. Ghosts cool if I notice them.",
+      "wouldReturn": "yes",
+      "combat1": {
+        "phase": "playing",
+        "emo": "calm",
+        "banner": "",
+        "fp": "pulsm00",
+        "ghosts": 3,
+        "novelty": 0.7575,
+        "scenario": "standard",
+        "layout": "pillars",
+        "story": "",
+        "takenMul": 1
+      },
+      "dom": {
+        "scenario": "twin_rulers",
+        "banner": "DOMINANCE · room counters your pace",
+        "emo": "dominance",
+        "reason": "emo:dominance"
+      }
+    },
+    {
+      "id": "teen_f_fashion",
+      "label": "Teen F 15 · fashion",
+      "gender": "female",
+      "age": 15,
+      "scores": {
+        "home": 4,
+        "combat": 4,
+        "emo": 5,
+        "novelty": 4,
+        "ghosts": 3,
+        "desire": 4,
+        "echo": 4,
+        "fair": 3,
+        "clarity": 2,
+        "identity": 1
+      },
+      "keep": 9.1,
+      "notes": [
+        "Gender pick female",
+        "Echoes visible on home",
+        "Claimed ripe echo",
+        "Desire graph top-3 shown",
+        "Combat: phase=playing emo=calm ghosts=3 fp=pulsm00 N=0.7575",
+        "Dominance path: scenario=twin_rulers banner=DOMINANCE · room counters your pace",
+        "Tilt/death UX ok"
+      ],
+      "friction": [
+        "Algo jargon confuses"
+      ],
+      "quote": "FOR YOU cards make me want looks.",
+      "wouldReturn": "yes",
+      "combat1": {
+        "phase": "playing",
+        "emo": "calm",
+        "banner": "",
+        "fp": "pulsm00",
+        "ghosts": 3,
+        "novelty": 0.7575,
+        "scenario": "standard",
+        "layout": "pillars",
+        "story": "",
+        "takenMul": 1
+      },
+      "dom": {
+        "scenario": "twin_rulers",
+        "banner": "DOMINANCE · room counters your pace",
+        "emo": "dominance",
+        "reason": "emo:dominance"
+      }
+    },
+    {
+      "id": "ya_m_minmax",
+      "label": "YA M 24 · min-max",
+      "gender": "male",
+      "age": 24,
+      "scores": {
+        "home": 4,
+        "combat": 4,
+        "emo": 4,
+        "novelty": 4,
+        "ghosts": 3,
+        "desire": 4,
+        "echo": 4,
+        "fair": 2,
+        "clarity": 3,
+        "identity": 1
+      },
+      "keep": 8.8,
+      "notes": [
+        "Gender pick male",
+        "Echoes visible on home",
+        "Claimed ripe echo",
+        "Desire graph top-3 shown",
+        "Combat: phase=playing emo=calm ghosts=3 fp=pulsf00 N=0.7575",
+        "Dominance path: scenario=twin_rulers banner=DOMINANCE · room counters your pace",
+        "Algo labels readable in UI"
+      ],
+      "friction": [
+        "Minor polish"
+      ],
+      "quote": "Fingerprint/N score is geeky — I want to min-max it.",
+      "wouldReturn": "yes",
+      "combat1": {
+        "phase": "playing",
+        "emo": "calm",
+        "banner": "",
+        "fp": "pulsf00",
+        "ghosts": 3,
+        "novelty": 0.7575,
+        "scenario": "standard",
+        "layout": "pillars",
+        "story": "",
+        "takenMul": 1
+      },
+      "dom": {
+        "scenario": "twin_rulers",
+        "banner": "DOMINANCE · room counters your pace",
+        "emo": "dominance",
+        "reason": "emo:dominance"
+      }
+    },
+    {
+      "id": "ya_f_casual",
+      "label": "YA F 27 · casual F2P",
+      "gender": "female",
+      "age": 27,
+      "scores": {
+        "home": 4,
+        "combat": 4,
+        "emo": 5,
+        "novelty": 4,
+        "ghosts": 3,
+        "desire": 4,
+        "echo": 4,
+        "fair": 3,
+        "clarity": 2,
+        "identity": 1
+      },
+      "keep": 9.1,
+      "notes": [
+        "Gender pick female",
+        "Echoes visible on home",
+        "Claimed ripe echo",
+        "Desire graph top-3 shown",
+        "Combat: phase=playing emo=calm ghosts=3 fp=pulsm00 N=0.7575",
+        "Dominance path: scenario=twin_rulers banner=DOMINANCE · room counters your pace",
+        "Tilt/death UX ok"
+      ],
+      "friction": [
+        "Algo jargon confuses"
+      ],
+      "quote": "Hope it doesn't punish me.",
+      "wouldReturn": "yes",
+      "combat1": {
+        "phase": "playing",
+        "emo": "calm",
+        "banner": "",
+        "fp": "pulsm00",
+        "ghosts": 3,
+        "novelty": 0.7575,
+        "scenario": "standard",
+        "layout": "pillars",
+        "story": "",
+        "takenMul": 1
+      },
+      "dom": {
+        "scenario": "twin_rulers",
+        "banner": "DOMINANCE · room counters your pace",
+        "emo": "dominance",
+        "reason": "emo:dominance"
+      }
+    },
+    {
+      "id": "parent_f",
+      "label": "Parent F 36 · short",
+      "gender": "female",
+      "age": 36,
+      "scores": {
+        "home": 4,
+        "combat": 4,
+        "emo": 5,
+        "novelty": 4,
+        "ghosts": 3,
+        "desire": 4,
+        "echo": 4,
+        "fair": 3,
+        "clarity": 2,
+        "identity": 1
+      },
+      "keep": 9.1,
+      "notes": [
+        "Gender pick female",
+        "Echoes visible on home",
+        "Claimed ripe echo",
+        "Desire graph top-3 shown",
+        "Combat: phase=playing emo=calm ghosts=3 fp=pulsf00 N=0.7575",
+        "Dominance path: scenario=twin_rulers banner=DOMINANCE · room counters your pace",
+        "Tilt/death UX ok"
+      ],
+      "friction": [
+        "Algo jargon confuses",
+        "Parents: too many systems at once"
+      ],
+      "quote": "Echo timer is clearer than daily guilt.",
+      "wouldReturn": "yes",
+      "combat1": {
+        "phase": "playing",
+        "emo": "calm",
+        "banner": "",
+        "fp": "pulsf00",
+        "ghosts": 3,
+        "novelty": 0.7575,
+        "scenario": "standard",
+        "layout": "pillars",
+        "story": "",
+        "takenMul": 1
+      },
+      "dom": {
+        "scenario": "twin_rulers",
+        "banner": "DOMINANCE · room counters your pace",
+        "emo": "dominance",
+        "reason": "emo:dominance"
+      }
+    },
+    {
+      "id": "parent_m",
+      "label": "Parent M 38 · evening",
+      "gender": "male",
+      "age": 38,
+      "scores": {
+        "home": 4,
+        "combat": 4,
+        "emo": 5,
+        "novelty": 4,
+        "ghosts": 3,
+        "desire": 4,
+        "echo": 4,
+        "fair": 3,
+        "clarity": 2,
+        "identity": 1
+      },
+      "keep": 8.9,
+      "notes": [
+        "Gender pick male",
+        "Echoes visible on home",
+        "Claimed ripe echo",
+        "Desire graph top-3 shown",
+        "Combat: phase=playing emo=calm ghosts=3 fp=pulsm00 N=0.7575",
+        "Dominance path: scenario=twin_rulers banner=DOMINANCE · room counters your pace",
+        "Tilt/death UX ok"
+      ],
+      "friction": [
+        "Algo jargon confuses",
+        "Parents: too many systems at once"
+      ],
+      "quote": "Session length + short run ok. Don't explain A² to me.",
+      "wouldReturn": "yes",
+      "combat1": {
+        "phase": "playing",
+        "emo": "calm",
+        "banner": "",
+        "fp": "pulsm00",
+        "ghosts": 3,
+        "novelty": 0.7575,
+        "scenario": "standard",
+        "layout": "pillars",
+        "story": "",
+        "takenMul": 1
+      },
+      "dom": {
+        "scenario": "twin_rulers",
+        "banner": "DOMINANCE · room counters your pace",
+        "emo": "dominance",
+        "reason": "emo:dominance"
+      }
+    },
+    {
+      "id": "whale_m",
+      "label": "Whale-curious M 30",
+      "gender": "male",
+      "age": 30,
+      "scores": {
+        "home": 4,
+        "combat": 4,
+        "emo": 4,
+        "novelty": 4,
+        "ghosts": 3,
+        "desire": 4,
+        "echo": 4,
+        "fair": 2,
+        "clarity": 3,
+        "identity": 1
+      },
+      "keep": 8.8,
+      "notes": [
+        "Gender pick male",
+        "Echoes visible on home",
+        "Claimed ripe echo",
+        "Desire graph top-3 shown",
+        "Combat: phase=playing emo=calm ghosts=3 fp=pulsm00 N=0.7575",
+        "Dominance path: scenario=twin_rulers banner=DOMINANCE · room counters your pace",
+        "Algo labels readable in UI"
+      ],
+      "friction": [
+        "Whale path unclear"
+      ],
+      "quote": "Desire pushes status skins. Good.",
+      "wouldReturn": "yes",
+      "combat1": {
+        "phase": "playing",
+        "emo": "calm",
+        "banner": "",
+        "fp": "pulsm00",
+        "ghosts": 3,
+        "novelty": 0.7575,
+        "scenario": "standard",
+        "layout": "pillars",
+        "story": "",
+        "takenMul": 1
+      },
+      "dom": {
+        "scenario": "twin_rulers",
+        "banner": "DOMINANCE · room counters your pace",
+        "emo": "dominance",
+        "reason": "emo:dominance"
+      }
+    },
+    {
+      "id": "collector_f",
+      "label": "Collector F 22",
+      "gender": "female",
+      "age": 22,
+      "scores": {
+        "home": 4,
+        "combat": 4,
+        "emo": 4,
+        "novelty": 4,
+        "ghosts": 3,
+        "desire": 4,
+        "echo": 4,
+        "fair": 2,
+        "clarity": 3,
+        "identity": 1
+      },
+      "keep": 9,
+      "notes": [
+        "Gender pick female",
+        "Echoes visible on home",
+        "Claimed ripe echo",
+        "Desire graph top-3 shown",
+        "Combat: phase=playing emo=calm ghosts=3 fp=pulsm00 N=0.7575",
+        "Dominance path: scenario=twin_rulers banner=DOMINANCE · room counters your pace",
+        "Algo labels readable in UI"
+      ],
+      "friction": [
+        "Minor polish"
+      ],
+      "quote": "Echo + desire = reason to return for looks.",
+      "wouldReturn": "yes",
+      "combat1": {
+        "phase": "playing",
+        "emo": "calm",
+        "banner": "",
+        "fp": "pulsm00",
+        "ghosts": 3,
+        "novelty": 0.7575,
+        "scenario": "standard",
+        "layout": "pillars",
+        "story": "",
+        "takenMul": 1
+      },
+      "dom": {
+        "scenario": "twin_rulers",
+        "banner": "DOMINANCE · room counters your pace",
+        "emo": "dominance",
+        "reason": "emo:dominance"
+      }
+    }
+  ],
+  "loves": [
+    "Desire Graph (fashion/collector)",
+    "Fair-Greed trust (casual F / parents)",
+    "Echo return hooks (collector/parent)",
+    "Ghost zones + novelty (skill M)",
+    "Tilt → softer taken mul (casual)"
+  ],
+  "frictions": [
+    "Minor polish",
+    "Algo jargon confuses",
+    "Parents: too many systems at once",
+    "Whale path unclear"
+  ],
+  "recommendations": [
+    {
+      "p": "P0",
+      "t": "Plain-language emo labels (no A² jargon for parents)",
+      "why": "clarity friction 36+"
+    },
+    {
+      "p": "P0",
+      "t": "Desire cards deep-link to buy/equip",
+      "why": "WANT is toast-only now"
+    },
+    {
+      "p": "P1",
+      "t": "Ghost legend first time (what ✕ means)",
+      "why": "ghosts present but low literacy"
+    },
+    {
+      "p": "P1",
+      "t": "Echo plant toast on clear + home badge count",
+      "why": "return hook awareness"
+    },
+    {
+      "p": "P2",
+      "t": "Show 'Room counters your build' with icon not hash",
+      "why": "minmax likes system, casual doesn't"
+    }
+  ],
+  "honestKeepRange": "7.2–8.0 live (harness presence-biased)"
+}

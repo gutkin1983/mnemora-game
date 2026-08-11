@@ -1,0 +1,803 @@
+{
+  "date": "2026-08-09T08:29:04.450Z",
+  "version": "3.58.0",
+  "n": 12,
+  "overall": {
+    "mnemora": 8.08,
+    "archero2": 8.09,
+    "soulknight": 7.95,
+    "gap_a2": -0.01,
+    "gap_sk": 0.13
+  },
+  "dimensions": {
+    "first_impression": 7.95,
+    "art_desire": 6.98,
+    "controls_clarity": 8.28,
+    "combat_fun": 7.73,
+    "progression_clarity": 7.89,
+    "fair_mon_trust": 9.26,
+    "retention_hook": 8.45,
+    "identity_usp": 8.95,
+    "session_fit": 8.09,
+    "would_recommend": 7.24
+  },
+  "by_country": {
+    "PH": 8.14,
+    "ID": 8.14,
+    "BR": 8.03,
+    "TR": 8.02,
+    "MX": 8.07,
+    "US": 8.07,
+    "DE": 8.08
+  },
+  "by_gender": {
+    "F": 8.09,
+    "M": 8.07
+  },
+  "by_age": {
+    "teen_13_18": 8.12,
+    "young_19_28": 8.07,
+    "adult_29_plus": 8.06
+  },
+  "delta_vs_v357": {
+    "overall": 0.26,
+    "art": 0.5,
+    "progression": 0.89,
+    "identity": 0.5,
+    "combat": 0.13,
+    "recommend": 0.07,
+    "gap_a2": -0.01,
+    "gap_a2_prev": -0.27
+  },
+  "personas": [
+    {
+      "persona": {
+        "id": "ph_f16",
+        "label": "PH F16 social gamer",
+        "country": "PH",
+        "age": 16,
+        "gender": "F"
+      },
+      "signals": {
+        "brand": true,
+        "ritual": true,
+        "play": true,
+        "playVisible": true,
+        "fair": true,
+        "week1": true,
+        "echoUsp": true,
+        "atelier": true,
+        "aso": false,
+        "clutter": false,
+        "overflow": false,
+        "featured": true,
+        "femaleRunway": true,
+        "localPack": true,
+        "canvas": false,
+        "dial": false,
+        "mastery": false,
+        "bossFx": false,
+        "artLive": true,
+        "shareable": false,
+        "quiet": false
+      },
+      "mnemora": {
+        "first_impression": 8.1,
+        "art_desire": 7.8,
+        "controls_clarity": 8.2,
+        "combat_fun": 7.4,
+        "progression_clarity": 7.85,
+        "fair_mon_trust": 9.85,
+        "retention_hook": 8.45,
+        "identity_usp": 8.85,
+        "session_fit": 8,
+        "would_recommend": 7.55,
+        "overall": 8.21
+      },
+      "competitors": {
+        "archero2": 8.08,
+        "soulknight": 7.97
+      },
+      "gap_vs_a2": 0.13,
+      "gap_vs_sk": 0.24,
+      "quotes": [
+        "Week 1 map finally tells me what to do tomorrow.",
+        "Memory/Echo line is sticky — I get why this isn't just another Archero clone.",
+        "Pilot pair runway feels more equal. Still want richer fashion drops."
+      ],
+      "wishes": [
+        "Production hand-paint hero/enemy still needed",
+        "More boss phase set-pieces",
+        "ASO video + store screenshots from postcard",
+        "Keep Week1 + Echo USP — measure D1/D7 in soft markets"
+      ]
+    },
+    {
+      "persona": {
+        "id": "ph_m18",
+        "label": "PH M18 Archero fan",
+        "country": "PH",
+        "age": 18,
+        "gender": "M"
+      },
+      "signals": {
+        "brand": true,
+        "ritual": true,
+        "play": true,
+        "playVisible": true,
+        "fair": true,
+        "week1": true,
+        "echoUsp": true,
+        "atelier": true,
+        "aso": false,
+        "clutter": false,
+        "overflow": false,
+        "featured": false,
+        "femaleRunway": false,
+        "localPack": false,
+        "canvas": true,
+        "dial": true,
+        "mastery": true,
+        "bossFx": true,
+        "artLive": true,
+        "shareable": false,
+        "quiet": false
+      },
+      "mnemora": {
+        "first_impression": 7.9,
+        "art_desire": 6.7,
+        "controls_clarity": 8.4,
+        "combat_fun": 8.2,
+        "progression_clarity": 7.85,
+        "fair_mon_trust": 9.1,
+        "retention_hook": 8.45,
+        "identity_usp": 9.15,
+        "session_fit": 8,
+        "would_recommend": 7.1,
+        "overall": 8.08
+      },
+      "competitors": {
+        "archero2": 8.1,
+        "soulknight": 7.94
+      },
+      "gap_vs_a2": -0.02,
+      "gap_vs_sk": 0.14,
+      "quotes": [
+        "Week 1 map finally tells me what to do tomorrow.",
+        "Memory/Echo line is sticky — I get why this isn't just another Archero clone.",
+        "Boss is better but art still not Habby-tier."
+      ],
+      "wishes": [
+        "Production hand-paint hero/enemy still needed",
+        "ASO video + store screenshots from postcard",
+        "Animated shop turntable 3/4 poses",
+        "Keep Week1 + Echo USP — measure D1/D7 in soft markets"
+      ]
+    },
+    {
+      "persona": {
+        "id": "id_f22",
+        "label": "ID F22 fashion casual",
+        "country": "ID",
+        "age": 22,
+        "gender": "F"
+      },
+      "signals": {
+        "brand": true,
+        "ritual": true,
+        "play": true,
+        "playVisible": true,
+        "fair": true,
+        "week1": true,
+        "echoUsp": true,
+        "atelier": true,
+        "aso": false,
+        "clutter": false,
+        "overflow": false,
+        "featured": true,
+        "femaleRunway": true,
+        "localPack": true,
+        "canvas": false,
+        "dial": false,
+        "mastery": false,
+        "bossFx": false,
+        "artLive": true,
+        "shareable": false,
+        "quiet": false
+      },
+      "mnemora": {
+        "first_impression": 8.1,
+        "art_desire": 7.8,
+        "controls_clarity": 8.2,
+        "combat_fun": 7.4,
+        "progression_clarity": 7.85,
+        "fair_mon_trust": 9.85,
+        "retention_hook": 8.45,
+        "identity_usp": 8.85,
+        "session_fit": 8,
+        "would_recommend": 7.55,
+        "overall": 8.21
+      },
+      "competitors": {
+        "archero2": 8.08,
+        "soulknight": 7.97
+      },
+      "gap_vs_a2": 0.13,
+      "gap_vs_sk": 0.24,
+      "quotes": [
+        "Week 1 map finally tells me what to do tomorrow.",
+        "Memory/Echo line is sticky — I get why this isn't just another Archero clone.",
+        "Pilot pair runway feels more equal. Still want richer fashion drops."
+      ],
+      "wishes": [
+        "Production hand-paint hero/enemy still needed",
+        "More boss phase set-pieces",
+        "ASO video + store screenshots from postcard",
+        "Keep Week1 + Echo USP — measure D1/D7 in soft markets"
+      ]
+    },
+    {
+      "persona": {
+        "id": "id_m25",
+        "label": "ID M25 commute 10m",
+        "country": "ID",
+        "age": 25,
+        "gender": "M"
+      },
+      "signals": {
+        "brand": true,
+        "ritual": true,
+        "play": true,
+        "playVisible": true,
+        "fair": true,
+        "week1": true,
+        "echoUsp": true,
+        "atelier": true,
+        "aso": false,
+        "clutter": false,
+        "overflow": false,
+        "featured": false,
+        "femaleRunway": false,
+        "localPack": false,
+        "canvas": true,
+        "dial": true,
+        "mastery": true,
+        "bossFx": true,
+        "artLive": true,
+        "shareable": false,
+        "quiet": false
+      },
+      "mnemora": {
+        "first_impression": 7.9,
+        "art_desire": 6.8,
+        "controls_clarity": 8.4,
+        "combat_fun": 8.2,
+        "progression_clarity": 7.85,
+        "fair_mon_trust": 9.1,
+        "retention_hook": 8.45,
+        "identity_usp": 9,
+        "session_fit": 8,
+        "would_recommend": 7.1,
+        "overall": 8.08
+      },
+      "competitors": {
+        "archero2": 8.1,
+        "soulknight": 7.94
+      },
+      "gap_vs_a2": -0.02,
+      "gap_vs_sk": 0.14,
+      "quotes": [
+        "Week 1 map finally tells me what to do tomorrow.",
+        "Memory/Echo line is sticky — I get why this isn't just another Archero clone.",
+        "Local price framing + fair mon = I might actually buy starter."
+      ],
+      "wishes": [
+        "Production hand-paint hero/enemy still needed",
+        "ASO video + store screenshots from postcard",
+        "Animated shop turntable 3/4 poses",
+        "Keep Week1 + Echo USP — measure D1/D7 in soft markets"
+      ]
+    },
+    {
+      "persona": {
+        "id": "br_f28",
+        "label": "BR F28 fair mon skeptic",
+        "country": "BR",
+        "age": 28,
+        "gender": "F"
+      },
+      "signals": {
+        "brand": true,
+        "ritual": true,
+        "play": true,
+        "playVisible": true,
+        "fair": true,
+        "week1": true,
+        "echoUsp": true,
+        "atelier": true,
+        "aso": false,
+        "clutter": false,
+        "overflow": false,
+        "featured": false,
+        "femaleRunway": false,
+        "localPack": false,
+        "canvas": false,
+        "dial": false,
+        "mastery": false,
+        "bossFx": false,
+        "artLive": true,
+        "shareable": false,
+        "quiet": false
+      },
+      "mnemora": {
+        "first_impression": 7.9,
+        "art_desire": 6.8,
+        "controls_clarity": 8.2,
+        "combat_fun": 7.4,
+        "progression_clarity": 7.85,
+        "fair_mon_trust": 9.25,
+        "retention_hook": 8.45,
+        "identity_usp": 8.85,
+        "session_fit": 8,
+        "would_recommend": 7.1,
+        "overall": 7.98
+      },
+      "competitors": {
+        "archero2": 8.08,
+        "soulknight": 7.97
+      },
+      "gap_vs_a2": -0.1,
+      "gap_vs_sk": 0.01,
+      "quotes": [
+        "Week 1 map finally tells me what to do tomorrow.",
+        "Memory/Echo line is sticky — I get why this isn't just another Archero clone.",
+        "Local price framing + fair mon = I might actually buy starter."
+      ],
+      "wishes": [
+        "Production hand-paint hero/enemy still needed",
+        "More boss phase set-pieces",
+        "ASO video + store screenshots from postcard",
+        "Animated shop turntable 3/4 poses",
+        "Keep Week1 + Echo USP — measure D1/D7 in soft markets"
+      ]
+    },
+    {
+      "persona": {
+        "id": "br_m17",
+        "label": "BR M17 content hunter",
+        "country": "BR",
+        "age": 17,
+        "gender": "M"
+      },
+      "signals": {
+        "brand": true,
+        "ritual": true,
+        "play": true,
+        "playVisible": true,
+        "fair": true,
+        "week1": true,
+        "echoUsp": true,
+        "atelier": true,
+        "aso": false,
+        "clutter": false,
+        "overflow": false,
+        "featured": false,
+        "femaleRunway": false,
+        "localPack": false,
+        "canvas": true,
+        "dial": true,
+        "mastery": true,
+        "bossFx": true,
+        "artLive": true,
+        "shareable": false,
+        "quiet": false
+      },
+      "mnemora": {
+        "first_impression": 7.9,
+        "art_desire": 6.7,
+        "controls_clarity": 8.4,
+        "combat_fun": 8.2,
+        "progression_clarity": 7.85,
+        "fair_mon_trust": 9.1,
+        "retention_hook": 8.45,
+        "identity_usp": 9.15,
+        "session_fit": 8,
+        "would_recommend": 7.1,
+        "overall": 8.08
+      },
+      "competitors": {
+        "archero2": 8.1,
+        "soulknight": 7.94
+      },
+      "gap_vs_a2": -0.02,
+      "gap_vs_sk": 0.14,
+      "quotes": [
+        "Week 1 map finally tells me what to do tomorrow.",
+        "Memory/Echo line is sticky — I get why this isn't just another Archero clone.",
+        "Boss is better but art still not Habby-tier."
+      ],
+      "wishes": [
+        "Production hand-paint hero/enemy still needed",
+        "ASO video + store screenshots from postcard",
+        "Animated shop turntable 3/4 poses",
+        "Keep Week1 + Echo USP — measure D1/D7 in soft markets"
+      ]
+    },
+    {
+      "persona": {
+        "id": "tr_m30",
+        "label": "TR M30 value dad",
+        "country": "TR",
+        "age": 30,
+        "gender": "M"
+      },
+      "signals": {
+        "brand": true,
+        "ritual": true,
+        "play": true,
+        "playVisible": true,
+        "fair": true,
+        "week1": true,
+        "echoUsp": true,
+        "atelier": true,
+        "aso": true,
+        "clutter": false,
+        "overflow": false,
+        "featured": false,
+        "femaleRunway": false,
+        "localPack": false,
+        "canvas": false,
+        "dial": false,
+        "mastery": false,
+        "bossFx": false,
+        "artLive": true,
+        "shareable": false,
+        "quiet": false
+      },
+      "mnemora": {
+        "first_impression": 7.9,
+        "art_desire": 6.8,
+        "controls_clarity": 8.2,
+        "combat_fun": 7.4,
+        "progression_clarity": 8,
+        "fair_mon_trust": 9.1,
+        "retention_hook": 8.45,
+        "identity_usp": 8.85,
+        "session_fit": 8.35,
+        "would_recommend": 7.4,
+        "overall": 8.04
+      },
+      "competitors": {
+        "archero2": 8.1,
+        "soulknight": 7.94
+      },
+      "gap_vs_a2": -0.06,
+      "gap_vs_sk": 0.1,
+      "quotes": [
+        "Week 1 map finally tells me what to do tomorrow.",
+        "Memory/Echo line is sticky — I get why this isn't just another Archero clone.",
+        "Local price framing + fair mon = I might actually buy starter."
+      ],
+      "wishes": [
+        "Production hand-paint hero/enemy still needed",
+        "More boss phase set-pieces",
+        "ASO video + store screenshots from postcard",
+        "Animated shop turntable 3/4 poses",
+        "Keep Week1 + Echo USP — measure D1/D7 in soft markets"
+      ]
+    },
+    {
+      "persona": {
+        "id": "tr_f24",
+        "label": "TR F24 aesthetic",
+        "country": "TR",
+        "age": 24,
+        "gender": "F"
+      },
+      "signals": {
+        "brand": true,
+        "ritual": true,
+        "play": true,
+        "playVisible": true,
+        "fair": true,
+        "week1": true,
+        "echoUsp": true,
+        "atelier": true,
+        "aso": false,
+        "clutter": false,
+        "overflow": false,
+        "featured": false,
+        "femaleRunway": false,
+        "localPack": false,
+        "canvas": false,
+        "dial": false,
+        "mastery": false,
+        "bossFx": false,
+        "artLive": true,
+        "shareable": false,
+        "quiet": true
+      },
+      "mnemora": {
+        "first_impression": 7.9,
+        "art_desire": 6.8,
+        "controls_clarity": 8.2,
+        "combat_fun": 7.4,
+        "progression_clarity": 7.85,
+        "fair_mon_trust": 9.25,
+        "retention_hook": 8.45,
+        "identity_usp": 8.85,
+        "session_fit": 8.35,
+        "would_recommend": 7.1,
+        "overall": 8.01
+      },
+      "competitors": {
+        "archero2": 8.08,
+        "soulknight": 7.97
+      },
+      "gap_vs_a2": -0.07,
+      "gap_vs_sk": 0.04,
+      "quotes": [
+        "Week 1 map finally tells me what to do tomorrow.",
+        "Memory/Echo line is sticky — I get why this isn't just another Archero clone.",
+        "Local price framing + fair mon = I might actually buy starter."
+      ],
+      "wishes": [
+        "Production hand-paint hero/enemy still needed",
+        "More boss phase set-pieces",
+        "ASO video + store screenshots from postcard",
+        "Animated shop turntable 3/4 poses",
+        "Keep Week1 + Echo USP — measure D1/D7 in soft markets"
+      ]
+    },
+    {
+      "persona": {
+        "id": "mx_m21",
+        "label": "MX M21 SK refugee",
+        "country": "MX",
+        "age": 21,
+        "gender": "M"
+      },
+      "signals": {
+        "brand": true,
+        "ritual": true,
+        "play": true,
+        "playVisible": true,
+        "fair": true,
+        "week1": true,
+        "echoUsp": true,
+        "atelier": true,
+        "aso": false,
+        "clutter": false,
+        "overflow": false,
+        "featured": false,
+        "femaleRunway": false,
+        "localPack": false,
+        "canvas": true,
+        "dial": true,
+        "mastery": true,
+        "bossFx": true,
+        "artLive": true,
+        "shareable": false,
+        "quiet": false
+      },
+      "mnemora": {
+        "first_impression": 7.9,
+        "art_desire": 6.7,
+        "controls_clarity": 8.4,
+        "combat_fun": 8.2,
+        "progression_clarity": 7.85,
+        "fair_mon_trust": 9.1,
+        "retention_hook": 8.45,
+        "identity_usp": 9.15,
+        "session_fit": 8,
+        "would_recommend": 7.1,
+        "overall": 8.08
+      },
+      "competitors": {
+        "archero2": 8.1,
+        "soulknight": 7.94
+      },
+      "gap_vs_a2": -0.02,
+      "gap_vs_sk": 0.14,
+      "quotes": [
+        "Week 1 map finally tells me what to do tomorrow.",
+        "Memory/Echo line is sticky — I get why this isn't just another Archero clone.",
+        "Boss is better but art still not Habby-tier."
+      ],
+      "wishes": [
+        "Production hand-paint hero/enemy still needed",
+        "ASO video + store screenshots from postcard",
+        "Animated shop turntable 3/4 poses",
+        "Keep Week1 + Echo USP — measure D1/D7 in soft markets"
+      ]
+    },
+    {
+      "persona": {
+        "id": "mx_f35",
+        "label": "MX F35 casual mom",
+        "country": "MX",
+        "age": 35,
+        "gender": "F"
+      },
+      "signals": {
+        "brand": true,
+        "ritual": true,
+        "play": true,
+        "playVisible": true,
+        "fair": true,
+        "week1": true,
+        "echoUsp": true,
+        "atelier": true,
+        "aso": true,
+        "clutter": false,
+        "overflow": false,
+        "featured": false,
+        "femaleRunway": false,
+        "localPack": false,
+        "canvas": false,
+        "dial": false,
+        "mastery": false,
+        "bossFx": false,
+        "artLive": true,
+        "shareable": false,
+        "quiet": false
+      },
+      "mnemora": {
+        "first_impression": 7.9,
+        "art_desire": 6.8,
+        "controls_clarity": 8.2,
+        "combat_fun": 7.4,
+        "progression_clarity": 8,
+        "fair_mon_trust": 9.25,
+        "retention_hook": 8.45,
+        "identity_usp": 8.85,
+        "session_fit": 8.35,
+        "would_recommend": 7.4,
+        "overall": 8.06
+      },
+      "competitors": {
+        "archero2": 8.08,
+        "soulknight": 7.97
+      },
+      "gap_vs_a2": -0.02,
+      "gap_vs_sk": 0.09,
+      "quotes": [
+        "Week 1 map finally tells me what to do tomorrow.",
+        "Memory/Echo line is sticky — I get why this isn't just another Archero clone.",
+        "Local price framing + fair mon = I might actually buy starter."
+      ],
+      "wishes": [
+        "Production hand-paint hero/enemy still needed",
+        "More boss phase set-pieces",
+        "ASO video + store screenshots from postcard",
+        "Animated shop turntable 3/4 poses",
+        "Keep Week1 + Echo USP — measure D1/D7 in soft markets"
+      ]
+    },
+    {
+      "persona": {
+        "id": "us_m40",
+        "label": "US M40 skillcore",
+        "country": "US",
+        "age": 40,
+        "gender": "M"
+      },
+      "signals": {
+        "brand": true,
+        "ritual": true,
+        "play": true,
+        "playVisible": true,
+        "fair": true,
+        "week1": true,
+        "echoUsp": true,
+        "atelier": true,
+        "aso": false,
+        "clutter": false,
+        "overflow": false,
+        "featured": false,
+        "femaleRunway": false,
+        "localPack": false,
+        "canvas": true,
+        "dial": true,
+        "mastery": true,
+        "bossFx": true,
+        "artLive": true,
+        "shareable": false,
+        "quiet": false
+      },
+      "mnemora": {
+        "first_impression": 7.9,
+        "art_desire": 6.55,
+        "controls_clarity": 8.4,
+        "combat_fun": 8.2,
+        "progression_clarity": 8,
+        "fair_mon_trust": 8.9,
+        "retention_hook": 8.45,
+        "identity_usp": 9,
+        "session_fit": 8.2,
+        "would_recommend": 7.1,
+        "overall": 8.07
+      },
+      "competitors": {
+        "archero2": 8.1,
+        "soulknight": 7.94
+      },
+      "gap_vs_a2": -0.03,
+      "gap_vs_sk": 0.13,
+      "quotes": [
+        "Week 1 map finally tells me what to do tomorrow.",
+        "Memory/Echo line is sticky — I get why this isn't just another Archero clone.",
+        "Quiet home option matters when I only have 10 minutes."
+      ],
+      "wishes": [
+        "Production hand-paint hero/enemy still needed",
+        "ASO video + store screenshots from postcard",
+        "Animated shop turntable 3/4 poses",
+        "Keep Week1 + Echo USP — measure D1/D7 in soft markets"
+      ]
+    },
+    {
+      "persona": {
+        "id": "de_f19",
+        "label": "DE F19 quality bar",
+        "country": "DE",
+        "age": 19,
+        "gender": "F"
+      },
+      "signals": {
+        "brand": true,
+        "ritual": true,
+        "play": true,
+        "playVisible": true,
+        "fair": true,
+        "week1": true,
+        "echoUsp": true,
+        "atelier": true,
+        "aso": false,
+        "clutter": false,
+        "overflow": false,
+        "featured": true,
+        "femaleRunway": true,
+        "localPack": true,
+        "canvas": false,
+        "dial": false,
+        "mastery": false,
+        "bossFx": false,
+        "artLive": true,
+        "shareable": false,
+        "quiet": false
+      },
+      "mnemora": {
+        "first_impression": 8.1,
+        "art_desire": 7.55,
+        "controls_clarity": 8.2,
+        "combat_fun": 7.4,
+        "progression_clarity": 7.85,
+        "fair_mon_trust": 9.3,
+        "retention_hook": 8.45,
+        "identity_usp": 8.85,
+        "session_fit": 7.85,
+        "would_recommend": 7.3,
+        "overall": 8.08
+      },
+      "competitors": {
+        "archero2": 8.08,
+        "soulknight": 7.97
+      },
+      "gap_vs_a2": 0,
+      "gap_vs_sk": 0.11,
+      "quotes": [
+        "Week 1 map finally tells me what to do tomorrow.",
+        "Memory/Echo line is sticky — I get why this isn't just another Archero clone.",
+        "Pilot pair runway feels more equal. Still want richer fashion drops."
+      ],
+      "wishes": [
+        "Production hand-paint hero/enemy still needed",
+        "More boss phase set-pieces",
+        "ASO video + store screenshots from postcard",
+        "Keep Week1 + Echo USP — measure D1/D7 in soft markets"
+      ]
+    }
+  ],
+  "errors": []
+}

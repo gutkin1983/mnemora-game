@@ -1,0 +1,142 @@
+{
+  "passed": 10,
+  "total": 10,
+  "results": [
+    {
+      "id": "T1_home",
+      "pass": true,
+      "r": {
+        "mnemora": true,
+        "play": true,
+        "soft": true,
+        "liveDash": true,
+        "overflowX": false
+      }
+    },
+    {
+      "id": "T2_hangar",
+      "pass": true,
+      "r": {
+        "fair": true,
+        "hangar": true
+      }
+    },
+    {
+      "id": "T3_shop",
+      "pass": true,
+      "r": {
+        "runway": true,
+        "skins": true
+      }
+    },
+    {
+      "id": "T4_combat",
+      "pass": true,
+      "r": {
+        "canvas": true,
+        "hud": true
+      }
+    },
+    {
+      "id": "T5_ops",
+      "pass": true,
+      "r": {
+        "dash": true,
+        "gates": true,
+        "art": true
+      }
+    },
+    {
+      "id": "T6_systems",
+      "pass": true,
+      "r": {
+        "plan": "sniper_lane",
+        "artV": "3.50.1",
+        "silence": true,
+        "drama": true
+      }
+    },
+    {
+      "id": "T7_mobile",
+      "pass": true,
+      "r": {
+        "overflowX": false
+      }
+    },
+    {
+      "id": "T8_desktop",
+      "pass": true,
+      "r": {
+        "play": true
+      }
+    },
+    {
+      "id": "T9_shop_persona",
+      "pass": true,
+      "r": {
+        "shop": true
+      }
+    },
+    {
+      "id": "T10_dashboard_model",
+      "pass": true,
+      "r": {
+        "title": "MNEMORA",
+        "score": 82
+      }
+    }
+  ],
+  "errs": [],
+  "proposals": [
+    {
+      "id": "P1",
+      "title": "Echo Resonance Chord",
+      "why": "Echo is mechanical; needs mythic audio-visual signature"
+    },
+    {
+      "id": "P2",
+      "title": "Scar Constellation Navigator",
+      "why": "Ecology dots lack story connections"
+    },
+    {
+      "id": "P3",
+      "title": "Weapon Mood Ring HUD",
+      "why": "Weapon graph invisible in combat"
+    },
+    {
+      "id": "P4",
+      "title": "Quiet Room Lottery",
+      "why": "Silence underused outside boss/elite"
+    },
+    {
+      "id": "P5",
+      "title": "Almost Reliquary Shards",
+      "why": "Museum mid-run feedback evaporates"
+    },
+    {
+      "id": "P6",
+      "title": "Style Shadow Coach",
+      "why": "R4 classifies but never teaches"
+    },
+    {
+      "id": "P7",
+      "title": "Soft Pulse Home Ring",
+      "why": "Soft chip is static ops noise"
+    },
+    {
+      "id": "P8",
+      "title": "Threat Whisper Lines",
+      "why": "Threat labels are abstract"
+    },
+    {
+      "id": "P9",
+      "title": "Death Ecology Weather",
+      "why": "Home backdrop ignores ecology dominant kind"
+    },
+    {
+      "id": "P10",
+      "title": "Ops Investor Share Card",
+      "why": "Need visual card not only MD text"
+    }
+  ]
+}

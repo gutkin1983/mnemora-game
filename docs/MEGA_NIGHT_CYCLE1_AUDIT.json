@@ -1,0 +1,156 @@
+{
+  "phase": "MEGA_NIGHT_CYCLE1_AUDIT",
+  "passed": 11,
+  "total": 11,
+  "errs": 0,
+  "errSamples": [],
+  "personaAvg": 7.58,
+  "findings": [
+    {
+      "sev": "P0",
+      "area": "combat_feel",
+      "issue": "Feedback layers compete (floaters + chips + toasts)",
+      "fix": "Juice Priority Stack: max 1 banner + 1 whisper + floaters"
+    },
+    {
+      "sev": "P0",
+      "area": "home",
+      "issue": "Home signal overload — too many systems compete",
+      "fix": "Home Signal Governor: priority stack max 3 meta cards"
+    },
+    {
+      "sev": "P0",
+      "area": "identity",
+      "issue": "Systems rich but no single 'tonight's myth' line on home",
+      "fix": "Night Myth Line: one generated sentence from style+ecology+drama peak"
+    },
+    {
+      "sev": "P0",
+      "area": "retention",
+      "issue": "No end-of-session 'see you' that uses Museum/Relics",
+      "fix": "Farewell Relic: on summary show best almost of session"
+    },
+    {
+      "sev": "P1",
+      "area": "audio",
+      "issue": "Silence beats exist but no re-entry sting",
+      "fix": "Silence Exit Sting: short rising note when silence ends"
+    },
+    {
+      "sev": "P1",
+      "area": "combat",
+      "issue": "Weapon mood not always visible",
+      "fix": "Mood ring always on first 8s of stage"
+    },
+    {
+      "sev": "P1",
+      "area": "memory",
+      "issue": "Director invisible until mid-run",
+      "fix": "Pre-run Memory Brief modal 1.2s skippable"
+    },
+    {
+      "sev": "P1",
+      "area": "mon",
+      "issue": "Fair meter hidden in hangar only",
+      "fix": "Fair Trust Badge on home next to coins"
+    },
+    {
+      "sev": "P1",
+      "area": "ops",
+      "issue": "Dashboard not linked from hangar for devs/testers",
+      "fix": "Already on home; add long-press PLAY → ops for QA"
+    },
+    {
+      "sev": "P2",
+      "area": "art",
+      "issue": "Art desire still grade-only",
+      "fix": "Silhouette Pulse: unit outline breathe 0.5Hz premium feel"
+    }
+  ],
+  "top5": [
+    {
+      "sev": "P0",
+      "area": "combat_feel",
+      "issue": "Feedback layers compete (floaters + chips + toasts)",
+      "fix": "Juice Priority Stack: max 1 banner + 1 whisper + floaters"
+    },
+    {
+      "sev": "P0",
+      "area": "home",
+      "issue": "Home signal overload — too many systems compete",
+      "fix": "Home Signal Governor: priority stack max 3 meta cards"
+    },
+    {
+      "sev": "P0",
+      "area": "identity",
+      "issue": "Systems rich but no single 'tonight's myth' line on home",
+      "fix": "Night Myth Line: one generated sentence from style+ecology+drama peak"
+    },
+    {
+      "sev": "P0",
+      "area": "retention",
+      "issue": "No end-of-session 'see you' that uses Museum/Relics",
+      "fix": "Farewell Relic: on summary show best almost of session"
+    },
+    {
+      "sev": "P1",
+      "area": "audio",
+      "issue": "Silence beats exist but no re-entry sting",
+      "fix": "Silence Exit Sting: short rising note when silence ends"
+    }
+  ],
+  "results": [
+    {
+      "id": "TECH_home",
+      "pass": true
+    },
+    {
+      "id": "TECH_combat",
+      "pass": true
+    },
+    {
+      "id": "TECH_ops",
+      "pass": true
+    },
+    {
+      "id": "USER_f16_social",
+      "pass": true,
+      "overall": 8.2
+    },
+    {
+      "id": "USER_f24_fashion",
+      "pass": true,
+      "overall": 8.3
+    },
+    {
+      "id": "USER_f28_fair",
+      "pass": true,
+      "overall": 8.24
+    },
+    {
+      "id": "USER_m17_archero",
+      "pass": true,
+      "overall": 6.8
+    },
+    {
+      "id": "USER_m22_hardcore",
+      "pass": true,
+      "overall": 6.8
+    },
+    {
+      "id": "USER_m30_commute",
+      "pass": true,
+      "overall": 6.8
+    },
+    {
+      "id": "USER_m40_parent",
+      "pass": true,
+      "overall": 7.3
+    },
+    {
+      "id": "USER_f35_return",
+      "pass": true,
+      "overall": 8.2
+    }
+  ]
+}

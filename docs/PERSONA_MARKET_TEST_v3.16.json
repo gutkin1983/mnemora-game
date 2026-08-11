@@ -1,0 +1,472 @@
+{
+  "version": "3.16.0",
+  "n": 8,
+  "avgOverall": 8.5425,
+  "byGender": {
+    "M": 8.517500000000002,
+    "F": 8.567499999999999
+  },
+  "byAge": {
+    "teen": 8.504999999999999,
+    "young": 8.504999999999999,
+    "parent": 8.546666666666667,
+    "senior": 8.68
+  },
+  "combatReach": {
+    "avgMaxStage": 6,
+    "bossReachRate": 1,
+    "deathRate": 0.5
+  },
+  "results": [
+    {
+      "persona": {
+        "id": "teen_m_16",
+        "name": "Alex",
+        "age": 16,
+        "gender": "M"
+      },
+      "home": {
+        "hasPlay": true,
+        "hasFemale": true,
+        "season": true,
+        "energy": true,
+        "fair": true,
+        "textLen": 902
+      },
+      "shopNotes": {
+        "opened": true,
+        "femaleSkin": true,
+        "weapons": true
+      },
+      "run": {
+        "maxStage": 6,
+        "deaths": 2,
+        "clears": 10,
+        "dmgTaken": 754,
+        "bossReached": true,
+        "eliteSeen": true,
+        "treasureSeen": true,
+        "almostUsed": true,
+        "scores": {
+          "clarity": 8.2,
+          "fairness": 8,
+          "fun": 10,
+          "sessionFit": 8.5,
+          "monetFeel": 7.5,
+          "cosmetic": 7.5,
+          "overall": 8.48
+        },
+        "notes": [
+          "used almost-retry",
+          "used almost-retry"
+        ],
+        "endPhase": "playing",
+        "hp": 120
+      },
+      "likes": [
+        "fast combat",
+        "skins",
+        "streaks"
+      ],
+      "friction": [],
+      "errors": [],
+      "market_affinity": [
+        "US",
+        "KR",
+        "BR"
+      ]
+    },
+    {
+      "persona": {
+        "id": "teen_f_15",
+        "name": "Sofia",
+        "age": 15,
+        "gender": "F"
+      },
+      "home": {
+        "hasPlay": true,
+        "hasFemale": true,
+        "season": true,
+        "energy": true,
+        "fair": true,
+        "textLen": 902
+      },
+      "shopNotes": {
+        "opened": true,
+        "femaleSkin": true,
+        "weapons": true
+      },
+      "run": {
+        "maxStage": 6,
+        "deaths": 1,
+        "clears": 11,
+        "dmgTaken": 874,
+        "bossReached": true,
+        "eliteSeen": true,
+        "treasureSeen": true,
+        "almostUsed": true,
+        "scores": {
+          "clarity": 8.2,
+          "fairness": 8,
+          "fun": 10,
+          "sessionFit": 8.5,
+          "monetFeel": 7.5,
+          "cosmetic": 8,
+          "overall": 8.53
+        },
+        "notes": [
+          "used almost-retry"
+        ],
+        "endPhase": "playing",
+        "hp": 120
+      },
+      "likes": [
+        "fast combat",
+        "skins",
+        "streaks",
+        "female skin option",
+        "readable UI"
+      ],
+      "friction": [],
+      "errors": [],
+      "market_affinity": [
+        "US",
+        "BR",
+        "MX"
+      ]
+    },
+    {
+      "persona": {
+        "id": "young_f_24",
+        "name": "Maya",
+        "age": 24,
+        "gender": "F"
+      },
+      "home": {
+        "hasPlay": true,
+        "hasFemale": true,
+        "season": true,
+        "energy": true,
+        "fair": true,
+        "textLen": 902
+      },
+      "shopNotes": {
+        "opened": true,
+        "femaleSkin": true,
+        "weapons": true
+      },
+      "run": {
+        "maxStage": 6,
+        "deaths": 0,
+        "clears": 6,
+        "dmgTaken": 279,
+        "bossReached": true,
+        "eliteSeen": true,
+        "treasureSeen": true,
+        "almostUsed": false,
+        "scores": {
+          "clarity": 8.2,
+          "fairness": 8,
+          "fun": 10,
+          "sessionFit": 8.5,
+          "monetFeel": 7.5,
+          "cosmetic": 8,
+          "overall": 8.53
+        },
+        "notes": [],
+        "endPhase": "playing",
+        "hp": 68
+      },
+      "likes": [
+        "female skin option",
+        "readable UI"
+      ],
+      "friction": [],
+      "errors": [],
+      "market_affinity": [
+        "US",
+        "UK",
+        "DE"
+      ]
+    },
+    {
+      "persona": {
+        "id": "young_m_27",
+        "name": "Ryan",
+        "age": 27,
+        "gender": "M"
+      },
+      "home": {
+        "hasPlay": true,
+        "hasFemale": true,
+        "season": true,
+        "energy": true,
+        "fair": true,
+        "textLen": 902
+      },
+      "shopNotes": {
+        "opened": true,
+        "femaleSkin": true,
+        "weapons": true
+      },
+      "run": {
+        "maxStage": 6,
+        "deaths": 0,
+        "clears": 6,
+        "dmgTaken": 459,
+        "bossReached": true,
+        "eliteSeen": true,
+        "treasureSeen": true,
+        "almostUsed": false,
+        "scores": {
+          "clarity": 8.2,
+          "fairness": 8,
+          "fun": 10,
+          "sessionFit": 8.5,
+          "monetFeel": 7.5,
+          "cosmetic": 7.5,
+          "overall": 8.48
+        },
+        "notes": [],
+        "endPhase": "playing",
+        "hp": 39
+      },
+      "likes": [],
+      "friction": [],
+      "errors": [],
+      "market_affinity": [
+        "US",
+        "JP",
+        "KR"
+      ]
+    },
+    {
+      "persona": {
+        "id": "parent_m_38",
+        "name": "Ken",
+        "age": 38,
+        "gender": "M"
+      },
+      "home": {
+        "hasPlay": true,
+        "hasFemale": true,
+        "season": true,
+        "energy": true,
+        "fair": true,
+        "textLen": 901
+      },
+      "shopNotes": {
+        "opened": false,
+        "femaleSkin": false,
+        "weapons": false
+      },
+      "run": {
+        "maxStage": 6,
+        "deaths": 1,
+        "clears": 5,
+        "dmgTaken": 242,
+        "bossReached": true,
+        "eliteSeen": true,
+        "treasureSeen": true,
+        "almostUsed": true,
+        "scores": {
+          "clarity": 8.2,
+          "fairness": 8,
+          "fun": 10,
+          "sessionFit": 8.5,
+          "monetFeel": 8.5,
+          "cosmetic": 7.5,
+          "overall": 8.63
+        },
+        "notes": [
+          "used almost-retry"
+        ],
+        "endPhase": "playing",
+        "hp": 66
+      },
+      "likes": [
+        "no energy wall",
+        "short runs",
+        "clear goals"
+      ],
+      "friction": [],
+      "errors": [],
+      "market_affinity": [
+        "US",
+        "DE",
+        "UK"
+      ]
+    },
+    {
+      "persona": {
+        "id": "parent_f_36",
+        "name": "Priya",
+        "age": 36,
+        "gender": "F"
+      },
+      "home": {
+        "hasPlay": true,
+        "hasFemale": true,
+        "season": true,
+        "energy": true,
+        "fair": true,
+        "textLen": 902
+      },
+      "shopNotes": {
+        "opened": true,
+        "femaleSkin": true,
+        "weapons": true
+      },
+      "run": {
+        "maxStage": 6,
+        "deaths": 0,
+        "clears": 6,
+        "dmgTaken": 338,
+        "bossReached": true,
+        "eliteSeen": true,
+        "treasureSeen": true,
+        "almostUsed": false,
+        "scores": {
+          "clarity": 8.2,
+          "fairness": 8,
+          "fun": 10,
+          "sessionFit": 8.5,
+          "monetFeel": 7.5,
+          "cosmetic": 8,
+          "overall": 8.53
+        },
+        "notes": [],
+        "endPhase": "playing",
+        "hp": 20
+      },
+      "likes": [
+        "female skin option",
+        "readable UI",
+        "no energy wall",
+        "short runs",
+        "clear goals"
+      ],
+      "friction": [],
+      "errors": [],
+      "market_affinity": [
+        "IN",
+        "UK",
+        "US"
+      ]
+    },
+    {
+      "persona": {
+        "id": "whale_m_32",
+        "name": "Marcus",
+        "age": 32,
+        "gender": "M"
+      },
+      "home": {
+        "hasPlay": true,
+        "hasFemale": true,
+        "season": true,
+        "energy": true,
+        "fair": true,
+        "textLen": 902
+      },
+      "shopNotes": {
+        "opened": true,
+        "femaleSkin": true,
+        "weapons": true
+      },
+      "run": {
+        "maxStage": 6,
+        "deaths": 0,
+        "clears": 6,
+        "dmgTaken": 481,
+        "bossReached": true,
+        "eliteSeen": true,
+        "treasureSeen": true,
+        "almostUsed": false,
+        "scores": {
+          "clarity": 8.2,
+          "fairness": 8,
+          "fun": 10,
+          "sessionFit": 8.5,
+          "monetFeel": 7.5,
+          "cosmetic": 7.5,
+          "overall": 8.48
+        },
+        "notes": [],
+        "endPhase": "playing",
+        "hp": 16
+      },
+      "likes": [
+        "shop weapons",
+        "bp",
+        "skins"
+      ],
+      "friction": [
+        "needs live IAP proof for conversion"
+      ],
+      "errors": [],
+      "market_affinity": [
+        "US",
+        "JP",
+        "KR",
+        "SA"
+      ]
+    },
+    {
+      "persona": {
+        "id": "senior_f_58",
+        "name": "Helen",
+        "age": 58,
+        "gender": "F"
+      },
+      "home": {
+        "hasPlay": true,
+        "hasFemale": true,
+        "season": true,
+        "energy": true,
+        "fair": true,
+        "textLen": 901
+      },
+      "shopNotes": {
+        "opened": false,
+        "femaleSkin": false,
+        "weapons": false
+      },
+      "run": {
+        "maxStage": 6,
+        "deaths": 0,
+        "clears": 6,
+        "dmgTaken": 200,
+        "bossReached": true,
+        "eliteSeen": true,
+        "treasureSeen": true,
+        "almostUsed": false,
+        "scores": {
+          "clarity": 8.2,
+          "fairness": 8,
+          "fun": 10,
+          "sessionFit": 8.5,
+          "monetFeel": 8.5,
+          "cosmetic": 8,
+          "overall": 8.68
+        },
+        "notes": [],
+        "endPhase": "playing",
+        "hp": 56
+      },
+      "likes": [
+        "female skin option",
+        "readable UI",
+        "large targets if readable"
+      ],
+      "friction": [
+        "visual density / small text risk on tablet"
+      ],
+      "errors": [],
+      "market_affinity": [
+        "US",
+        "UK"
+      ]
+    }
+  ]
+}

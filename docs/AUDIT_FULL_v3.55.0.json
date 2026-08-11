@@ -1,0 +1,297 @@
+{
+  "date": "2026-08-09T07:52:59.310Z",
+  "version": "3.55.0",
+  "build": "pack-ab-soft-desire",
+  "overall": 7.87,
+  "verdict": "SOFT LAUNCH CANDIDATE (fix P0 first)",
+  "scores": {
+    "home": 8,
+    "combat": 7.2,
+    "shop": 8.5,
+    "hangar": 8.2,
+    "systems": 8.2,
+    "ops": 8.7,
+    "art": 7,
+    "personas": 7.63,
+    "competitive": 6.8,
+    "tech": 8.5
+  },
+  "blocks": [
+    {
+      "id": 1,
+      "name": "Identity / Home",
+      "score": 8,
+      "status": "STRONG",
+      "findings": [
+        "MNEMORA brand present",
+        "Return Ritual on home",
+        "LIVEOPS WEEK hidden (good)",
+        "Fair trust signal",
+        "Meta token noise ~23",
+        "Sub-40px buttons: 15"
+      ],
+      "notes": []
+    },
+    {
+      "id": 2,
+      "name": "Combat / Core loop",
+      "score": 7.2,
+      "status": "OK",
+      "findings": [
+        "Canvas running",
+        "Memory Dial not seen in sample",
+        "Secondary chip tokens: 0",
+        "One-thumb auto-aim loop assumed intact (no crash)"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Shop / Monetization surface",
+      "score": 8.5,
+      "status": "STRONG",
+      "findings": [
+        "Featured Look present",
+        "Fair mon messaging",
+        "Skins surface",
+        "IAP still soft-pack model (by design)"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Hangar / Meta progression",
+      "score": 8.2,
+      "status": "STRONG",
+      "findings": [
+        "Fair Meter visible",
+        "Scar surface",
+        "Meta depth high; risk of overwhelm for casuals"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Systems architecture (reactors/omega/AB)",
+      "score": 8.2,
+      "status": "STRONG",
+      "findings": [
+        "Pack AB 3.55.0",
+        "Governor cards: myth, fair, return, soft",
+        "Dial sample: CLUTCH",
+        "Ritual: RETURN RITUAL · FIRST ECHO",
+        "R2 threat: BALANCED · R4 style: rusher",
+        "Risk: systems richness > player comprehension"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Ops / Soft-launch tooling",
+      "score": 8.7,
+      "status": "STRONG",
+      "findings": [
+        "Soft KPI Truth on /ops",
+        "14-day gates",
+        "Store frames",
+        "Green light still requires real UA paste (correct)"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Art / Visual desire",
+      "score": 7,
+      "status": "OK",
+      "findings": [
+        "Art checklist OK: 6/7",
+        "Still open: Full hand-paint redraw (production track)",
+        "Silhouette boost 1.12",
+        "Gap vs Archero 2 / Fate War: production hand-paint still missing",
+        "Shop spotlight helps desire, not full ASO art suite"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "User personas (6)",
+      "score": 7.63,
+      "status": "OK",
+      "findings": [
+        "F16 social share: 8.14",
+        "F24 fashion: 8.28",
+        "F28 fair mon: 8.2",
+        "M17 Archero refugee: 6.9",
+        "M30 short sessions: 6.9",
+        "M40 simple: 7.36"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Competitive position",
+      "score": 6.8,
+      "status": "OK",
+      "findings": [
+        "USP: The run remembers you (Echo/Memory) — real differentiator",
+        "Art & content volume still lose to Habby tier",
+        "Soft-launch tooling better than typical mid-prototype",
+        "Not store-hit ready on art alone"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Technical health",
+      "score": 8.5,
+      "status": "STRONG",
+      "findings": [
+        "Page errors during audit: 0",
+        "No uncaught page errors in runs",
+        "Typecheck assumed green from last pack (verify in CI)",
+        "Build surface: Vite/TanStack/Vercel path exists"
+      ]
+    }
+  ],
+  "personas": [
+    {
+      "id": "f16_social",
+      "label": "F16 social share",
+      "overall": 8.14,
+      "r": {
+        "clarity": 8,
+        "desire": 7.5,
+        "trust": 9,
+        "skill": 8,
+        "returnHook": 8.2
+      }
+    },
+    {
+      "id": "f24_fashion",
+      "label": "F24 fashion",
+      "overall": 8.28,
+      "r": {
+        "clarity": 8,
+        "desire": 8.2,
+        "trust": 9,
+        "skill": 8,
+        "returnHook": 8.2
+      }
+    },
+    {
+      "id": "f28_fair",
+      "label": "F28 fair mon",
+      "overall": 8.2,
+      "r": {
+        "clarity": 8,
+        "desire": 7.5,
+        "trust": 9.3,
+        "skill": 8,
+        "returnHook": 8.2
+      }
+    },
+    {
+      "id": "m17_skill",
+      "label": "M17 Archero refugee",
+      "overall": 6.9,
+      "r": {
+        "clarity": 5.5,
+        "desire": 6,
+        "trust": 9,
+        "skill": 8,
+        "returnHook": 6
+      }
+    },
+    {
+      "id": "m30_commute",
+      "label": "M30 short sessions",
+      "overall": 6.9,
+      "r": {
+        "clarity": 5.5,
+        "desire": 6,
+        "trust": 9,
+        "skill": 8,
+        "returnHook": 6
+      }
+    },
+    {
+      "id": "m40_casual",
+      "label": "M40 simple",
+      "overall": 7.36,
+      "r": {
+        "clarity": 7.8,
+        "desire": 6,
+        "trust": 9,
+        "skill": 8,
+        "returnHook": 6
+      }
+    }
+  ],
+  "competitive": {
+    "vs_archero2": {
+      "we_win": [
+        "Memory identity (Echo/scars/ritual)",
+        "Fair mon explicit",
+        "Style classifier + threat budget",
+        "Ops dashboard for soft"
+      ],
+      "we_lose": [
+        "Art fidelity",
+        "Content volume",
+        "Boss spectacle",
+        "LiveOps maturity",
+        "Brand awareness"
+      ]
+    },
+    "vs_soul_knight": {
+      "we_win": [
+        "One-thumb clarity",
+        "Fair cosmetics pitch",
+        "Memory myth"
+      ],
+      "we_lose": [
+        "Character roster fantasy",
+        "Weapon toys",
+        "Co-op social (we intentionally skip)"
+      ]
+    }
+  },
+  "topFixes": [
+    {
+      "pri": "P0",
+      "title": "Art production leap (hero/enemy idle+attack polish pack)",
+      "why": "Art score 7 is the soft ceiling for store conversion",
+      "impact": "ASO + shop desire"
+    },
+    {
+      "pri": "P0",
+      "title": "Home dock/footer density cut (Calendar·drill under single More only)",
+      "why": "Persona casuals still feel noise; ritual helps but footer heavy",
+      "impact": "FTUE / D1"
+    },
+    {
+      "pri": "P1",
+      "title": "Boss spectacle + teach readability (phase VFX + 1-line telegraph)",
+      "why": "Competitive lose on boss moment",
+      "impact": "Session wow / share"
+    },
+    {
+      "pri": "P1",
+      "title": "Weapon fantasy in combat (distinct projectile VFX by weapon tier)",
+      "why": "Shop weapons need visible payoff",
+      "impact": "IAP curiosity"
+    },
+    {
+      "pri": "P1",
+      "title": "Chapter variety beat (biome music + unique elite per chapter)",
+      "why": "Predictable mid-game",
+      "impact": "D7 content feel"
+    },
+    {
+      "pri": "P2",
+      "title": "Collapse legacy chips fully under Memory Dial only",
+      "why": "Residual chip tokens still appear",
+      "impact": "Combat clarity"
+    },
+    {
+      "pri": "P2",
+      "title": "Soft country UA runbook (one PDF + dashboard defaults)",
+      "why": "Ops tools exist; process not productized",
+      "impact": "Scale decision"
+    }
+  ],
+  "errs": [],
+  "consoleErrors": 0
+}

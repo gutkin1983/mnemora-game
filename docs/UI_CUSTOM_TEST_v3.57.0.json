@@ -1,0 +1,25 @@
+{
+  "passed": 1,
+  "results": [
+    {
+      "id": "T1_ui_atelier",
+      "pass": true,
+      "hasBtn": true,
+      "panel": {
+        "title": true,
+        "theme": true,
+        "density": true,
+        "a11y": true,
+        "scale": true
+      },
+      "themed": "soft_rose",
+      "motion": "reduce",
+      "api": {
+        "v": "3.57.0",
+        "themes": 5,
+        "accents": 6
+      }
+    }
+  ],
+  "errs": []
+}

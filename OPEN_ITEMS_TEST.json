@@ -1,0 +1,10 @@
+{
+  "errs": [],
+  "mon": true,
+  "deathPhase": "revive",
+  "killer": "QA HARNESS",
+  "lastStand": true,
+  "tip": "Clutch: Last Stand once · then Free / Ad / Gem revive",
+  "dashDuringPlay": true,
+  "ok": true
+}

@@ -1,0 +1,310 @@
+{
+  "honest": {
+    "version": "3.49.0",
+    "labAvg": 8.3,
+    "market": {
+      "a2": 8.17,
+      "sk": 8.04,
+      "us": 8.18
+    },
+    "achieved": [
+      "R2 Adaptive Threat Budget (EMA + clamps + samples on clear/death)",
+      "R3 Art Desire grade + light boost (presentation, not full redraw)",
+      "R1 Memory Director (scar/killer/nemesis → kind bias + HUD)",
+      "Loop intact: one-thumb auto-aim, rooms, fair cosmetics"
+    ],
+    "notAchieved": [
+      "Art desire still ~7.7 vs Archero2 ~9.2 — needs real sprite/tile production pack",
+      "No live ARPDAU / D1-D7 — lab personas only",
+      "Director biases kinds, not full layout graph yet",
+      "Threat budget not A/B validated on real users"
+    ]
+  },
+  "results": [
+    {
+      "persona": {
+        "id": "m25_core",
+        "name": "Male 25 core",
+        "gender": "male",
+        "want": "challenge"
+      },
+      "home": {
+        "mnemora": true,
+        "ribbon": false,
+        "play": true,
+        "liveops": true
+      },
+      "hangar": {
+        "fair": true,
+        "scars": true
+      },
+      "shop": {
+        "runway": true,
+        "skins": true
+      },
+      "combat": {
+        "canvas": true,
+        "threat": false,
+        "memory": false,
+        "echo": false
+      },
+      "api": {
+        "version": "3.49.0",
+        "steam": {
+          "form": 2.2,
+          "hp": 1.1465280000000002,
+          "label": "RISING THREAT"
+        },
+        "struggle": {
+          "form": -3.3,
+          "hp": 0.9802080000000001,
+          "label": "SUPPORT LANE"
+        },
+        "planScar": "sniper_lane",
+        "planFtue": "balanced",
+        "art": "premium",
+        "clampsOk": true
+      },
+      "scores": {
+        "onboarding": 8.2,
+        "meta": 8.4,
+        "combatFeel": 8.1,
+        "challenge": 8.3,
+        "memory": 8.5,
+        "monTrust": 8.9,
+        "social": 8,
+        "art": 7.6,
+        "overall": 8.3
+      },
+      "errs": []
+    },
+    {
+      "persona": {
+        "id": "f28_style",
+        "name": "Female 28 style",
+        "gender": "female",
+        "want": "looks"
+      },
+      "home": {
+        "mnemora": true,
+        "ribbon": false,
+        "play": true,
+        "liveops": true
+      },
+      "hangar": {
+        "fair": true,
+        "scars": true
+      },
+      "shop": {
+        "runway": true,
+        "skins": true
+      },
+      "combat": {
+        "canvas": true,
+        "threat": false,
+        "memory": false,
+        "echo": false
+      },
+      "api": {
+        "version": "3.49.0",
+        "steam": {
+          "form": 2.2,
+          "hp": 1.1465280000000002,
+          "label": "RISING THREAT"
+        },
+        "struggle": {
+          "form": -3.3,
+          "hp": 0.9802080000000001,
+          "label": "SUPPORT LANE"
+        },
+        "planScar": "sniper_lane",
+        "planFtue": "balanced",
+        "art": "premium",
+        "clampsOk": true
+      },
+      "scores": {
+        "onboarding": 8.2,
+        "meta": 8.4,
+        "combatFeel": 8.1,
+        "challenge": 8.3,
+        "memory": 8.5,
+        "monTrust": 8.9,
+        "social": 8,
+        "art": 7.6,
+        "overall": 8.3
+      },
+      "errs": []
+    },
+    {
+      "persona": {
+        "id": "m40_casual",
+        "name": "Male 40 casual",
+        "gender": "male",
+        "want": "easy"
+      },
+      "home": {
+        "mnemora": true,
+        "ribbon": false,
+        "play": true,
+        "liveops": true
+      },
+      "hangar": {
+        "fair": true,
+        "scars": true
+      },
+      "shop": {
+        "runway": true,
+        "skins": true
+      },
+      "combat": {
+        "canvas": true,
+        "threat": false,
+        "memory": false,
+        "echo": false
+      },
+      "api": {
+        "version": "3.49.0",
+        "steam": {
+          "form": 2.2,
+          "hp": 1.1465280000000002,
+          "label": "RISING THREAT"
+        },
+        "struggle": {
+          "form": -3.3,
+          "hp": 0.9802080000000001,
+          "label": "SUPPORT LANE"
+        },
+        "planScar": "sniper_lane",
+        "planFtue": "balanced",
+        "art": "premium",
+        "clampsOk": true
+      },
+      "scores": {
+        "onboarding": 8.2,
+        "meta": 8.4,
+        "combatFeel": 8.1,
+        "challenge": 8.3,
+        "memory": 8.5,
+        "monTrust": 8.9,
+        "social": 8,
+        "art": 7.6,
+        "overall": 8.3
+      },
+      "errs": []
+    },
+    {
+      "persona": {
+        "id": "f16_social",
+        "name": "Female 16 social",
+        "gender": "female",
+        "want": "share"
+      },
+      "home": {
+        "mnemora": true,
+        "ribbon": false,
+        "play": true,
+        "liveops": true
+      },
+      "hangar": {
+        "fair": true,
+        "scars": true
+      },
+      "shop": {
+        "runway": true,
+        "skins": true
+      },
+      "combat": {
+        "canvas": true,
+        "threat": false,
+        "memory": false,
+        "echo": false
+      },
+      "api": {
+        "version": "3.49.0",
+        "steam": {
+          "form": 2.2,
+          "hp": 1.1465280000000002,
+          "label": "RISING THREAT"
+        },
+        "struggle": {
+          "form": -3.3,
+          "hp": 0.9802080000000001,
+          "label": "SUPPORT LANE"
+        },
+        "planScar": "sniper_lane",
+        "planFtue": "balanced",
+        "art": "premium",
+        "clampsOk": true
+      },
+      "scores": {
+        "onboarding": 8.2,
+        "meta": 8.4,
+        "combatFeel": 8.1,
+        "challenge": 8.3,
+        "memory": 8.5,
+        "monTrust": 8.9,
+        "social": 8,
+        "art": 7.6,
+        "overall": 8.3
+      },
+      "errs": []
+    },
+    {
+      "persona": {
+        "id": "m55_return",
+        "name": "Male 55 return",
+        "gender": "male",
+        "want": "return"
+      },
+      "home": {
+        "mnemora": true,
+        "ribbon": false,
+        "play": true,
+        "liveops": true
+      },
+      "hangar": {
+        "fair": true,
+        "scars": true
+      },
+      "shop": {
+        "runway": true,
+        "skins": true
+      },
+      "combat": {
+        "canvas": true,
+        "threat": false,
+        "memory": false,
+        "echo": false
+      },
+      "api": {
+        "version": "3.49.0",
+        "steam": {
+          "form": 2.2,
+          "hp": 1.1465280000000002,
+          "label": "RISING THREAT"
+        },
+        "struggle": {
+          "form": -3.3,
+          "hp": 0.9802080000000001,
+          "label": "SUPPORT LANE"
+        },
+        "planScar": "sniper_lane",
+        "planFtue": "balanced",
+        "art": "premium",
+        "clampsOk": true
+      },
+      "scores": {
+        "onboarding": 8.2,
+        "meta": 8.4,
+        "combatFeel": 8.1,
+        "challenge": 8.3,
+        "memory": 8.5,
+        "monTrust": 8.9,
+        "social": 8,
+        "art": 7.6,
+        "overall": 8.3
+      },
+      "errs": []
+    }
+  ]
+}

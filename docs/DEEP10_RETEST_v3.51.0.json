@@ -1,0 +1,56 @@
+{
+  "passed": 5,
+  "results": [
+    {
+      "id": "R1_home_deep",
+      "pass": true,
+      "r": {
+        "soft": true,
+        "relics": true,
+        "constellation": true,
+        "dash": true
+      }
+    },
+    {
+      "id": "R2_api",
+      "pass": true,
+      "r": {
+        "v": "3.51.0",
+        "chord": true,
+        "edges": true,
+        "weather": true,
+        "ring": true,
+        "whisper": true,
+        "quiet": true,
+        "card": true,
+        "coach": true
+      }
+    },
+    {
+      "id": "R3_combat",
+      "pass": true,
+      "r": {
+        "canvas": true,
+        "mood": true,
+        "coachOrThreat": true
+      }
+    },
+    {
+      "id": "R4_ops_card",
+      "pass": true,
+      "r": {
+        "card": true,
+        "shareBtn": true
+      }
+    },
+    {
+      "id": "R5_meta",
+      "pass": true,
+      "r": {
+        "hangar": true,
+        "shop": true
+      }
+    }
+  ],
+  "errs": []
+}

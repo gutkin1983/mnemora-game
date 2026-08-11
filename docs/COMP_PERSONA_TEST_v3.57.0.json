@@ -1,0 +1,1053 @@
+{
+  "date": "2026-08-09T08:12:19.309Z",
+  "version": "3.57.0",
+  "method": "Live MNEMORA playthrough signals + research-based competitor priors (A2/SK/FateWar not instrumented in-sandbox)",
+  "n_personas": 12,
+  "overall": {
+    "mnemora": 7.82,
+    "archero2": 8.09,
+    "soulknight": 7.96,
+    "gap_a2": -0.27,
+    "gap_sk": -0.14
+  },
+  "dimensions": {
+    "first_impression": 7.85,
+    "art_desire": 6.48,
+    "controls_clarity": 8.33,
+    "combat_fun": 7.6,
+    "progression_clarity": 7,
+    "fair_mon_trust": 9.25,
+    "retention_hook": 8.28,
+    "identity_usp": 8.45,
+    "session_fit": 7.84,
+    "would_recommend": 7.17
+  },
+  "by_country": {
+    "PH": 7.9,
+    "ID": 7.82,
+    "BR": 7.84,
+    "TR": 7.79,
+    "MX": 7.83,
+    "US": 7.73,
+    "DE": 7.77
+  },
+  "by_gender": {
+    "F": 7.84,
+    "M": 7.81
+  },
+  "by_age": {
+    "teen_13_18": 7.9,
+    "young_19_28": 7.8,
+    "adult_29_plus": 7.79
+  },
+  "top_wishes": [
+    [
+      "Higher-fidelity hero/enemy animation pack",
+      12
+    ],
+    [
+      "Simpler first-week goals map",
+      10
+    ],
+    [
+      "Lean harder into Memory/Echo USP (don't copy Archero loop 1:1)",
+      8
+    ],
+    [
+      "Boss spectacle + telegraph juice",
+      7
+    ],
+    [
+      "Stronger female pilot presentation parity + runway drops",
+      6
+    ],
+    [
+      "Local-price starter pack clarity",
+      6
+    ],
+    [
+      "Even quieter home: one CTA path",
+      4
+    ],
+    [
+      "Shareable death/postcard that looks Instagram-ready",
+      3
+    ]
+  ],
+  "recommendations": [
+    {
+      "pri": "P0",
+      "title": "Art desire leap (hero/enemy + shop fashion drops)",
+      "votes": 12,
+      "why": "Biggest gap vs A2/Fate War across all personas"
+    },
+    {
+      "pri": "P0",
+      "title": "Boss spectacle pack",
+      "why": "Male 16-25 + content hunters cite weak boss moment vs Archero"
+    },
+    {
+      "pri": "P1",
+      "title": "Female runway parity + Soft Rose default option in FTUE",
+      "why": "F personas respond to UI Atelier + featured look"
+    },
+    {
+      "pri": "P1",
+      "title": "Home further quiet for 30+ / moms",
+      "why": "Adult band still cites clutter risk"
+    },
+    {
+      "pri": "P1",
+      "title": "Shareable postcard/death card ASO-ready",
+      "why": "Teens + PH/ID social discovery"
+    },
+    {
+      "pri": "P2",
+      "title": "Local soft packs messaging soft markets",
+      "why": "PH/ID/BR value sensitivity"
+    },
+    {
+      "pri": "P2",
+      "title": "Weapon fantasy VFX already started — push mastery feedback",
+      "why": "SK refugees want toy feel without co-op"
+    }
+  ],
+  "markets": {
+    "soft_launch_priority": [
+      "PH",
+      "ID",
+      "BR",
+      "TR",
+      "MX"
+    ],
+    "why": "Highest fair-mon trust delta vs A2 + session fit; lower CPI historical for hybridcasual",
+    "avoid_scale_first": [
+      "US",
+      "DE"
+    ],
+    "why_avoid": "Art/quality bar vs incumbents hurts would_recommend until art leap"
+  },
+  "personas": [
+    {
+      "persona": {
+        "id": "ph_f16",
+        "label": "PH F16 social gamer",
+        "country": "PH",
+        "age": 16,
+        "gender": "F"
+      },
+      "signals": {
+        "brand": true,
+        "ritual": true,
+        "play": true,
+        "fair": true,
+        "featured": true,
+        "atelier": true,
+        "clutter": false,
+        "overflow": false,
+        "canvas": false,
+        "dial": false,
+        "femaleSkin": true,
+        "shareable": true
+      },
+      "mnemora": {
+        "first_impression": 8,
+        "art_desire": 7.15,
+        "controls_clarity": 8.2,
+        "combat_fun": 7.4,
+        "progression_clarity": 7,
+        "fair_mon_trust": 9.4,
+        "retention_hook": 8.5,
+        "identity_usp": 8.4,
+        "session_fit": 7.8,
+        "would_recommend": 7.5,
+        "overall": 7.93
+      },
+      "competitors": {
+        "archero2": 8.1,
+        "soulknight": 8,
+        "fatewar": 7.78
+      },
+      "gap_vs_a2": -0.17,
+      "gap_vs_sk": -0.07,
+      "quotes": [
+        "Shop looks cleaner than before, but I still want skins that feel like a real fashion drop — not icons.",
+        "I trust the fair cosmetics message more than Archero's shop. That's a reason to stay.",
+        "Soft currency packs and clear rewards matter more than premium battle pass FOMO."
+      ],
+      "wishes": [
+        "Higher-fidelity hero/enemy animation pack",
+        "Boss spectacle + telegraph juice",
+        "Stronger female pilot presentation parity + runway drops",
+        "Shareable death/postcard that looks Instagram-ready",
+        "Local-price starter pack clarity"
+      ],
+      "win_dims": [
+        "controls_clarity",
+        "fair_mon_trust",
+        "identity_usp"
+      ],
+      "lose_dims": [
+        "art_desire",
+        "combat_fun",
+        "progression_clarity",
+        "would_recommend"
+      ]
+    },
+    {
+      "persona": {
+        "id": "ph_m18",
+        "label": "PH M18 Archero fan",
+        "country": "PH",
+        "age": 18,
+        "gender": "M"
+      },
+      "signals": {
+        "brand": true,
+        "ritual": true,
+        "play": true,
+        "fair": true,
+        "featured": false,
+        "atelier": true,
+        "clutter": false,
+        "overflow": false,
+        "canvas": true,
+        "dial": true,
+        "femaleSkin": true,
+        "shareable": true
+      },
+      "mnemora": {
+        "first_impression": 7.7,
+        "art_desire": 6.05,
+        "controls_clarity": 8.4,
+        "combat_fun": 8,
+        "progression_clarity": 7,
+        "fair_mon_trust": 9.2,
+        "retention_hook": 8.5,
+        "identity_usp": 8.6,
+        "session_fit": 7.8,
+        "would_recommend": 7.5,
+        "overall": 7.88
+      },
+      "competitors": {
+        "archero2": 8.12,
+        "soulknight": 7.97,
+        "fatewar": 7.76
+      },
+      "gap_vs_a2": -0.24,
+      "gap_vs_sk": -0.09,
+      "quotes": [
+        "Combat is fine but bosses don't hit like Archero. Need more spectacle.",
+        "I trust the fair cosmetics message more than Archero's shop. That's a reason to stay.",
+        "Soft currency packs and clear rewards matter more than premium battle pass FOMO."
+      ],
+      "wishes": [
+        "Higher-fidelity hero/enemy animation pack",
+        "Shareable death/postcard that looks Instagram-ready",
+        "Local-price starter pack clarity",
+        "Simpler first-week goals map",
+        "Lean harder into Memory/Echo USP (don't copy Archero loop 1:1)"
+      ],
+      "win_dims": [
+        "controls_clarity",
+        "fair_mon_trust",
+        "identity_usp"
+      ],
+      "lose_dims": [
+        "first_impression",
+        "art_desire",
+        "progression_clarity",
+        "would_recommend"
+      ]
+    },
+    {
+      "persona": {
+        "id": "id_f22",
+        "label": "ID F22 fashion casual",
+        "country": "ID",
+        "age": 22,
+        "gender": "F"
+      },
+      "signals": {
+        "brand": true,
+        "ritual": true,
+        "play": true,
+        "fair": true,
+        "featured": true,
+        "atelier": true,
+        "clutter": false,
+        "overflow": false,
+        "canvas": false,
+        "dial": false,
+        "femaleSkin": true,
+        "shareable": true
+      },
+      "mnemora": {
+        "first_impression": 8,
+        "art_desire": 7.15,
+        "controls_clarity": 8.2,
+        "combat_fun": 7.4,
+        "progression_clarity": 7,
+        "fair_mon_trust": 9.4,
+        "retention_hook": 8.2,
+        "identity_usp": 8.4,
+        "session_fit": 7.8,
+        "would_recommend": 7.1,
+        "overall": 7.86
+      },
+      "competitors": {
+        "archero2": 8.08,
+        "soulknight": 7.97,
+        "fatewar": 7.78
+      },
+      "gap_vs_a2": -0.22,
+      "gap_vs_sk": -0.11,
+      "quotes": [
+        "Shop looks cleaner than before, but I still want skins that feel like a real fashion drop — not icons.",
+        "I trust the fair cosmetics message more than Archero's shop. That's a reason to stay.",
+        "Soft currency packs and clear rewards matter more than premium battle pass FOMO."
+      ],
+      "wishes": [
+        "Higher-fidelity hero/enemy animation pack",
+        "Boss spectacle + telegraph juice",
+        "Stronger female pilot presentation parity + runway drops",
+        "Local-price starter pack clarity",
+        "Simpler first-week goals map"
+      ],
+      "win_dims": [
+        "controls_clarity",
+        "fair_mon_trust",
+        "identity_usp"
+      ],
+      "lose_dims": [
+        "art_desire",
+        "combat_fun",
+        "progression_clarity",
+        "would_recommend"
+      ]
+    },
+    {
+      "persona": {
+        "id": "id_m25",
+        "label": "ID M25 commute 10m",
+        "country": "ID",
+        "age": 25,
+        "gender": "M"
+      },
+      "signals": {
+        "brand": true,
+        "ritual": true,
+        "play": true,
+        "fair": true,
+        "featured": false,
+        "atelier": true,
+        "clutter": false,
+        "overflow": false,
+        "canvas": true,
+        "dial": true,
+        "femaleSkin": true,
+        "shareable": true
+      },
+      "mnemora": {
+        "first_impression": 7.7,
+        "art_desire": 6.25,
+        "controls_clarity": 8.4,
+        "combat_fun": 7.7,
+        "progression_clarity": 7,
+        "fair_mon_trust": 9.2,
+        "retention_hook": 8.2,
+        "identity_usp": 8.4,
+        "session_fit": 7.8,
+        "would_recommend": 7.1,
+        "overall": 7.78
+      },
+      "competitors": {
+        "archero2": 8.1,
+        "soulknight": 7.94,
+        "fatewar": 7.76
+      },
+      "gap_vs_a2": -0.32,
+      "gap_vs_sk": -0.16,
+      "quotes": [
+        "I trust the fair cosmetics message more than Archero's shop. That's a reason to stay.",
+        "Soft currency packs and clear rewards matter more than premium battle pass FOMO."
+      ],
+      "wishes": [
+        "Higher-fidelity hero/enemy animation pack",
+        "Local-price starter pack clarity",
+        "Simpler first-week goals map",
+        "Lean harder into Memory/Echo USP (don't copy Archero loop 1:1)"
+      ],
+      "win_dims": [
+        "controls_clarity",
+        "fair_mon_trust",
+        "identity_usp"
+      ],
+      "lose_dims": [
+        "first_impression",
+        "art_desire",
+        "progression_clarity",
+        "would_recommend"
+      ]
+    },
+    {
+      "persona": {
+        "id": "br_f28",
+        "label": "BR F28 fair mon skeptic",
+        "country": "BR",
+        "age": 28,
+        "gender": "F"
+      },
+      "signals": {
+        "brand": true,
+        "ritual": true,
+        "play": true,
+        "fair": true,
+        "featured": false,
+        "atelier": true,
+        "clutter": false,
+        "overflow": false,
+        "canvas": false,
+        "dial": false,
+        "femaleSkin": true,
+        "shareable": true
+      },
+      "mnemora": {
+        "first_impression": 8,
+        "art_desire": 6.65,
+        "controls_clarity": 8.2,
+        "combat_fun": 7.4,
+        "progression_clarity": 7,
+        "fair_mon_trust": 9.4,
+        "retention_hook": 8.2,
+        "identity_usp": 8.4,
+        "session_fit": 7.8,
+        "would_recommend": 7.1,
+        "overall": 7.81
+      },
+      "competitors": {
+        "archero2": 8.08,
+        "soulknight": 7.97,
+        "fatewar": 7.78
+      },
+      "gap_vs_a2": -0.27,
+      "gap_vs_sk": -0.16,
+      "quotes": [
+        "Shop looks cleaner than before, but I still want skins that feel like a real fashion drop — not icons.",
+        "I trust the fair cosmetics message more than Archero's shop. That's a reason to stay.",
+        "Soft currency packs and clear rewards matter more than premium battle pass FOMO."
+      ],
+      "wishes": [
+        "Higher-fidelity hero/enemy animation pack",
+        "Boss spectacle + telegraph juice",
+        "Stronger female pilot presentation parity + runway drops",
+        "Even quieter home: one CTA path",
+        "Local-price starter pack clarity"
+      ],
+      "win_dims": [
+        "controls_clarity",
+        "fair_mon_trust",
+        "identity_usp"
+      ],
+      "lose_dims": [
+        "art_desire",
+        "combat_fun",
+        "progression_clarity",
+        "would_recommend"
+      ]
+    },
+    {
+      "persona": {
+        "id": "br_m17",
+        "label": "BR M17 content hunter",
+        "country": "BR",
+        "age": 17,
+        "gender": "M"
+      },
+      "signals": {
+        "brand": true,
+        "ritual": true,
+        "play": true,
+        "fair": true,
+        "featured": false,
+        "atelier": true,
+        "clutter": false,
+        "overflow": false,
+        "canvas": true,
+        "dial": true,
+        "femaleSkin": true,
+        "shareable": true
+      },
+      "mnemora": {
+        "first_impression": 7.7,
+        "art_desire": 6.05,
+        "controls_clarity": 8.4,
+        "combat_fun": 8,
+        "progression_clarity": 7,
+        "fair_mon_trust": 9.2,
+        "retention_hook": 8.5,
+        "identity_usp": 8.6,
+        "session_fit": 7.8,
+        "would_recommend": 7.5,
+        "overall": 7.88
+      },
+      "competitors": {
+        "archero2": 8.12,
+        "soulknight": 7.97,
+        "fatewar": 7.76
+      },
+      "gap_vs_a2": -0.24,
+      "gap_vs_sk": -0.09,
+      "quotes": [
+        "Combat is fine but bosses don't hit like Archero. Need more spectacle.",
+        "I trust the fair cosmetics message more than Archero's shop. That's a reason to stay.",
+        "Soft currency packs and clear rewards matter more than premium battle pass FOMO."
+      ],
+      "wishes": [
+        "Higher-fidelity hero/enemy animation pack",
+        "Shareable death/postcard that looks Instagram-ready",
+        "Local-price starter pack clarity",
+        "Simpler first-week goals map",
+        "Lean harder into Memory/Echo USP (don't copy Archero loop 1:1)"
+      ],
+      "win_dims": [
+        "controls_clarity",
+        "fair_mon_trust",
+        "identity_usp"
+      ],
+      "lose_dims": [
+        "first_impression",
+        "art_desire",
+        "progression_clarity",
+        "would_recommend"
+      ]
+    },
+    {
+      "persona": {
+        "id": "tr_m30",
+        "label": "TR M30 value dad",
+        "country": "TR",
+        "age": 30,
+        "gender": "M"
+      },
+      "signals": {
+        "brand": true,
+        "ritual": true,
+        "play": true,
+        "fair": true,
+        "featured": false,
+        "atelier": true,
+        "clutter": false,
+        "overflow": false,
+        "canvas": false,
+        "dial": false,
+        "femaleSkin": true,
+        "shareable": true
+      },
+      "mnemora": {
+        "first_impression": 7.7,
+        "art_desire": 6.25,
+        "controls_clarity": 8.4,
+        "combat_fun": 7.4,
+        "progression_clarity": 7,
+        "fair_mon_trust": 9.2,
+        "retention_hook": 8.2,
+        "identity_usp": 8.4,
+        "session_fit": 8.1,
+        "would_recommend": 7.1,
+        "overall": 7.78
+      },
+      "competitors": {
+        "archero2": 8.1,
+        "soulknight": 7.94,
+        "fatewar": 7.76
+      },
+      "gap_vs_a2": -0.32,
+      "gap_vs_sk": -0.16,
+      "quotes": [
+        "I trust the fair cosmetics message more than Archero's shop. That's a reason to stay.",
+        "I can do a short run. Don't bury PLAY under cards.",
+        "Soft currency packs and clear rewards matter more than premium battle pass FOMO."
+      ],
+      "wishes": [
+        "Higher-fidelity hero/enemy animation pack",
+        "Boss spectacle + telegraph juice",
+        "Even quieter home: one CTA path",
+        "Simpler first-week goals map",
+        "Lean harder into Memory/Echo USP (don't copy Archero loop 1:1)"
+      ],
+      "win_dims": [
+        "controls_clarity",
+        "fair_mon_trust",
+        "identity_usp"
+      ],
+      "lose_dims": [
+        "first_impression",
+        "art_desire",
+        "combat_fun",
+        "progression_clarity",
+        "would_recommend"
+      ]
+    },
+    {
+      "persona": {
+        "id": "tr_f24",
+        "label": "TR F24 aesthetic",
+        "country": "TR",
+        "age": 24,
+        "gender": "F"
+      },
+      "signals": {
+        "brand": true,
+        "ritual": true,
+        "play": true,
+        "fair": true,
+        "featured": false,
+        "atelier": true,
+        "clutter": false,
+        "overflow": false,
+        "canvas": false,
+        "dial": false,
+        "femaleSkin": true,
+        "shareable": true
+      },
+      "mnemora": {
+        "first_impression": 8,
+        "art_desire": 6.65,
+        "controls_clarity": 8.2,
+        "combat_fun": 7.4,
+        "progression_clarity": 7,
+        "fair_mon_trust": 9.4,
+        "retention_hook": 8.2,
+        "identity_usp": 8.4,
+        "session_fit": 7.8,
+        "would_recommend": 7.1,
+        "overall": 7.81
+      },
+      "competitors": {
+        "archero2": 8.08,
+        "soulknight": 7.97,
+        "fatewar": 7.78
+      },
+      "gap_vs_a2": -0.27,
+      "gap_vs_sk": -0.16,
+      "quotes": [
+        "Shop looks cleaner than before, but I still want skins that feel like a real fashion drop — not icons.",
+        "I trust the fair cosmetics message more than Archero's shop. That's a reason to stay.",
+        "Soft currency packs and clear rewards matter more than premium battle pass FOMO."
+      ],
+      "wishes": [
+        "Higher-fidelity hero/enemy animation pack",
+        "Boss spectacle + telegraph juice",
+        "Stronger female pilot presentation parity + runway drops",
+        "Simpler first-week goals map",
+        "Lean harder into Memory/Echo USP (don't copy Archero loop 1:1)"
+      ],
+      "win_dims": [
+        "controls_clarity",
+        "fair_mon_trust",
+        "identity_usp"
+      ],
+      "lose_dims": [
+        "art_desire",
+        "combat_fun",
+        "progression_clarity",
+        "would_recommend"
+      ]
+    },
+    {
+      "persona": {
+        "id": "mx_m21",
+        "label": "MX M21 SK refugee",
+        "country": "MX",
+        "age": 21,
+        "gender": "M"
+      },
+      "signals": {
+        "brand": true,
+        "ritual": true,
+        "play": true,
+        "fair": true,
+        "featured": false,
+        "atelier": true,
+        "clutter": false,
+        "overflow": false,
+        "canvas": true,
+        "dial": true,
+        "femaleSkin": true,
+        "shareable": true
+      },
+      "mnemora": {
+        "first_impression": 7.7,
+        "art_desire": 6.05,
+        "controls_clarity": 8.4,
+        "combat_fun": 8,
+        "progression_clarity": 7,
+        "fair_mon_trust": 9.2,
+        "retention_hook": 8.2,
+        "identity_usp": 8.6,
+        "session_fit": 7.8,
+        "would_recommend": 7.1,
+        "overall": 7.8
+      },
+      "competitors": {
+        "archero2": 8.1,
+        "soulknight": 7.94,
+        "fatewar": 7.76
+      },
+      "gap_vs_a2": -0.3,
+      "gap_vs_sk": -0.14,
+      "quotes": [
+        "Combat is fine but bosses don't hit like Archero. Need more spectacle.",
+        "I trust the fair cosmetics message more than Archero's shop. That's a reason to stay.",
+        "Soft currency packs and clear rewards matter more than premium battle pass FOMO."
+      ],
+      "wishes": [
+        "Higher-fidelity hero/enemy animation pack",
+        "Simpler first-week goals map",
+        "Lean harder into Memory/Echo USP (don't copy Archero loop 1:1)"
+      ],
+      "win_dims": [
+        "controls_clarity",
+        "fair_mon_trust",
+        "identity_usp"
+      ],
+      "lose_dims": [
+        "first_impression",
+        "art_desire",
+        "progression_clarity",
+        "would_recommend"
+      ]
+    },
+    {
+      "persona": {
+        "id": "mx_f35",
+        "label": "MX F35 casual mom",
+        "country": "MX",
+        "age": 35,
+        "gender": "F"
+      },
+      "signals": {
+        "brand": true,
+        "ritual": true,
+        "play": true,
+        "fair": true,
+        "featured": false,
+        "atelier": true,
+        "clutter": false,
+        "overflow": false,
+        "canvas": false,
+        "dial": false,
+        "femaleSkin": true,
+        "shareable": true
+      },
+      "mnemora": {
+        "first_impression": 8,
+        "art_desire": 6.65,
+        "controls_clarity": 8.4,
+        "combat_fun": 7.4,
+        "progression_clarity": 7,
+        "fair_mon_trust": 9.4,
+        "retention_hook": 8.2,
+        "identity_usp": 8.4,
+        "session_fit": 8.1,
+        "would_recommend": 7.1,
+        "overall": 7.86
+      },
+      "competitors": {
+        "archero2": 8.08,
+        "soulknight": 7.97,
+        "fatewar": 7.78
+      },
+      "gap_vs_a2": -0.22,
+      "gap_vs_sk": -0.11,
+      "quotes": [
+        "Shop looks cleaner than before, but I still want skins that feel like a real fashion drop — not icons.",
+        "I trust the fair cosmetics message more than Archero's shop. That's a reason to stay.",
+        "I can do a short run. Don't bury PLAY under cards."
+      ],
+      "wishes": [
+        "Higher-fidelity hero/enemy animation pack",
+        "Boss spectacle + telegraph juice",
+        "Stronger female pilot presentation parity + runway drops",
+        "Even quieter home: one CTA path",
+        "Simpler first-week goals map"
+      ],
+      "win_dims": [
+        "controls_clarity",
+        "fair_mon_trust",
+        "identity_usp"
+      ],
+      "lose_dims": [
+        "art_desire",
+        "combat_fun",
+        "progression_clarity",
+        "would_recommend"
+      ]
+    },
+    {
+      "persona": {
+        "id": "us_m40",
+        "label": "US M40 skillcore",
+        "country": "US",
+        "age": 40,
+        "gender": "M"
+      },
+      "signals": {
+        "brand": true,
+        "ritual": true,
+        "play": true,
+        "fair": true,
+        "featured": false,
+        "atelier": true,
+        "clutter": false,
+        "overflow": false,
+        "canvas": true,
+        "dial": true,
+        "femaleSkin": true,
+        "shareable": true
+      },
+      "mnemora": {
+        "first_impression": 7.7,
+        "art_desire": 6,
+        "controls_clarity": 8.6,
+        "combat_fun": 7.7,
+        "progression_clarity": 7,
+        "fair_mon_trust": 8.9,
+        "retention_hook": 8.2,
+        "identity_usp": 8.4,
+        "session_fit": 7.9,
+        "would_recommend": 6.9,
+        "overall": 7.73
+      },
+      "competitors": {
+        "archero2": 8.1,
+        "soulknight": 7.94,
+        "fatewar": 7.76
+      },
+      "gap_vs_a2": -0.37,
+      "gap_vs_sk": -0.21,
+      "quotes": [
+        "I trust the fair cosmetics message more than Archero's shop. That's a reason to stay.",
+        "I can do a short run. Don't bury PLAY under cards."
+      ],
+      "wishes": [
+        "Higher-fidelity hero/enemy animation pack",
+        "Even quieter home: one CTA path",
+        "Simpler first-week goals map",
+        "Lean harder into Memory/Echo USP (don't copy Archero loop 1:1)"
+      ],
+      "win_dims": [
+        "controls_clarity",
+        "fair_mon_trust",
+        "identity_usp"
+      ],
+      "lose_dims": [
+        "first_impression",
+        "art_desire",
+        "progression_clarity",
+        "would_recommend"
+      ]
+    },
+    {
+      "persona": {
+        "id": "de_f19",
+        "label": "DE F19 quality bar",
+        "country": "DE",
+        "age": 19,
+        "gender": "F"
+      },
+      "signals": {
+        "brand": true,
+        "ritual": true,
+        "play": true,
+        "fair": true,
+        "featured": true,
+        "atelier": true,
+        "clutter": false,
+        "overflow": false,
+        "canvas": false,
+        "dial": false,
+        "femaleSkin": true,
+        "shareable": true
+      },
+      "mnemora": {
+        "first_impression": 8,
+        "art_desire": 6.9,
+        "controls_clarity": 8.2,
+        "combat_fun": 7.4,
+        "progression_clarity": 7,
+        "fair_mon_trust": 9.1,
+        "retention_hook": 8.2,
+        "identity_usp": 8.4,
+        "session_fit": 7.6,
+        "would_recommend": 6.9,
+        "overall": 7.77
+      },
+      "competitors": {
+        "archero2": 8.08,
+        "soulknight": 7.97,
+        "fatewar": 7.78
+      },
+      "gap_vs_a2": -0.31,
+      "gap_vs_sk": -0.2,
+      "quotes": [
+        "Shop looks cleaner than before, but I still want skins that feel like a real fashion drop — not icons.",
+        "I trust the fair cosmetics message more than Archero's shop. That's a reason to stay."
+      ],
+      "wishes": [
+        "Higher-fidelity hero/enemy animation pack",
+        "Boss spectacle + telegraph juice",
+        "Stronger female pilot presentation parity + runway drops",
+        "Simpler first-week goals map",
+        "Lean harder into Memory/Echo USP (don't copy Archero loop 1:1)"
+      ],
+      "win_dims": [
+        "controls_clarity",
+        "fair_mon_trust",
+        "identity_usp"
+      ],
+      "lose_dims": [
+        "art_desire",
+        "combat_fun",
+        "progression_clarity",
+        "would_recommend"
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "who": "PH F16 social gamer",
+      "q": "Shop looks cleaner than before, but I still want skins that feel like a real fashion drop — not icons."
+    },
+    {
+      "who": "PH F16 social gamer",
+      "q": "I trust the fair cosmetics message more than Archero's shop. That's a reason to stay."
+    },
+    {
+      "who": "PH F16 social gamer",
+      "q": "Soft currency packs and clear rewards matter more than premium battle pass FOMO."
+    },
+    {
+      "who": "PH M18 Archero fan",
+      "q": "Combat is fine but bosses don't hit like Archero. Need more spectacle."
+    },
+    {
+      "who": "PH M18 Archero fan",
+      "q": "I trust the fair cosmetics message more than Archero's shop. That's a reason to stay."
+    },
+    {
+      "who": "PH M18 Archero fan",
+      "q": "Soft currency packs and clear rewards matter more than premium battle pass FOMO."
+    },
+    {
+      "who": "ID F22 fashion casual",
+      "q": "Shop looks cleaner than before, but I still want skins that feel like a real fashion drop — not icons."
+    },
+    {
+      "who": "ID F22 fashion casual",
+      "q": "I trust the fair cosmetics message more than Archero's shop. That's a reason to stay."
+    },
+    {
+      "who": "ID F22 fashion casual",
+      "q": "Soft currency packs and clear rewards matter more than premium battle pass FOMO."
+    },
+    {
+      "who": "ID M25 commute 10m",
+      "q": "I trust the fair cosmetics message more than Archero's shop. That's a reason to stay."
+    },
+    {
+      "who": "ID M25 commute 10m",
+      "q": "Soft currency packs and clear rewards matter more than premium battle pass FOMO."
+    },
+    {
+      "who": "BR F28 fair mon skeptic",
+      "q": "Shop looks cleaner than before, but I still want skins that feel like a real fashion drop — not icons."
+    },
+    {
+      "who": "BR F28 fair mon skeptic",
+      "q": "I trust the fair cosmetics message more than Archero's shop. That's a reason to stay."
+    },
+    {
+      "who": "BR F28 fair mon skeptic",
+      "q": "Soft currency packs and clear rewards matter more than premium battle pass FOMO."
+    },
+    {
+      "who": "BR M17 content hunter",
+      "q": "Combat is fine but bosses don't hit like Archero. Need more spectacle."
+    },
+    {
+      "who": "BR M17 content hunter",
+      "q": "I trust the fair cosmetics message more than Archero's shop. That's a reason to stay."
+    },
+    {
+      "who": "BR M17 content hunter",
+      "q": "Soft currency packs and clear rewards matter more than premium battle pass FOMO."
+    },
+    {
+      "who": "TR M30 value dad",
+      "q": "I trust the fair cosmetics message more than Archero's shop. That's a reason to stay."
+    },
+    {
+      "who": "TR M30 value dad",
+      "q": "I can do a short run. Don't bury PLAY under cards."
+    },
+    {
+      "who": "TR M30 value dad",
+      "q": "Soft currency packs and clear rewards matter more than premium battle pass FOMO."
+    },
+    {
+      "who": "TR F24 aesthetic",
+      "q": "Shop looks cleaner than before, but I still want skins that feel like a real fashion drop — not icons."
+    },
+    {
+      "who": "TR F24 aesthetic",
+      "q": "I trust the fair cosmetics message more than Archero's shop. That's a reason to stay."
+    },
+    {
+      "who": "TR F24 aesthetic",
+      "q": "Soft currency packs and clear rewards matter more than premium battle pass FOMO."
+    },
+    {
+      "who": "MX M21 SK refugee",
+      "q": "Combat is fine but bosses don't hit like Archero. Need more spectacle."
+    },
+    {
+      "who": "MX M21 SK refugee",
+      "q": "I trust the fair cosmetics message more than Archero's shop. That's a reason to stay."
+    },
+    {
+      "who": "MX M21 SK refugee",
+      "q": "Soft currency packs and clear rewards matter more than premium battle pass FOMO."
+    },
+    {
+      "who": "MX F35 casual mom",
+      "q": "Shop looks cleaner than before, but I still want skins that feel like a real fashion drop — not icons."
+    },
+    {
+      "who": "MX F35 casual mom",
+      "q": "I trust the fair cosmetics message more than Archero's shop. That's a reason to stay."
+    },
+    {
+      "who": "MX F35 casual mom",
+      "q": "I can do a short run. Don't bury PLAY under cards."
+    },
+    {
+      "who": "US M40 skillcore",
+      "q": "I trust the fair cosmetics message more than Archero's shop. That's a reason to stay."
+    },
+    {
+      "who": "US M40 skillcore",
+      "q": "I can do a short run. Don't bury PLAY under cards."
+    },
+    {
+      "who": "DE F19 quality bar",
+      "q": "Shop looks cleaner than before, but I still want skins that feel like a real fashion drop — not icons."
+    },
+    {
+      "who": "DE F19 quality bar",
+      "q": "I trust the fair cosmetics message more than Archero's shop. That's a reason to stay."
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,444 @@
+{
+  "at": "2026-08-07T11:17:48.019Z",
+  "version": "3.12.1",
+  "typecheck": "pass",
+  "productionBuild": "pass",
+  "weaponTable": {
+    "startAbilityStacks": [
+      [
+        "attack_speed",
+        1
+      ]
+    ],
+    "rows": {
+      "pulse_rail": {
+        "dmg": 28,
+        "rof": 4.01,
+        "multi": 0,
+        "perFire": 1,
+        "maxBullet": 31,
+        "avgBullet": 31,
+        "ratio": 1.11,
+        "styles": [
+          "pulse"
+        ],
+        "freeze": 0,
+        "pierce": 0,
+        "bolt": 0,
+        "blaze": 0,
+        "poison": 0,
+        "hom": 0,
+        "eDPS": 124
+      },
+      "twin_blaster": {
+        "dmg": 26,
+        "rof": 4.33,
+        "multi": 0,
+        "perFire": 2,
+        "maxBullet": 28,
+        "avgBullet": 28,
+        "ratio": 1.08,
+        "styles": [
+          "twin"
+        ],
+        "freeze": 0,
+        "pierce": 0,
+        "bolt": 0,
+        "blaze": 0,
+        "poison": 0,
+        "hom": 0,
+        "eDPS": 243
+      },
+      "vulcan_smg": {
+        "dmg": 25,
+        "rof": 6.22,
+        "multi": 0,
+        "perFire": 1,
+        "maxBullet": 28,
+        "avgBullet": 28,
+        "ratio": 1.12,
+        "styles": [
+          "vulcan"
+        ],
+        "freeze": 0,
+        "pierce": 0,
+        "bolt": 0,
+        "blaze": 0,
+        "poison": 0,
+        "hom": 0,
+        "eDPS": 174
+      },
+      "cryo_lance": {
+        "dmg": 33,
+        "rof": 3.61,
+        "multi": 0,
+        "perFire": 1,
+        "maxBullet": 37,
+        "avgBullet": 37,
+        "ratio": 1.12,
+        "styles": [
+          "cryo"
+        ],
+        "freeze": 2,
+        "pierce": 0,
+        "bolt": 0,
+        "blaze": 0,
+        "poison": 0,
+        "hom": 0.55,
+        "eDPS": 134
+      },
+      "shard_shotgun": {
+        "dmg": 29,
+        "rof": 2.33,
+        "multi": 0,
+        "perFire": 5,
+        "maxBullet": 27,
+        "avgBullet": 27,
+        "ratio": 0.93,
+        "styles": [
+          "pellet"
+        ],
+        "freeze": 0,
+        "pierce": 0,
+        "bolt": 0,
+        "blaze": 0,
+        "poison": 0,
+        "hom": 0,
+        "eDPS": 314
+      },
+      "rail_cannon": {
+        "dmg": 41,
+        "rof": 2.73,
+        "multi": 0,
+        "perFire": 1,
+        "maxBullet": 46,
+        "avgBullet": 46,
+        "ratio": 1.12,
+        "styles": [
+          "rail"
+        ],
+        "freeze": 0,
+        "pierce": 2,
+        "bolt": 0,
+        "blaze": 0,
+        "poison": 0,
+        "hom": 0,
+        "eDPS": 125
+      },
+      "thunder_rod": {
+        "dmg": 36,
+        "rof": 3.41,
+        "multi": 0,
+        "perFire": 3,
+        "maxBullet": 37,
+        "avgBullet": 34.3,
+        "ratio": 1.03,
+        "styles": [
+          "thunder"
+        ],
+        "freeze": 0,
+        "pierce": 0,
+        "bolt": 2,
+        "blaze": 0,
+        "poison": 0,
+        "hom": 0,
+        "eDPS": 351
+      },
+      "flame_jet": {
+        "dmg": 30,
+        "rof": 5.42,
+        "multi": 0,
+        "perFire": 3,
+        "maxBullet": 34,
+        "avgBullet": 30.7,
+        "ratio": 1.13,
+        "styles": [
+          "flame"
+        ],
+        "freeze": 0,
+        "pierce": 0,
+        "bolt": 0,
+        "blaze": 2,
+        "poison": 0,
+        "hom": 0,
+        "eDPS": 498
+      },
+      "nova_scatter": {
+        "dmg": 32,
+        "rof": 3.81,
+        "multi": 0,
+        "perFire": 3,
+        "maxBullet": 36,
+        "avgBullet": 32,
+        "ratio": 1.13,
+        "styles": [
+          "nova"
+        ],
+        "freeze": 0,
+        "pierce": 0,
+        "bolt": 0,
+        "blaze": 2,
+        "poison": 0,
+        "hom": 0,
+        "eDPS": 366
+      },
+      "plasma_orb": {
+        "dmg": 41,
+        "rof": 2.49,
+        "multi": 0,
+        "perFire": 1,
+        "maxBullet": 46,
+        "avgBullet": 46,
+        "ratio": 1.12,
+        "styles": [
+          "plasma"
+        ],
+        "freeze": 0,
+        "pierce": 1,
+        "bolt": 0,
+        "blaze": 0,
+        "poison": 0,
+        "hom": 0.9,
+        "eDPS": 114
+      },
+      "acid_sprayer": {
+        "dmg": 24,
+        "rof": 5.01,
+        "multi": 0,
+        "perFire": 5,
+        "maxBullet": 22,
+        "avgBullet": 22,
+        "ratio": 0.92,
+        "styles": [
+          "acid"
+        ],
+        "freeze": 0,
+        "pierce": 0,
+        "bolt": 0,
+        "blaze": 0,
+        "poison": 3,
+        "hom": 0,
+        "eDPS": 552
+      },
+      "vortex_blade": {
+        "dmg": 41,
+        "rof": 3.13,
+        "multi": 0,
+        "perFire": 2,
+        "maxBullet": 44,
+        "avgBullet": 44,
+        "ratio": 1.07,
+        "styles": [
+          "boomerang"
+        ],
+        "freeze": 0,
+        "pierce": 1,
+        "bolt": 0,
+        "blaze": 0,
+        "poison": 0,
+        "hom": 0.55,
+        "eDPS": 275
+      }
+    },
+    "ranked": [
+      {
+        "id": "acid_sprayer",
+        "eDPS": 552,
+        "dmg": 24,
+        "rof": 5.01,
+        "perFire": 5,
+        "ratio": 0.92,
+        "styles": "acid"
+      },
+      {
+        "id": "flame_jet",
+        "eDPS": 498,
+        "dmg": 30,
+        "rof": 5.42,
+        "perFire": 3,
+        "ratio": 1.13,
+        "styles": "flame"
+      },
+      {
+        "id": "nova_scatter",
+        "eDPS": 366,
+        "dmg": 32,
+        "rof": 3.81,
+        "perFire": 3,
+        "ratio": 1.13,
+        "styles": "nova"
+      },
+      {
+        "id": "thunder_rod",
+        "eDPS": 351,
+        "dmg": 36,
+        "rof": 3.41,
+        "perFire": 3,
+        "ratio": 1.03,
+        "styles": "thunder"
+      },
+      {
+        "id": "shard_shotgun",
+        "eDPS": 314,
+        "dmg": 29,
+        "rof": 2.33,
+        "perFire": 5,
+        "ratio": 0.93,
+        "styles": "pellet"
+      },
+      {
+        "id": "vortex_blade",
+        "eDPS": 275,
+        "dmg": 41,
+        "rof": 3.13,
+        "perFire": 2,
+        "ratio": 1.07,
+        "styles": "boomerang"
+      },
+      {
+        "id": "twin_blaster",
+        "eDPS": 243,
+        "dmg": 26,
+        "rof": 4.33,
+        "perFire": 2,
+        "ratio": 1.08,
+        "styles": "twin"
+      },
+      {
+        "id": "vulcan_smg",
+        "eDPS": 174,
+        "dmg": 25,
+        "rof": 6.22,
+        "perFire": 1,
+        "ratio": 1.12,
+        "styles": "vulcan"
+      },
+      {
+        "id": "cryo_lance",
+        "eDPS": 134,
+        "dmg": 33,
+        "rof": 3.61,
+        "perFire": 1,
+        "ratio": 1.12,
+        "styles": "cryo"
+      },
+      {
+        "id": "rail_cannon",
+        "eDPS": 125,
+        "dmg": 41,
+        "rof": 2.73,
+        "perFire": 1,
+        "ratio": 1.12,
+        "styles": "rail"
+      },
+      {
+        "id": "pulse_rail",
+        "eDPS": 124,
+        "dmg": 28,
+        "rof": 4.01,
+        "perFire": 1,
+        "ratio": 1.11,
+        "styles": "pulse"
+      },
+      {
+        "id": "plasma_orb",
+        "eDPS": 114,
+        "dmg": 41,
+        "rof": 2.49,
+        "perFire": 1,
+        "ratio": 1.12,
+        "styles": "plasma"
+      }
+    ],
+    "vsPulse": {
+      "pulse_rail": 1,
+      "twin_blaster": 1.96,
+      "vulcan_smg": 1.4,
+      "cryo_lance": 1.08,
+      "shard_shotgun": 2.53,
+      "rail_cannon": 1.01,
+      "thunder_rod": 2.83,
+      "flame_jet": 4.02,
+      "nova_scatter": 2.95,
+      "plasma_orb": 0.92,
+      "acid_sprayer": 4.45,
+      "vortex_blade": 2.22
+    }
+  },
+  "systems": {
+    "staticCamera": "pass (prior harness)",
+    "deathPipeline": "pass last stand → death_cam → revive",
+    "mastery": "pass XP + hud level",
+    "uspHome": "pass",
+    "console": "pass",
+    "mobileOverflow": "pass"
+  },
+  "balanceNotes": {
+    "twinVsPulse": 1.96,
+    "vulcanVsPulse": 1.4,
+    "shotgunVsPulse": 2.53,
+    "thunderVsPulse": 2.83,
+    "flameVsPulse": 4.02
+  },
+  "honestVerdict": {
+    "closedBeta": true,
+    "softLaunch": false,
+    "storeHit": false,
+    "p0WeaponHonesty": "mostly landed; ladder still imperfect",
+    "topRisks": [
+      "Weapon eDPS ladder still not monotonic with cost (see ranked)",
+      "Start ability pick inflates all ROFs in tests/play",
+      "Content/scenarios not deep enough for long retention",
+      "No live device mon / ads proof in this harness",
+      "Art still mid vs top store peers"
+    ]
+  },
+  "personas": [
+    {
+      "name": "Casual teen (phone)",
+      "likes": [
+        "big buttons",
+        "clear goal",
+        "fair revive"
+      ],
+      "risks": [
+        "tutorial skip",
+        "weapon shop complexity"
+      ]
+    },
+    {
+      "name": "Core hybrid (25-35)",
+      "likes": [
+        "draft builds",
+        "weapon swap",
+        "boss tips"
+      ],
+      "risks": [
+        "ladder still uneven",
+        "content depth"
+      ]
+    },
+    {
+      "name": "Whale skin buyer",
+      "likes": [
+        "shop art",
+        "dual gender"
+      ],
+      "risks": [
+        "power not in skins (good)",
+        "desire art mid"
+      ]
+    },
+    {
+      "name": "Archero veteran",
+      "likes": [
+        "room clear",
+        "static cam"
+      ],
+      "risks": [
+        "recognizes clone",
+        "wants more unique rooms"
+      ]
+    }
+  ]
+}

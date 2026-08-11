@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 120" fill="none" role="img" aria-label="MNEMORA">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="640" y2="0">
+      <stop offset="0%" stop-color="#3dd9d4"/>
+      <stop offset="55%" stop-color="#f2f5f0"/>
+      <stop offset="100%" stop-color="#e85d8c"/>
+    </linearGradient>
+  </defs>
+  <text x="20" y="82" font-family="Orbitron, ui-sans-serif, system-ui, sans-serif" font-size="72" font-weight="800" letter-spacing="10" fill="url(#g)">MNEMORA</text>
+  <path d="M28 98 H612" stroke="#3dd9d4" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  <path d="M28 98 H200" stroke="#e85d8c" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+</svg>

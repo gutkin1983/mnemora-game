@@ -1,0 +1,298 @@
+{
+  "version": "3.11.0",
+  "build": "p1-p2-retention",
+  "personas": 6,
+  "avgScore": 7.2,
+  "results": [
+    {
+      "persona": {
+        "id": "teen_m_casual",
+        "label": "Teen male casual 15",
+        "gender": "male",
+        "age": 15,
+        "goal": "fun_quick",
+        "prefer": "continue_daily"
+      },
+      "homeHas": {
+        "play": true,
+        "continue": false,
+        "dailyClaim": true,
+        "comeback": false,
+        "calendar": true,
+        "stars": true,
+        "dailyMode": true,
+        "practice": true
+      },
+      "combat": {
+        "phase": "playing",
+        "stage": 1,
+        "dash": 1,
+        "ult": 1
+      },
+      "death": {
+        "phase": "death_cam",
+        "tip": "Clutch: Last Stand once · then Free / Ad / Gem revive",
+        "killer": "QA HARNESS",
+        "lastStand": true
+      },
+      "shareVisible": false,
+      "notes": [
+        "home: {\"play\":true,\"continue\":false,\"dailyClaim\":true,\"comeback\":false,\"calendar\":true,\"stars\":true,\"dailyMode\":true,\"practice\":true}",
+        "death={\"phase\":\"death_cam\",\"tip\":\"Clutch: Last Stand once · then Free / Ad / Gem revive\",\"killer\":\"QA HARNESS\",\"lastStand\":true}"
+      ],
+      "scores": {
+        "clarity": 6,
+        "retentionHooks": 8,
+        "fun": 8,
+        "fairness": 8,
+        "desire": 6.5
+      },
+      "avg": 7.3,
+      "errs": [
+        "Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a "
+      ]
+    },
+    {
+      "persona": {
+        "id": "woman_25_hybrid",
+        "label": "Woman 25 hybrid",
+        "gender": "female",
+        "age": 25,
+        "goal": "progress",
+        "prefer": "daily_shop"
+      },
+      "homeHas": {
+        "play": true,
+        "continue": false,
+        "dailyClaim": true,
+        "comeback": false,
+        "calendar": true,
+        "stars": true,
+        "dailyMode": true,
+        "practice": true
+      },
+      "combat": {
+        "phase": "playing",
+        "stage": 1,
+        "dash": 1,
+        "ult": 1
+      },
+      "death": null,
+      "shareVisible": false,
+      "notes": [
+        "home: {\"play\":true,\"continue\":false,\"dailyClaim\":true,\"comeback\":false,\"calendar\":true,\"stars\":true,\"dailyMode\":true,\"practice\":true}",
+        "claimed daily"
+      ],
+      "scores": {
+        "clarity": 6,
+        "retentionHooks": 8,
+        "fun": 7.5,
+        "fairness": 7,
+        "desire": 6.5
+      },
+      "avg": 7,
+      "errs": [
+        "Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a "
+      ]
+    },
+    {
+      "persona": {
+        "id": "man_32_midcore",
+        "label": "Man 32 midcore",
+        "gender": "male",
+        "age": 32,
+        "goal": "mastery",
+        "prefer": "boss_drill"
+      },
+      "homeHas": {
+        "play": true,
+        "continue": false,
+        "dailyClaim": true,
+        "comeback": false,
+        "calendar": true,
+        "stars": true,
+        "dailyMode": true,
+        "practice": true
+      },
+      "combat": {
+        "phase": "playing",
+        "stage": 1,
+        "dash": 1,
+        "ult": 1
+      },
+      "death": {
+        "phase": "death_cam",
+        "tip": "Clutch: Last Stand once · then Free / Ad / Gem revive",
+        "killer": "QA HARNESS",
+        "lastStand": true
+      },
+      "shareVisible": false,
+      "notes": [
+        "home: {\"play\":true,\"continue\":false,\"dailyClaim\":true,\"comeback\":false,\"calendar\":true,\"stars\":true,\"dailyMode\":true,\"practice\":true}",
+        "death={\"phase\":\"death_cam\",\"tip\":\"Clutch: Last Stand once · then Free / Ad / Gem revive\",\"killer\":\"QA HARNESS\",\"lastStand\":true}"
+      ],
+      "scores": {
+        "clarity": 6,
+        "retentionHooks": 8,
+        "fun": 7.5,
+        "fairness": 8,
+        "desire": 6.5
+      },
+      "avg": 7.2,
+      "errs": [
+        "Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a "
+      ]
+    },
+    {
+      "persona": {
+        "id": "parent_40",
+        "label": "Parent 40 short session",
+        "gender": "female",
+        "age": 40,
+        "goal": "resume",
+        "prefer": "continue"
+      },
+      "homeHas": {
+        "play": true,
+        "continue": true,
+        "dailyClaim": true,
+        "comeback": false,
+        "calendar": true,
+        "stars": true,
+        "dailyMode": true,
+        "practice": true
+      },
+      "combat": {
+        "phase": "playing",
+        "stage": 3,
+        "dash": 1,
+        "ult": 1
+      },
+      "death": {
+        "phase": "death_cam",
+        "tip": "Clutch: Last Stand once · then Free / Ad / Gem revive",
+        "killer": "QA HARNESS",
+        "lastStand": true
+      },
+      "shareVisible": false,
+      "notes": [
+        "home: {\"play\":true,\"continue\":true,\"dailyClaim\":true,\"comeback\":false,\"calendar\":true,\"stars\":true,\"dailyMode\":true,\"practice\":true}",
+        "resume phase=playing",
+        "death={\"phase\":\"death_cam\",\"tip\":\"Clutch: Last Stand once · then Free / Ad / Gem revive\",\"killer\":\"QA HARNESS\",\"lastStand\":true}"
+      ],
+      "scores": {
+        "clarity": 6,
+        "retentionHooks": 9,
+        "fun": 7.5,
+        "fairness": 8,
+        "desire": 6.5
+      },
+      "avg": 7.4,
+      "errs": [
+        "Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a "
+      ]
+    },
+    {
+      "persona": {
+        "id": "whale_iap",
+        "label": "Whale skins/gems",
+        "gender": "male",
+        "age": 28,
+        "goal": "shop",
+        "prefer": "shop"
+      },
+      "homeHas": {
+        "play": true,
+        "continue": false,
+        "dailyClaim": true,
+        "comeback": false,
+        "calendar": true,
+        "stars": true,
+        "dailyMode": true,
+        "practice": true
+      },
+      "combat": {
+        "phase": "playing",
+        "stage": 1,
+        "dash": 1,
+        "ult": 1
+      },
+      "death": null,
+      "shareVisible": false,
+      "notes": [
+        "home: {\"play\":true,\"continue\":false,\"dailyClaim\":true,\"comeback\":false,\"calendar\":true,\"stars\":true,\"dailyMode\":true,\"practice\":true}",
+        "shop desire=true"
+      ],
+      "scores": {
+        "clarity": 6,
+        "retentionHooks": 8,
+        "fun": 7.5,
+        "fairness": 7,
+        "desire": 7
+      },
+      "avg": 7.1,
+      "errs": [
+        "Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a "
+      ]
+    },
+    {
+      "persona": {
+        "id": "returner_comeback",
+        "label": "Returner 5d AFK",
+        "gender": "female",
+        "age": 22,
+        "goal": "comeback",
+        "prefer": "comeback"
+      },
+      "homeHas": {
+        "play": true,
+        "continue": false,
+        "dailyClaim": true,
+        "comeback": false,
+        "calendar": true,
+        "stars": true,
+        "dailyMode": true,
+        "practice": true
+      },
+      "combat": {
+        "phase": "playing",
+        "stage": 1,
+        "dash": 1,
+        "ult": 1
+      },
+      "death": null,
+      "shareVisible": false,
+      "notes": [
+        "home: {\"play\":true,\"continue\":false,\"dailyClaim\":true,\"comeback\":false,\"calendar\":true,\"stars\":true,\"dailyMode\":true,\"practice\":true}"
+      ],
+      "scores": {
+        "clarity": 6,
+        "retentionHooks": 9,
+        "fun": 7.5,
+        "fairness": 7,
+        "desire": 6.5
+      },
+      "avg": 7.2,
+      "errs": [
+        "Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a "
+      ]
+    }
+  ],
+  "verdict": {
+    "strengths": [
+      "CONTINUE + comeback visible for returners",
+      "Death pipeline last-stand → death_cam → revive stable",
+      "Modes: daily / boss drill expand midcore loops"
+    ],
+    "weaknesses": [
+      "woman_25_hybrid lowest score 7",
+      "Shop desire still procedural art limited",
+      "Device mon / live UA still external"
+    ],
+    "next": [
+      "Soft-launch device mon",
+      "HD shop art polish",
+      "Live D1 after soft UA"
+    ]
+  }
+}

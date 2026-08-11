@@ -1,0 +1,295 @@
+{
+  "version": "3.28.0",
+  "date": "2026-08-07T21:45:19.721Z",
+  "n": 8,
+  "avgKeep": 8.9,
+  "maleKeep": 8.9,
+  "femaleKeep": 9,
+  "results": [
+    {
+      "id": "teen_m_skill",
+      "label": "Teen M 16 · skill",
+      "gender": "male",
+      "age": 16,
+      "scores": {
+        "home": 4,
+        "ftue": 2,
+        "combat": 6,
+        "shop": 5,
+        "hangar": 5,
+        "mon": 5,
+        "identity": 3,
+        "retention": 4
+      },
+      "overall": 8.5,
+      "keep": 9,
+      "notes": [
+        "Gender pick shown and selected male",
+        "Home signals: DAILY, DAILY, play, PRESTIGE, Featured, prestige, DAILY, STYLE",
+        "Male-first skins visible",
+        "Fair,Gem,Gem,gem,Gem",
+        "Armory wall present",
+        "Combat phase=playing hp=125 enemies=2"
+      ],
+      "friction": [
+        "Minor polish only"
+      ],
+      "wouldReturn": "yes",
+      "wouldRecommend": "yes"
+    },
+    {
+      "id": "teen_f_fashion",
+      "label": "Teen F 15 · fashion",
+      "gender": "female",
+      "age": 15,
+      "scores": {
+        "home": 4,
+        "ftue": 3,
+        "combat": 6,
+        "shop": 5,
+        "hangar": 5,
+        "mon": 5,
+        "identity": 2,
+        "retention": 5
+      },
+      "overall": 8.8,
+      "keep": 9.1,
+      "notes": [
+        "Gender pick shown and selected female",
+        "Home signals: DAILY, DAILY, play, PRESTIGE, Featured, prestige, DAILY, STYLE",
+        "Female skins visible",
+        "Fair,Gem,Gem,gem,Gem",
+        "Combat phase=playing hp=125 enemies=3",
+        "Death UX: assist/revive visible"
+      ],
+      "friction": [
+        "Minor polish only"
+      ],
+      "wouldReturn": "yes",
+      "wouldRecommend": "yes"
+    },
+    {
+      "id": "ya_m_minmax",
+      "label": "YA M 24 · min-max",
+      "gender": "male",
+      "age": 24,
+      "scores": {
+        "home": 4,
+        "ftue": 2,
+        "combat": 6,
+        "shop": 5,
+        "hangar": 5,
+        "mon": 5,
+        "identity": 3,
+        "retention": 4
+      },
+      "overall": 8.5,
+      "keep": 8.5,
+      "notes": [
+        "Gender pick shown and selected male",
+        "Home signals: DAILY, DAILY, play, PRESTIGE, Featured, prestige, DAILY, STYLE",
+        "Male-first skins visible",
+        "Fair,Gem,Gem,gem,Gem",
+        "Armory wall present",
+        "Combat phase=playing hp=125 enemies=4"
+      ],
+      "friction": [
+        "Minor polish only"
+      ],
+      "wouldReturn": "yes",
+      "wouldRecommend": "yes"
+    },
+    {
+      "id": "ya_f_casual",
+      "label": "YA F 27 · casual F2P",
+      "gender": "female",
+      "age": 27,
+      "scores": {
+        "home": 4,
+        "ftue": 3,
+        "combat": 6,
+        "shop": 5,
+        "hangar": 5,
+        "mon": 5,
+        "identity": 2,
+        "retention": 5
+      },
+      "overall": 8.8,
+      "keep": 9.5,
+      "notes": [
+        "Gender pick shown and selected female",
+        "Home signals: DAILY, DAILY, play, PRESTIGE, Featured, prestige, DAILY, STYLE",
+        "Female skins visible",
+        "Fair,Gem,Gem,gem,Gem",
+        "Combat phase=playing hp=125 enemies=3",
+        "Death UX: assist/revive visible"
+      ],
+      "friction": [
+        "Minor polish only"
+      ],
+      "wouldReturn": "yes",
+      "wouldRecommend": "yes"
+    },
+    {
+      "id": "parent_f",
+      "label": "Parent F 36 · short session",
+      "gender": "female",
+      "age": 36,
+      "scores": {
+        "home": 4,
+        "ftue": 3,
+        "combat": 6,
+        "shop": 5,
+        "hangar": 5,
+        "mon": 5,
+        "identity": 2,
+        "retention": 5
+      },
+      "overall": 8.8,
+      "keep": 9.2,
+      "notes": [
+        "Gender pick shown and selected female",
+        "Home signals: DAILY, DAILY, play, PRESTIGE, Featured, prestige, DAILY, STYLE",
+        "Female skins visible",
+        "Fair,Gem,Gem,gem,Gem",
+        "Combat phase=playing hp=125 enemies=3",
+        "Death UX: assist/revive visible"
+      ],
+      "friction": [
+        "Minor polish only"
+      ],
+      "wouldReturn": "yes",
+      "wouldRecommend": "yes"
+    },
+    {
+      "id": "parent_m",
+      "label": "Parent M 38 · evening",
+      "gender": "male",
+      "age": 38,
+      "scores": {
+        "home": 4,
+        "ftue": 3,
+        "combat": 6,
+        "shop": 5,
+        "hangar": 5,
+        "mon": 5,
+        "identity": 3,
+        "retention": 5
+      },
+      "overall": 9,
+      "keep": 9.2,
+      "notes": [
+        "Gender pick shown and selected male",
+        "Home signals: DAILY, DAILY, play, PRESTIGE, Featured, prestige, DAILY, STYLE",
+        "Male-first skins visible",
+        "Fair,Gem,Gem,gem,Gem",
+        "Armory wall present",
+        "Combat phase=playing hp=125 enemies=2",
+        "Death UX: assist/revive visible"
+      ],
+      "friction": [
+        "Minor polish only"
+      ],
+      "wouldReturn": "yes",
+      "wouldRecommend": "yes"
+    },
+    {
+      "id": "whale_m",
+      "label": "Whale-curious M 30",
+      "gender": "male",
+      "age": 30,
+      "scores": {
+        "home": 4,
+        "ftue": 2,
+        "combat": 6,
+        "shop": 5,
+        "hangar": 5,
+        "mon": 5,
+        "identity": 3,
+        "retention": 4
+      },
+      "overall": 8.5,
+      "keep": 8.7,
+      "notes": [
+        "Gender pick shown and selected male",
+        "Home signals: DAILY, DAILY, play, PRESTIGE, Featured, prestige, DAILY, STYLE",
+        "Male-first skins visible",
+        "Fair,Gem,Gem,gem,Gem",
+        "Armory wall present",
+        "Combat phase=playing hp=125 enemies=3"
+      ],
+      "friction": [
+        "Minor polish only"
+      ],
+      "wouldReturn": "yes",
+      "wouldRecommend": "yes"
+    },
+    {
+      "id": "collector_f",
+      "label": "Collector F 22",
+      "gender": "female",
+      "age": 22,
+      "scores": {
+        "home": 4,
+        "ftue": 2,
+        "combat": 6,
+        "shop": 5,
+        "hangar": 5,
+        "mon": 5,
+        "identity": 2,
+        "retention": 4
+      },
+      "overall": 8.3,
+      "keep": 8.3,
+      "notes": [
+        "Gender pick shown and selected female",
+        "Home signals: DAILY, DAILY, play, PRESTIGE, Featured, prestige, DAILY, STYLE",
+        "Female skins visible",
+        "Fair,Gem,Gem,gem,Gem",
+        "Combat phase=playing hp=125 enemies=3"
+      ],
+      "friction": [
+        "Minor polish only"
+      ],
+      "wouldReturn": "yes",
+      "wouldRecommend": "yes"
+    }
+  ],
+  "topLoves": [
+    "Fair mon / no gacha (all F2P personas)",
+    "Gender pick identity",
+    "Assist on death for casual/parent",
+    "Male armory + tactical skins for skill M",
+    "Season / daily / prestige return hooks"
+  ],
+  "topFriction": [
+    "Minor polish only"
+  ],
+  "recommendations": [
+    {
+      "p": "P0",
+      "t": "First-60s combat clarity (parent + teen F)",
+      "why": "combat start still pick_start/tutorial heavy"
+    },
+    {
+      "p": "P0",
+      "t": "Shop opens on last gender / persona default",
+      "why": "dock still forces ♀ for everyone"
+    },
+    {
+      "p": "P1",
+      "t": "Parent HUD large mode auto with Assist",
+      "why": "36+ readability"
+    },
+    {
+      "p": "P1",
+      "t": "Male season week home badge stronger",
+      "why": "male identity weeks easy to miss"
+    },
+    {
+      "p": "P2",
+      "t": "Session length preset (5/10/15 min)",
+      "why": "parent evening D1"
+    }
+  ]
+}

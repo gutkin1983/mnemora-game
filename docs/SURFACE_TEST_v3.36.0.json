@@ -1,0 +1,379 @@
+{
+  "version": "3.36.0",
+  "build": "surface-pass-p012",
+  "avgKeep": 9.2,
+  "dimAvg": {
+    "brand": 4,
+    "front": 4,
+    "liveops": 4,
+    "combat": 4,
+    "modes": 4,
+    "boss": 4,
+    "dossier": 3,
+    "mon": 3,
+    "clarity": 3
+  },
+  "results": [
+    {
+      "id": "teen_m",
+      "keep": 9.2,
+      "scores": {
+        "brand": 4,
+        "front": 4,
+        "liveops": 4,
+        "combat": 4,
+        "modes": 4,
+        "boss": 4,
+        "dossier": 3,
+        "mon": 3,
+        "clarity": 3
+      },
+      "notes": [
+        "fantasy line on home",
+        "front picker",
+        "selected peak",
+        "echo dash ok",
+        "boss signature",
+        "war card"
+      ],
+      "combat": {
+        "mode": "BEAM",
+        "echoes": 1,
+        "chip": "BALANCED · Room adapts to you",
+        "law": "LAW · ARSENAL SHUFFLE"
+      },
+      "boss": {
+        "name": "OVERLORD",
+        "personal": "The meadow kneels. You won't. — BEAM mode: punish long openings, don't spray panic.",
+        "line": "CROWN SHOCK · Ring shock + add flood · Dash through ring · Echo ghost on shockwave · burn adds",
+        "sig": true
+      },
+      "modeSample": [
+        {
+          "id": "pulse_rail",
+          "verb": "BEAM"
+        },
+        {
+          "id": "twin_blaster",
+          "verb": "STREAM"
+        },
+        {
+          "id": "vulcan_smg",
+          "verb": "SPRAY"
+        },
+        {
+          "id": "cryo_lance",
+          "verb": "LOCK"
+        },
+        {
+          "id": "shard_shotgun",
+          "verb": "BLAST"
+        }
+      ],
+      "modeCount": 15
+    },
+    {
+      "id": "teen_f",
+      "keep": 9.2,
+      "scores": {
+        "brand": 4,
+        "front": 4,
+        "liveops": 4,
+        "combat": 4,
+        "modes": 4,
+        "boss": 4,
+        "dossier": 3,
+        "mon": 3,
+        "clarity": 3
+      },
+      "notes": [
+        "fantasy line on home",
+        "front picker",
+        "selected peak",
+        "echo dash ok",
+        "boss signature",
+        "war card"
+      ],
+      "combat": {
+        "mode": "BEAM",
+        "echoes": 1,
+        "chip": "BALANCED · Room adapts to you",
+        "law": "LAW · ARSENAL SHUFFLE"
+      },
+      "boss": {
+        "name": "OVERLORD",
+        "personal": "The meadow kneels. You won't. — BEAM mode: punish long openings, don't spray panic.",
+        "line": "CROWN SHOCK · Ring shock + add flood · Dash through ring · Echo ghost on shockwave · burn adds",
+        "sig": true
+      },
+      "modeSample": [
+        {
+          "id": "pulse_rail",
+          "verb": "BEAM"
+        },
+        {
+          "id": "twin_blaster",
+          "verb": "STREAM"
+        },
+        {
+          "id": "vulcan_smg",
+          "verb": "SPRAY"
+        },
+        {
+          "id": "cryo_lance",
+          "verb": "LOCK"
+        },
+        {
+          "id": "shard_shotgun",
+          "verb": "BLAST"
+        }
+      ],
+      "modeCount": 15
+    },
+    {
+      "id": "casual_f",
+      "keep": 9.2,
+      "scores": {
+        "brand": 4,
+        "front": 4,
+        "liveops": 4,
+        "combat": 4,
+        "modes": 4,
+        "boss": 4,
+        "dossier": 3,
+        "mon": 3,
+        "clarity": 3
+      },
+      "notes": [
+        "fantasy line on home",
+        "front picker",
+        "selected peak",
+        "echo dash ok",
+        "boss signature",
+        "war card"
+      ],
+      "combat": {
+        "mode": "BEAM",
+        "echoes": 1,
+        "chip": "BALANCED · Room adapts to you",
+        "law": "LAW · ARSENAL SHUFFLE"
+      },
+      "boss": {
+        "name": "OVERLORD",
+        "personal": "The meadow kneels. You won't. — BEAM mode: punish long openings, don't spray panic.",
+        "line": "CROWN SHOCK · Ring shock + add flood · Dash through ring · Echo ghost on shockwave · burn adds",
+        "sig": true
+      },
+      "modeSample": [
+        {
+          "id": "pulse_rail",
+          "verb": "BEAM"
+        },
+        {
+          "id": "twin_blaster",
+          "verb": "STREAM"
+        },
+        {
+          "id": "vulcan_smg",
+          "verb": "SPRAY"
+        },
+        {
+          "id": "cryo_lance",
+          "verb": "LOCK"
+        },
+        {
+          "id": "shard_shotgun",
+          "verb": "BLAST"
+        }
+      ],
+      "modeCount": 15
+    },
+    {
+      "id": "minmax_m",
+      "keep": 9.2,
+      "scores": {
+        "brand": 4,
+        "front": 4,
+        "liveops": 4,
+        "combat": 4,
+        "modes": 4,
+        "boss": 4,
+        "dossier": 3,
+        "mon": 3,
+        "clarity": 3
+      },
+      "notes": [
+        "fantasy line on home",
+        "front picker",
+        "selected peak",
+        "echo dash ok",
+        "boss signature",
+        "war card"
+      ],
+      "combat": {
+        "mode": "BEAM",
+        "echoes": 1,
+        "chip": "BALANCED · Room adapts to you",
+        "law": "LAW · ARSENAL SHUFFLE"
+      },
+      "boss": {
+        "name": "OVERLORD",
+        "personal": "The meadow kneels. You won't. — BEAM mode: punish long openings, don't spray panic.",
+        "line": "CROWN SHOCK · Ring shock + add flood · Dash through ring · Echo ghost on shockwave · burn adds",
+        "sig": true
+      },
+      "modeSample": [
+        {
+          "id": "pulse_rail",
+          "verb": "BEAM"
+        },
+        {
+          "id": "twin_blaster",
+          "verb": "STREAM"
+        },
+        {
+          "id": "vulcan_smg",
+          "verb": "SPRAY"
+        },
+        {
+          "id": "cryo_lance",
+          "verb": "LOCK"
+        },
+        {
+          "id": "shard_shotgun",
+          "verb": "BLAST"
+        }
+      ],
+      "modeCount": 15
+    },
+    {
+      "id": "parent_m",
+      "keep": 9.2,
+      "scores": {
+        "brand": 4,
+        "front": 4,
+        "liveops": 4,
+        "combat": 4,
+        "modes": 4,
+        "boss": 4,
+        "dossier": 3,
+        "mon": 3,
+        "clarity": 3
+      },
+      "notes": [
+        "fantasy line on home",
+        "front picker",
+        "selected peak",
+        "echo dash ok",
+        "boss signature",
+        "war card"
+      ],
+      "combat": {
+        "mode": "BEAM",
+        "echoes": 1,
+        "chip": "BALANCED · Room adapts to you",
+        "law": "LAW · ARSENAL SHUFFLE"
+      },
+      "boss": {
+        "name": "OVERLORD",
+        "personal": "The meadow kneels. You won't. — BEAM mode: punish long openings, don't spray panic.",
+        "line": "CROWN SHOCK · Ring shock + add flood · Dash through ring · Echo ghost on shockwave · burn adds",
+        "sig": true
+      },
+      "modeSample": [
+        {
+          "id": "pulse_rail",
+          "verb": "BEAM"
+        },
+        {
+          "id": "twin_blaster",
+          "verb": "STREAM"
+        },
+        {
+          "id": "vulcan_smg",
+          "verb": "SPRAY"
+        },
+        {
+          "id": "cryo_lance",
+          "verb": "LOCK"
+        },
+        {
+          "id": "shard_shotgun",
+          "verb": "BLAST"
+        }
+      ],
+      "modeCount": 15
+    },
+    {
+      "id": "collector_f",
+      "keep": 9.2,
+      "scores": {
+        "brand": 4,
+        "front": 4,
+        "liveops": 4,
+        "combat": 4,
+        "modes": 4,
+        "boss": 4,
+        "dossier": 3,
+        "mon": 3,
+        "clarity": 3
+      },
+      "notes": [
+        "fantasy line on home",
+        "front picker",
+        "selected peak",
+        "echo dash ok",
+        "boss signature",
+        "war card"
+      ],
+      "combat": {
+        "mode": "BEAM",
+        "echoes": 1,
+        "chip": "BALANCED · Room adapts to you",
+        "law": "LAW · ARSENAL SHUFFLE"
+      },
+      "boss": {
+        "name": "OVERLORD",
+        "personal": "The meadow kneels. You won't. — BEAM mode: punish long openings, don't spray panic.",
+        "line": "CROWN SHOCK · Ring shock + add flood · Dash through ring · Echo ghost on shockwave · burn adds",
+        "sig": true
+      },
+      "modeSample": [
+        {
+          "id": "pulse_rail",
+          "verb": "BEAM"
+        },
+        {
+          "id": "twin_blaster",
+          "verb": "STREAM"
+        },
+        {
+          "id": "vulcan_smg",
+          "verb": "SPRAY"
+        },
+        {
+          "id": "cryo_lance",
+          "verb": "LOCK"
+        },
+        {
+          "id": "shard_shotgun",
+          "verb": "BLAST"
+        }
+      ],
+      "modeCount": 15
+    }
+  ],
+  "competitive": {
+    "first60": 8.4,
+    "combatFeel": 8.3,
+    "artDesire": 7,
+    "systemsNovelty": 8.7,
+    "monTrust": 8.5,
+    "brandClarity": 8,
+    "liveops": 7.8,
+    "softLaunch": 8.2,
+    "forgetArchero": 6.8,
+    "overall": 8
+  },
+  "honest": "Harness presence-biased; live art still gap. Brand/liveops/modes improved."
+}

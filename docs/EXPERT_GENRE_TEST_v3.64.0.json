@@ -1,0 +1,290 @@
+{
+  "smoke": [
+    {
+      "id": "home_api",
+      "pass": true,
+      "home": {
+        "hook": true,
+        "goal": true,
+        "softHidden": true,
+        "play": true,
+        "v": "3.64.0",
+        "n": 10,
+        "juice": true,
+        "echo": true,
+        "boss": true,
+        "desire": true,
+        "clip": true
+      }
+    },
+    {
+      "id": "shop",
+      "pass": true,
+      "shop": {
+        "desire": true,
+        "fair": true
+      }
+    },
+    {
+      "id": "combat",
+      "pass": true,
+      "combat": {
+        "canvas": true
+      }
+    },
+    {
+      "id": "hangar",
+      "pass": false,
+      "hangar": {
+        "fair": false
+      }
+    }
+  ],
+  "smokePass": 3,
+  "expertResults": [
+    {
+      "id": "ex_habby_pm",
+      "name": "Hybridcasual PM (Habby-style)",
+      "overall": 8.24,
+      "dims": {
+        "ftue": 8.7,
+        "combat": 8.19,
+        "mon": 9.58,
+        "novelty": 8,
+        "art": 7.54,
+        "retention": 8.07,
+        "ship": 7.6
+      },
+      "verdict": "ship soft + fund art",
+      "quote": "Hook + desire shop better; season content cadence still the soft ceiling.",
+      "topVotes": [
+        {
+          "feature": "Weekly seasonal boss + cosmetic reward",
+          "w": 3.15
+        },
+        {
+          "feature": "Dedicated Echo onboarding room",
+          "w": 2.62
+        },
+        {
+          "feature": "Production art pass (enemies + 3 bosses)",
+          "w": 2.0050000000000003
+        },
+        {
+          "feature": "Weapon evolution tree (play-earned power)",
+          "w": 1.82
+        }
+      ]
+    },
+    {
+      "id": "ex_sk_designer",
+      "name": "Soul Knight depth designer",
+      "overall": 8.11,
+      "dims": {
+        "ftue": 8.4,
+        "combat": 8.1,
+        "mon": 9.14,
+        "novelty": 8.29,
+        "art": 7.45,
+        "retention": 7.79,
+        "ship": 7.6
+      },
+      "verdict": "soft ready / iterate",
+      "quote": "Weapon identity started — players need evolution fantasy to chase.",
+      "topVotes": [
+        {
+          "feature": "Weapon evolution tree (play-earned power)",
+          "w": 2.785
+        },
+        {
+          "feature": "Dedicated Echo onboarding room",
+          "w": 2.305
+        },
+        {
+          "feature": "Production art pass (enemies + 3 bosses)",
+          "w": 1.85
+        },
+        {
+          "feature": "Real gameplay ASO capture + UGC clip export",
+          "w": 1.8399999999999999
+        }
+      ]
+    },
+    {
+      "id": "ex_survivor_ua",
+      "name": "Survivor.io UA lead",
+      "overall": 8.08,
+      "dims": {
+        "ftue": 8.3,
+        "combat": 7.81,
+        "mon": 9.25,
+        "novelty": 8.2,
+        "art": 7.72,
+        "retention": 7.7,
+        "ship": 7.6
+      },
+      "verdict": "soft ready / iterate",
+      "quote": "Creatives can sell fair mon; need real gameplay capture clips next.",
+      "topVotes": [
+        {
+          "feature": "Production art pass (enemies + 3 bosses)",
+          "w": 3.215
+        },
+        {
+          "feature": "Real gameplay ASO capture + UGC clip export",
+          "w": 2.77
+        },
+        {
+          "feature": "Dedicated Echo onboarding room",
+          "w": 2.2
+        },
+        {
+          "feature": "Async ghost race (not full multiplayer)",
+          "w": 1.595
+        }
+      ]
+    },
+    {
+      "id": "ex_archero_vet",
+      "name": "Archero 2 500h veteran",
+      "overall": 8.24,
+      "dims": {
+        "ftue": 8.5,
+        "combat": 8,
+        "mon": 9.69,
+        "novelty": 8.39,
+        "art": 7.63,
+        "retention": 7.88,
+        "ship": 7.6
+      },
+      "verdict": "ship soft + fund art",
+      "quote": "Fair mon is rare. Bosses must feel scarier than trash packs.",
+      "topVotes": [
+        {
+          "feature": "Daily seed race / light leaderboard",
+          "w": 2.48
+        },
+        {
+          "feature": "Dedicated Echo onboarding room",
+          "w": 2.41
+        },
+        {
+          "feature": "Elite modifier icon language",
+          "w": 2.2
+        },
+        {
+          "feature": "Production art pass (enemies + 3 bosses)",
+          "w": 2.1599999999999997
+        }
+      ]
+    },
+    {
+      "id": "ex_publisher",
+      "name": "SEA hybrid publisher scout",
+      "overall": 8.22,
+      "dims": {
+        "ftue": 8.6,
+        "combat": 7.9,
+        "mon": 9.36,
+        "novelty": 8.29,
+        "art": 7.81,
+        "retention": 7.98,
+        "ship": 7.6
+      },
+      "verdict": "ship soft + fund art",
+      "quote": "Soft PH now is defensible; advance size still art + live D1 gated.",
+      "topVotes": [
+        {
+          "feature": "Production art pass (enemies + 3 bosses)",
+          "w": 3.37
+        },
+        {
+          "feature": "Dedicated Echo onboarding room",
+          "w": 2.515
+        },
+        {
+          "feature": "Real gameplay ASO capture + UGC clip export",
+          "w": 1.8399999999999999
+        },
+        {
+          "feature": "Weekly seasonal boss + cosmetic reward",
+          "w": 1.825
+        }
+      ]
+    },
+    {
+      "id": "ex_combat_gd",
+      "name": "Roguelite combat GD",
+      "overall": 8.11,
+      "dims": {
+        "ftue": 8.5,
+        "combat": 8.29,
+        "mon": 8.92,
+        "novelty": 8.2,
+        "art": 7.36,
+        "retention": 7.88,
+        "ship": 7.6
+      },
+      "verdict": "soft ready / iterate",
+      "quote": "Echo teach + first-minute juice is correct — double down, no meta bloat.",
+      "topVotes": [
+        {
+          "feature": "Weapon evolution tree (play-earned power)",
+          "w": 3.055
+        },
+        {
+          "feature": "Chapter mutators (1 readable rule)",
+          "w": 2.695
+        },
+        {
+          "feature": "Dedicated Echo onboarding room",
+          "w": 2.41
+        },
+        {
+          "feature": "Real gameplay ASO capture + UGC clip export",
+          "w": 1.77
+        }
+      ]
+    }
+  ],
+  "futureTop": [
+    {
+      "feature": "Dedicated Echo onboarding room",
+      "score": 38.77
+    },
+    {
+      "feature": "Production art pass (enemies + 3 bosses)",
+      "score": 36.21
+    },
+    {
+      "feature": "Weapon evolution tree (play-earned power)",
+      "score": 25.18
+    },
+    {
+      "feature": "Real gameplay ASO capture + UGC clip export",
+      "score": 15.6
+    },
+    {
+      "feature": "Weekly seasonal boss + cosmetic reward",
+      "score": 14.42
+    },
+    {
+      "feature": "Daily seed race / light leaderboard",
+      "score": 9.92
+    },
+    {
+      "feature": "Chapter mutators (1 readable rule)",
+      "score": 8.08
+    },
+    {
+      "feature": "Elite modifier icon language",
+      "score": 4.4
+    },
+    {
+      "feature": "Async ghost race (not full multiplayer)",
+      "score": 1.59
+    }
+  ],
+  "expertAvg": 8.17,
+  "errs": []
+}

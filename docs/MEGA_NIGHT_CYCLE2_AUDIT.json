@@ -1,0 +1,73 @@
+{
+  "results": [
+    {
+      "id": "C2_home_myth",
+      "pass": true,
+      "home": {
+        "myth": true,
+        "fair": true,
+        "governor": true,
+        "mythLine": true,
+        "cards": [
+          "myth",
+          "return",
+          "soft"
+        ],
+        "farewell": true
+      }
+    },
+    {
+      "id": "C2_combat",
+      "pass": true,
+      "combat": {
+        "canvas": true,
+        "layers": 3
+      }
+    }
+  ],
+  "home": {
+    "myth": true,
+    "fair": true,
+    "governor": true,
+    "mythLine": true,
+    "cards": [
+      "myth",
+      "return",
+      "soft"
+    ],
+    "farewell": true
+  },
+  "combat": {
+    "canvas": true,
+    "layers": 3
+  },
+  "personaAvg": 8,
+  "top5": [
+    {
+      "id": "C2_1",
+      "fix": "Memory Brief pre-run",
+      "issue": "Director invisible until mid-run"
+    },
+    {
+      "id": "C2_2",
+      "fix": "Silhouette Pulse on hero/enemies",
+      "issue": "Art desire still flat"
+    },
+    {
+      "id": "C2_3",
+      "fix": "Collapse home cards not in governor list",
+      "issue": "Governor labels but old cards still all show"
+    },
+    {
+      "id": "C2_4",
+      "fix": "Threat whisper routes through HudJuice",
+      "issue": "Still parallel whisper channels"
+    },
+    {
+      "id": "C2_5",
+      "fix": "Session streak ember on home",
+      "issue": "No daily streak warmth for D1/D7"
+    }
+  ],
+  "errs": []
+}

@@ -1,0 +1,568 @@
+{
+  "date": "2026-08-09T08:46:54.993Z",
+  "version": "3.60.0",
+  "phase_c": {
+    "n": 12,
+    "overall": 8.05,
+    "archero2": 8.1,
+    "gap_a2": -0.05,
+    "dimensions": {
+      "first_impression": 7.63,
+      "art_desire": 7.3,
+      "controls_clarity": 8.26,
+      "combat_fun": 7.65,
+      "progression_clarity": 8,
+      "fair_mon_trust": 9.1,
+      "retention_hook": 8.3,
+      "identity_usp": 8.85,
+      "session_fit": 8.08,
+      "would_recommend": 7.37
+    },
+    "by_country": {
+      "PH": 8.12,
+      "ID": 8.12,
+      "BR": 8.03,
+      "TR": 8.03,
+      "MX": 7.98,
+      "US": 8,
+      "DE": 8.11
+    },
+    "delta_vs_358": -0.03,
+    "delta_vs_357": 0.23,
+    "personas": [
+      {
+        "persona": {
+          "id": "ph_f16",
+          "country": "PH",
+          "age": 16,
+          "gender": "F",
+          "lang": "en-PH",
+          "label": "PH F16 social gamer",
+          "play": "shop"
+        },
+        "mnemora": {
+          "first_impression": 7.8,
+          "art_desire": 8.3,
+          "controls_clarity": 8.2,
+          "combat_fun": 7.5,
+          "progression_clarity": 8,
+          "fair_mon_trust": 9.35,
+          "retention_hook": 8.3,
+          "identity_usp": 8.85,
+          "session_fit": 8.1,
+          "would_recommend": 7.45,
+          "overall": 8.18
+        },
+        "gap_a2": 0.08,
+        "signals": {
+          "brand": true,
+          "softOps": true,
+          "week1": true,
+          "echoUsp": true,
+          "ritual": true,
+          "play": true,
+          "fair": true,
+          "fashion": true,
+          "heroes": 2,
+          "localPack": true,
+          "canvas": false,
+          "dial": false
+        }
+      },
+      {
+        "persona": {
+          "id": "ph_m18",
+          "country": "PH",
+          "age": 18,
+          "gender": "M",
+          "lang": "en-PH",
+          "label": "PH M18 Archero fan",
+          "play": "combat"
+        },
+        "mnemora": {
+          "first_impression": 7.55,
+          "art_desire": 6.9,
+          "controls_clarity": 8.35,
+          "combat_fun": 7.85,
+          "progression_clarity": 8,
+          "fair_mon_trust": 9.15,
+          "retention_hook": 8.3,
+          "identity_usp": 8.85,
+          "session_fit": 8.1,
+          "would_recommend": 7.45,
+          "overall": 8.05
+        },
+        "gap_a2": -0.05,
+        "signals": {
+          "brand": true,
+          "softOps": true,
+          "week1": true,
+          "echoUsp": true,
+          "ritual": true,
+          "play": true,
+          "fair": true,
+          "fashion": false,
+          "heroes": 0,
+          "localPack": false,
+          "canvas": true,
+          "dial": true
+        }
+      },
+      {
+        "persona": {
+          "id": "id_f22",
+          "country": "ID",
+          "age": 22,
+          "gender": "F",
+          "lang": "id",
+          "label": "ID F22 fashion casual",
+          "play": "shop"
+        },
+        "mnemora": {
+          "first_impression": 7.8,
+          "art_desire": 8.3,
+          "controls_clarity": 8.2,
+          "combat_fun": 7.5,
+          "progression_clarity": 8,
+          "fair_mon_trust": 9.35,
+          "retention_hook": 8.3,
+          "identity_usp": 8.85,
+          "session_fit": 8.1,
+          "would_recommend": 7.45,
+          "overall": 8.18
+        },
+        "gap_a2": 0.08,
+        "signals": {
+          "brand": true,
+          "softOps": true,
+          "week1": true,
+          "echoUsp": true,
+          "ritual": true,
+          "play": true,
+          "fair": true,
+          "fashion": true,
+          "heroes": 2,
+          "localPack": true,
+          "canvas": false,
+          "dial": false
+        }
+      },
+      {
+        "persona": {
+          "id": "id_m25",
+          "country": "ID",
+          "age": 25,
+          "gender": "M",
+          "lang": "id",
+          "label": "ID M25 commute 10m",
+          "play": "combat"
+        },
+        "mnemora": {
+          "first_impression": 7.55,
+          "art_desire": 6.9,
+          "controls_clarity": 8.35,
+          "combat_fun": 7.85,
+          "progression_clarity": 8,
+          "fair_mon_trust": 9.15,
+          "retention_hook": 8.3,
+          "identity_usp": 8.85,
+          "session_fit": 8.1,
+          "would_recommend": 7.45,
+          "overall": 8.05
+        },
+        "gap_a2": -0.05,
+        "signals": {
+          "brand": true,
+          "softOps": true,
+          "week1": true,
+          "echoUsp": true,
+          "ritual": true,
+          "play": true,
+          "fair": true,
+          "fashion": false,
+          "heroes": 0,
+          "localPack": false,
+          "canvas": true,
+          "dial": true
+        }
+      },
+      {
+        "persona": {
+          "id": "br_f28",
+          "country": "BR",
+          "age": 28,
+          "gender": "F",
+          "lang": "pt-BR",
+          "label": "BR F28 fair mon skeptic",
+          "play": "hangar"
+        },
+        "mnemora": {
+          "first_impression": 7.55,
+          "art_desire": 6.9,
+          "controls_clarity": 8.2,
+          "combat_fun": 7.5,
+          "progression_clarity": 8,
+          "fair_mon_trust": 9.15,
+          "retention_hook": 8.3,
+          "identity_usp": 8.85,
+          "session_fit": 8.1,
+          "would_recommend": 7.45,
+          "overall": 8
+        },
+        "gap_a2": -0.1,
+        "signals": {
+          "brand": true,
+          "softOps": true,
+          "week1": true,
+          "echoUsp": true,
+          "ritual": true,
+          "play": true,
+          "fair": true,
+          "fashion": false,
+          "heroes": 0,
+          "localPack": false,
+          "canvas": false,
+          "dial": false
+        }
+      },
+      {
+        "persona": {
+          "id": "br_m17",
+          "country": "BR",
+          "age": 17,
+          "gender": "M",
+          "lang": "pt-BR",
+          "label": "BR M17 content hunter",
+          "play": "combat"
+        },
+        "mnemora": {
+          "first_impression": 7.55,
+          "art_desire": 6.9,
+          "controls_clarity": 8.35,
+          "combat_fun": 7.85,
+          "progression_clarity": 8,
+          "fair_mon_trust": 9.15,
+          "retention_hook": 8.3,
+          "identity_usp": 8.85,
+          "session_fit": 8.1,
+          "would_recommend": 7.45,
+          "overall": 8.05
+        },
+        "gap_a2": -0.05,
+        "signals": {
+          "brand": true,
+          "softOps": true,
+          "week1": true,
+          "echoUsp": true,
+          "ritual": true,
+          "play": true,
+          "fair": true,
+          "fashion": false,
+          "heroes": 0,
+          "localPack": false,
+          "canvas": true,
+          "dial": true
+        }
+      },
+      {
+        "persona": {
+          "id": "tr_m30",
+          "country": "TR",
+          "age": 30,
+          "gender": "M",
+          "lang": "tr",
+          "label": "TR M30 value dad",
+          "play": "home"
+        },
+        "mnemora": {
+          "first_impression": 7.55,
+          "art_desire": 6.9,
+          "controls_clarity": 8.2,
+          "combat_fun": 7.5,
+          "progression_clarity": 8,
+          "fair_mon_trust": 8.95,
+          "retention_hook": 8.3,
+          "identity_usp": 8.85,
+          "session_fit": 8.15,
+          "would_recommend": 7.3,
+          "overall": 7.97
+        },
+        "gap_a2": -0.13,
+        "signals": {
+          "brand": true,
+          "softOps": true,
+          "week1": true,
+          "echoUsp": true,
+          "ritual": true,
+          "play": true,
+          "fair": true,
+          "fashion": false,
+          "heroes": 0,
+          "localPack": false,
+          "canvas": false,
+          "dial": false
+        }
+      },
+      {
+        "persona": {
+          "id": "tr_f24",
+          "country": "TR",
+          "age": 24,
+          "gender": "F",
+          "lang": "tr",
+          "label": "TR F24 aesthetic",
+          "play": "ui"
+        },
+        "mnemora": {
+          "first_impression": 7.8,
+          "art_desire": 7.95,
+          "controls_clarity": 8.2,
+          "combat_fun": 7.5,
+          "progression_clarity": 8,
+          "fair_mon_trust": 8.95,
+          "retention_hook": 8.3,
+          "identity_usp": 8.85,
+          "session_fit": 7.95,
+          "would_recommend": 7.3,
+          "overall": 8.08
+        },
+        "gap_a2": -0.02,
+        "signals": {
+          "brand": true,
+          "softOps": true,
+          "week1": true,
+          "echoUsp": true,
+          "ritual": true,
+          "play": true,
+          "fair": true,
+          "fashion": true,
+          "heroes": 0,
+          "localPack": false,
+          "canvas": false,
+          "dial": false
+        }
+      },
+      {
+        "persona": {
+          "id": "mx_m21",
+          "country": "MX",
+          "age": 21,
+          "gender": "M",
+          "lang": "es-MX",
+          "label": "MX M21 SK refugee",
+          "play": "combat"
+        },
+        "mnemora": {
+          "first_impression": 7.55,
+          "art_desire": 6.9,
+          "controls_clarity": 8.35,
+          "combat_fun": 7.85,
+          "progression_clarity": 8,
+          "fair_mon_trust": 8.95,
+          "retention_hook": 8.3,
+          "identity_usp": 8.85,
+          "session_fit": 7.95,
+          "would_recommend": 7.3,
+          "overall": 8
+        },
+        "gap_a2": -0.1,
+        "signals": {
+          "brand": true,
+          "softOps": true,
+          "week1": true,
+          "echoUsp": true,
+          "ritual": true,
+          "play": true,
+          "fair": true,
+          "fashion": false,
+          "heroes": 0,
+          "localPack": false,
+          "canvas": true,
+          "dial": true
+        }
+      },
+      {
+        "persona": {
+          "id": "mx_f35",
+          "country": "MX",
+          "age": 35,
+          "gender": "F",
+          "lang": "es-MX",
+          "label": "MX F35 casual mom",
+          "play": "home"
+        },
+        "mnemora": {
+          "first_impression": 7.55,
+          "art_desire": 6.9,
+          "controls_clarity": 8.2,
+          "combat_fun": 7.5,
+          "progression_clarity": 8,
+          "fair_mon_trust": 8.95,
+          "retention_hook": 8.3,
+          "identity_usp": 8.85,
+          "session_fit": 8.15,
+          "would_recommend": 7.3,
+          "overall": 7.97
+        },
+        "gap_a2": -0.13,
+        "signals": {
+          "brand": true,
+          "softOps": true,
+          "week1": true,
+          "echoUsp": true,
+          "ritual": true,
+          "play": true,
+          "fair": true,
+          "fashion": false,
+          "heroes": 0,
+          "localPack": false,
+          "canvas": false,
+          "dial": false
+        }
+      },
+      {
+        "persona": {
+          "id": "us_m40",
+          "country": "US",
+          "age": 40,
+          "gender": "M",
+          "lang": "en-US",
+          "label": "US M40 skillcore",
+          "play": "combat"
+        },
+        "mnemora": {
+          "first_impression": 7.55,
+          "art_desire": 6.7,
+          "controls_clarity": 8.35,
+          "combat_fun": 7.85,
+          "progression_clarity": 8,
+          "fair_mon_trust": 8.95,
+          "retention_hook": 8.3,
+          "identity_usp": 8.85,
+          "session_fit": 8.15,
+          "would_recommend": 7.3,
+          "overall": 8
+        },
+        "gap_a2": -0.1,
+        "signals": {
+          "brand": true,
+          "softOps": true,
+          "week1": true,
+          "echoUsp": true,
+          "ritual": true,
+          "play": true,
+          "fair": true,
+          "fashion": false,
+          "heroes": 0,
+          "localPack": false,
+          "canvas": true,
+          "dial": true
+        }
+      },
+      {
+        "persona": {
+          "id": "de_f19",
+          "country": "DE",
+          "age": 19,
+          "gender": "F",
+          "lang": "de",
+          "label": "DE F19 quality bar",
+          "play": "shop"
+        },
+        "mnemora": {
+          "first_impression": 7.8,
+          "art_desire": 8.1,
+          "controls_clarity": 8.2,
+          "combat_fun": 7.5,
+          "progression_clarity": 8,
+          "fair_mon_trust": 9.15,
+          "retention_hook": 8.3,
+          "identity_usp": 8.85,
+          "session_fit": 7.95,
+          "would_recommend": 7.3,
+          "overall": 8.11
+        },
+        "gap_a2": 0.01,
+        "signals": {
+          "brand": true,
+          "softOps": true,
+          "week1": true,
+          "echoUsp": true,
+          "ritual": true,
+          "play": true,
+          "fair": true,
+          "fashion": true,
+          "heroes": 2,
+          "localPack": true,
+          "canvas": false,
+          "dial": false
+        }
+      }
+    ]
+  },
+  "phase_a": {
+    "passed": 4,
+    "total": 4,
+    "results": [
+      {
+        "id": "A1_soft_home_listing",
+        "pass": true,
+        "r": {
+          "softLine": true,
+          "markets": "PH,ID,BR",
+          "listingLen": 1110,
+          "smoke": 5,
+          "days": 14,
+          "board": [
+            "PH",
+            "ID",
+            "BR"
+          ],
+          "shots": [
+            "/store/store-hero-duo.jpg",
+            "/store/store-echo-combat.jpg",
+            "/store/store-fair-runway.jpg",
+            "/store/aso-loop-3beat.jpg"
+          ]
+        }
+      },
+      {
+        "id": "A2_critical_smoke",
+        "pass": true,
+        "home": {
+          "play": true,
+          "overflow": false,
+          "brand": true
+        },
+        "combat": {
+          "canvas": true
+        },
+        "shop": {
+          "fashion": true,
+          "heroes": 2
+        }
+      },
+      {
+        "id": "A3_ops",
+        "pass": true,
+        "r": {
+          "softOps": true,
+          "markets": true,
+          "plan": true,
+          "smoke": true,
+          "listing": true,
+          "truth": true
+        }
+      },
+      {
+        "id": "A4_more_listing",
+        "pass": true,
+        "r": {
+          "copy": true,
+          "store": true
+        }
+      }
+    ]
+  },
+  "errs": []
+}

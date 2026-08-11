@@ -1,0 +1,185 @@
+{
+  "passed": 30,
+  "results": [
+    {
+      "n": 1,
+      "key": "echo_teach",
+      "ok": true,
+      "hit": "echoOnboard"
+    },
+    {
+      "n": 2,
+      "key": "death_one_tap",
+      "ok": true,
+      "hit": "deathOneTapCopy"
+    },
+    {
+      "n": 3,
+      "key": "stage_ease",
+      "ok": true,
+      "hit": "earlyStageHpMul"
+    },
+    {
+      "n": 4,
+      "key": "feel_x2",
+      "ok": true,
+      "hit": "hitstopScaled"
+    },
+    {
+      "n": 5,
+      "key": "session_goal",
+      "ok": true,
+      "hit": "sessionGoalTwoMin"
+    },
+    {
+      "n": 6,
+      "key": "fair_lock",
+      "ok": true,
+      "hit": "Looks \u2260 Power"
+    },
+    {
+      "n": 7,
+      "key": "ab_session",
+      "ok": true,
+      "hit": "assignAbArm"
+    },
+    {
+      "n": 8,
+      "key": "daily_race",
+      "ok": true,
+      "hit": "showDailyRaceHome"
+    },
+    {
+      "n": 9,
+      "key": "starter_timing",
+      "ok": true,
+      "hit": "starterMinRuns"
+    },
+    {
+      "n": 10,
+      "key": "post_run_offer",
+      "ok": true,
+      "hit": "postRunOfferEligible"
+    },
+    {
+      "n": 11,
+      "key": "d1_hook",
+      "ok": true,
+      "hit": "d1Hook"
+    },
+    {
+      "n": 12,
+      "key": "d7_hook",
+      "ok": true,
+      "hit": "d7Hook"
+    },
+    {
+      "n": 13,
+      "key": "boss_tele",
+      "ok": true,
+      "hit": "BOSS_TELE"
+    },
+    {
+      "n": 14,
+      "key": "low_hp",
+      "ok": true,
+      "hit": "lowHpPct"
+    },
+    {
+      "n": 15,
+      "key": "weapon_fx",
+      "ok": true,
+      "hit": "weaponIdentityFx"
+    },
+    {
+      "n": 16,
+      "key": "art_room",
+      "ok": true,
+      "hit": "stage1ArtRoom"
+    },
+    {
+      "n": 17,
+      "key": "clip_export",
+      "ok": true,
+      "hit": "copyClipExport"
+    },
+    {
+      "n": 18,
+      "key": "bp_home",
+      "ok": true,
+      "hit": "BP_SEASON"
+    },
+    {
+      "n": 19,
+      "key": "rev_strip",
+      "ok": true,
+      "hit": "revenueHomeStrip"
+    },
+    {
+      "n": 20,
+      "key": "kpi_events",
+      "ok": true,
+      "hit": "kpi_snapshot"
+    },
+    {
+      "n": 21,
+      "key": "elite_icons",
+      "ok": true,
+      "hit": "eliteIconFor"
+    },
+    {
+      "n": 22,
+      "key": "mutator",
+      "ok": true,
+      "hit": "mutatorForStage"
+    },
+    {
+      "n": 23,
+      "key": "streak",
+      "ok": true,
+      "hit": "streak"
+    },
+    {
+      "n": 24,
+      "key": "iap_ladder",
+      "ok": true,
+      "hit": "REVENUE_OFFERS"
+    },
+    {
+      "n": 25,
+      "key": "whale_fair",
+      "ok": true,
+      "hit": "whale_vault"
+    },
+    {
+      "n": 26,
+      "key": "soft_ph",
+      "ok": true,
+      "hit": "softOps"
+    },
+    {
+      "n": 27,
+      "key": "enemy_art",
+      "ok": true,
+      "hit": "enemy_grunt"
+    },
+    {
+      "n": 28,
+      "key": "aso",
+      "ok": true,
+      "hit": "aso-gameplay"
+    },
+    {
+      "n": 29,
+      "key": "continue",
+      "ok": true,
+      "hit": "continueLabel"
+    },
+    {
+      "n": 30,
+      "key": "audit_gate",
+      "ok": true,
+      "hit": "c30ReadinessGate"
+    }
+  ]
+}

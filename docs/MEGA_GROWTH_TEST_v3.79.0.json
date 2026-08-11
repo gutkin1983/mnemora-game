@@ -1,0 +1,56 @@
+{
+  "version": "3.79.0",
+  "passed": 7,
+  "total": 7,
+  "results": [
+    {
+      "id": "api",
+      "pass": true
+    },
+    {
+      "id": "mastery",
+      "pass": true
+    },
+    {
+      "id": "relay",
+      "pass": true
+    },
+    {
+      "id": "viral",
+      "pass": true
+    },
+    {
+      "id": "home_mega",
+      "pass": true
+    },
+    {
+      "id": "combat",
+      "pass": true
+    },
+    {
+      "id": "errs",
+      "pass": true
+    }
+  ],
+  "api": {
+    "v": "3.79.0",
+    "thesis": "Echo is the network — not another archer with packs",
+    "mastery": "Spark",
+    "rank": 0,
+    "relayOk": true,
+    "viralLen": true,
+    "levers": 5,
+    "strip": "Echo identity · skill prestige · specter network",
+    "anti": "Echo identity · skill prestige · specter network"
+  },
+  "home": {
+    "play": true,
+    "mega": true
+  },
+  "combat": {
+    "canvas": true,
+    "ally": true
+  },
+  "errs": [],
+  "verdict": "Mega growth loops live (Specter/Prestige/Pulse/Viral). Live $500k/mo still needs store+UA — product edge is non-standard."
+}
